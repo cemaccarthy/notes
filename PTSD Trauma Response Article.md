@@ -35,18 +35,6 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 - **Freeze:** going blank, numbness, being unable to speak or move
 - **Fawn:** placating and over-agreeing to defuse a perceived threat
 
-> ### 🧩 Diagram exercise 2: The threat response path
->
-> Build a **left-to-right flowchart** (`LR`).
->
-> - Start with a **stadium-shaped** node: *"Trigger (a reminder of the trauma)"*.
-> - Arrow to a **rectangle**: *"Amygdala detects threat"*.
-> - Arrow to a **diamond** decision node: *"Which survival response?"*
-> - From the diamond, draw **four labelled arrows** (`-->|label|`) to *Fight*, *Flight*, *Freeze* and *Fawn*.
-> - Have all four converge into one final node: *"Nervous system gradually settles"*.
->
-> **Stretch goal:** Make the final node a **dotted arrow** (`-.->`) from each response, showing that settling takes time.
-
 ```nomnoml
 [<state id=A>Trigger
   (a reminder of the trauma)
