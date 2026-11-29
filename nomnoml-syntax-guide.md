@@ -2,10 +2,10 @@
 
 ## 1. The 6 Basic Rules of Nomnoml Syntax
 
->1. **A box is text in square brackets:**
+>1. ==<blue>**A box is text in square brackets:**==
 >  - [Order] is a box. Its first line is its name, and the name is also how other lines refer to it.
 
->2. `|` ==**splits a box into compartments:**
+>2. `|` ==**splits a box into compartments:**==
 >  - usually name, fields, methods: [Order|id;total|place()].
 
 >3. **; or a new line starts the next line inside a compartment**
