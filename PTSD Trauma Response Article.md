@@ -1,19 +1,5 @@
 # What Is (and Isn't) a PTSD Trauma Response
 
-## A note before we start
-
-This article is about **behaviours, not diagnoses**. It's tempting to sort people into "real trauma survivors" and "manipulators," but real life is messier than that:
-
-- **Borderline personality disorder (BPD) and PTSD often occur together.** Many people with BPD have significant trauma histories, and many also meet criteria for PTSD or complex PTSD (C-PTSD).
-- **Plenty of BPD behaviour isn't manipulation.** Intense emotions, fear of abandonment and impulsive reactions are often involuntary and painful for the person who has them.
-- **Using a diagnosis to dodge accountability isn't unique to BPD.** Anyone, with any diagnosis or none, can do it.
-
-So the useful question isn't "Does this person have BPD?" It's this: **"Is this specific behaviour, in this moment, a trauma response, and even if it is, what accountability still applies?"**
-
-Only a qualified clinician can diagnose PTSD, BPD or anything else. What follows is meant to help you understand patterns, not to diagnose anyone.
-
----
-
 ## Part 1: What a PTSD trauma response actually is
 
 PTSD develops after exposure to actual or threatened death, serious injury or sexual violence. That can mean experiencing it directly, witnessing it, learning it happened to someone close, or repeated exposure to its details (as with first responders).
