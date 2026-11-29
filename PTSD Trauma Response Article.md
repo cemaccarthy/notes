@@ -1,6 +1,6 @@
 # Trauma Response in PTSD
 
-## I. What a PTSD Trauma Response Actually Is
+## I. DefinTrauma Response
 
 PTSD develops after exposure to actual or threatened death, serious injury or sexual violence. That can mean experiencing it directly, witnessing it, learning it happened to someone close, or repeated exposure to its details (as with first responders).
 
