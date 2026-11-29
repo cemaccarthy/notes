@@ -5,18 +5,18 @@
 >1. ==<blue>**A box is text in square brackets:**==
 >  - [Order] is a box. Its first line is its name, and the name is also how other lines refer to it.
 
->2. ===='`|`' **splits a box into compartments:**==
+>2. ==<blue>'`|`' **splits a box into compartments:**==
 >  - usually name, fields, methods: [Order|id;total|place()].
 
->3. **; or a new line starts the next line inside a compartment**
+>3. ==<blue>**; or a new line starts the next line inside a compartment**==
 
->4. **A link is box, arrow, box, with optional labels on both sides:**
+>4. ==<>==**A link is box, arrow, box, with optional labels on both sides:**==
 >  - [Order] 1 +- 0..* [Line].
 
->5. **A shape type goes right after the bracket:**
+>5. **A shape type goes right after the bracket:**==
 >  - [<actor>Shopper], [<database>orders].
 
->6. **A directive is a line that starts with # in the first column:**
+>6. **A directive is a line that starts with # in the first column:**==
 >  - #direction: right.
 
 ---
