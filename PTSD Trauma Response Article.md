@@ -60,16 +60,6 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 5. **It's usually distressing to the person:** trauma responses tend to feel awful, embarrassing or frightening from the inside.
 6. **The person can often recognize it afterward once calm:** "I wasn't really reacting to you. That tone reminded me of…".
 
-> ### 🧩 Diagram exercise 3: Timeline of a trauma reaction
->
-> Try a **sequence-style flowchart** going `TD`:
->
-> *Calm baseline* → *Trigger encountered* → *Body reacts (heart rate, breath)* → *Emotional flood or shutdown* → *Behaviour (fight/flight/freeze/fawn)* → *Recovery period* → *Reflection / repair*.
->
-> Use a **different node shape for each phase type**: circles for states, rectangles for events, a hexagon for *Reflection / repair*.
->
-> **Stretch goal:** Use `classDef` to colour the "activated" nodes red and the "calm" nodes green.
-
 ```nomnoml
 [<class id=A>Calm baseline] -> [<abstract>Trigger encountered
 ] -> [<abstract>Body reacts
