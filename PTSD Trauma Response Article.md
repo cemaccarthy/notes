@@ -77,7 +77,8 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] -> [Emotional flood or shutdown
 ] -> [<abstract>Behaviour
   (fight/flight/freeze/fawn)
-]
+] -> [Recovery period
+] -> [Reflection]
 ```
 
 ---
