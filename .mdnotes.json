@@ -3,12 +3,17 @@
  "version": 1,
  "pinned": [],
  "order": {
-  "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": -1
+  "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": -1,
+  "nomnoml-syntax-guide.md": -2
  },
  "times": {
   "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": [
    1795915319,
    1795915319
+  ],
+  "nomnoml-syntax-guide.md": [
+   1795915472,
+   1795915472
   ]
  }
 }
