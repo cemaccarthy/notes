@@ -83,7 +83,7 @@ Often times, there may be things labelled by patients with PTSD, or by their fri
 
 | Often called a "trauma response" | Why it may not be |
 |---|---|
-| Ordinary discomfort | Being upset, annoyed or uncomfortable is a normal human emotion, not a sign of PTSD |
+| Ordinary discomfort | Being just upset, annoyed or uncomfortable is a normal human emotion, not a sign of PTSD |
 | Planned or calculated behaviour | Trauma responses are reactive. Behaviour that is strategized in advance (lying, scheduling a confrontation, coordinating others) points to choice |
 | A "trauma" label that appears only after being called out | If the explanation consistently shows up *after* consequences arrive, and never before, it's worth noticing |
 | Selective reactions | Reactions that appear only with certain people, only when they're being held accountable, or vanish when the person gets what they want |
