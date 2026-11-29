@@ -51,7 +51,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 [<state>Trigger
   (a reminder of the trauma)
 ] --> [<abstract>Amygdala detects threat
-] --> [<choice id=A>Which survival
+] --> [<choice id=B>Which survival
   response?
 ] --> [<reference>fight] --> [<abstract id=B>Nervous system gradual resettles]
 [A] --> [<reference>flight] --> [B]
