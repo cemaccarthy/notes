@@ -74,7 +74,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 [Calm baseline] -> [<abstract>Trigger encountered
 ] -> [<abstract>Body reacts
   (heart rate, breath)
-] -> [<state>Emotional flood or shutdown
+] -> [Emotional flood or shutdown
 ] -> [<abstract>Behaviour
   (fight/flight/freeze/fawn)
 ]
