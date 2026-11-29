@@ -109,7 +109,7 @@
 
 ## All 18 Arrows
 
->**An arrow has three parts:**
+>==<blue>**An arrow has three parts:**==
 >> 1. an optional start
 >> 2. a line
 >> 3. an optional end
