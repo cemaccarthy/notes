@@ -49,7 +49,8 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 
 ```nomnoml
 [<state>Tigger
-  ]
+  (a reminder of the trauma)
+]
 ```
 
 ### Hallmarks of a genuine trauma response
