@@ -77,7 +77,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 
 ## II. Differentiating the Trauma Response
 
-Some things get called "trauma responses" that don't fit. This matters because when the label gets stretched to cover everything, it waters down the term for people whose reactions really are involuntary.
+Often times, there may b This matters because when the label gets stretched to cover everything, it waters down the term for people whose reactions really are involuntary.
 
 ### Things that are commonly mislabelled
 
