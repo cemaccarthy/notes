@@ -77,7 +77,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 
 ## II. Differentiating the Trauma Response
 
-Often times, there may be things labelled by patients with PTSD, or by their friends or family, as a trauma response This matters because when the label gets stretched to cover everything, it waters down the term for people whose reactions really are involuntary.
+Often times, there may be things labelled by patients with PTSD, or by their friends or family, as a trauma response, that doesn't quite fit. This matters because when the label gets stretched to cover everything, it waters down the term for people whose reactions really are involuntary.
 
 ### Things that are commonly mislabelled
 
