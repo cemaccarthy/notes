@@ -1,4 +1,4 @@
-PTSD Trauma Response
+# Trauma Response in PTSD
 
 ## I. What a PTSD Trauma Response Actually Is
 
