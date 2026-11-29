@@ -5,7 +5,8 @@
  "order": {
   "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": -1,
   "PTSD Trauma Response Article.md": -3,
-  "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics.md": -4,
+  "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics (conflict).md": -4,
+  "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics.md": -3.5,
   "nomnoml-syntax-guide.md": -2
  },
  "times": {
@@ -17,9 +18,13 @@
    1795915903,
    1795919692
   ],
-  "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics.md": [
+  "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics (conflict).md": [
    1795921447,
-   1795921693
+   1795921708
+  ],
+  "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics.md": [
+   1795921715,
+   1795921715
   ],
   "nomnoml-syntax-guide.md": [
    1795915472,
