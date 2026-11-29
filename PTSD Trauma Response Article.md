@@ -54,6 +54,8 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] --> [<choice id=A>Which survival
   response?
 ] --> [<reference>fight]
+[A] --> [<reference>flight]
+[A] -->
 ```
 
 ### Hallmarks of a genuine trauma response
