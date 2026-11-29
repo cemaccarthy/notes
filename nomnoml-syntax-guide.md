@@ -16,7 +16,7 @@
 >5. ==<blue>**A shape type goes right after the bracket:**==
 >  - [<actor>Shopper], [<database>orders].
 
->6. ==<b;u>==**A directive is a line that starts with # in the first column:**==
+>6. ==<blue>**A directive is a line that starts with # in the first column:**==
 >  - #direction: right.
 
 ---
