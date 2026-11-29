@@ -50,14 +50,14 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ```nomnoml
 [<state id=A>Trigger
   (a reminder of the trauma)
-] --> [<abstract>Amygdala detects threat
-] --> [<choice id=B>Which survival
+] -> [<abstract>Amygdala detects threat
+] -> [<choice id=B>Which survival
   response?
-] --> [<reference>fight] --> [<abstract id=C>Nervous system gradual resettles]
-[B] --> [<reference>flight] --> [C]
-[B] --> [<reference>freeze] --> [C]
-[B] --> [<reference>fawn] --> [C]
-[C] --> [A]
+] -> [<reference>fight] -> [<abstract id=C>Nervous system gradual resettles]
+[B] -> [<reference>flight] -> [C]
+[B] -> [<reference>freeze] -> [C]
+[B] -> [<reference>fawn] -> [C]
+[C] -->cycle  [A]
 ```
 
 ### Hallmarks of a genuine trauma response
