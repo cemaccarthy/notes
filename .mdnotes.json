@@ -2,13 +2,6 @@
  "app": "mdnotes",
  "version": 1,
  "pinned": [],
- "order": {
-  "nomnoml-syntax-guide.md": -1
- },
- "times": {
-  "nomnoml-syntax-guide.md": [
-   1795914926,
-   1795914926
-  ]
- }
+ "order": {},
+ "times": {}
 }
