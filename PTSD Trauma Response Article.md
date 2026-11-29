@@ -5,7 +5,8 @@
 PTSD develops after exposure to actual or threatened death, serious injury and violence, among other potential exposures. That could mean:
 - experiencing it directly
 - witnessing it
-- learning it happened to someone closerepeated exposure to its details (as with first responders).
+- learning it happened to someone close
+- repeated exposure to its details
 
 The brain's threat system essentially gets **stuck in "danger mode."** A trauma response is that system firing in the present because something resembles the past.
 
