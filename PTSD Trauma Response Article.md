@@ -28,7 +28,7 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 
 ### The fight / flight / freeze / fawn responses
 
-When a trauma reminder hits, the nervous system often reacts before conscious thought catches up:
+When a trauma reminder , the nervous system often reacts before conscious thought catches up:
 
 - **Fight:** irritability, snapping, defensiveness, anger
 - **Flight:** leaving the room, shutting down a conversation, urgent need to escape
