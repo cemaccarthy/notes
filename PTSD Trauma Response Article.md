@@ -86,8 +86,6 @@ Often times, there may be things labelled by patients with PTSD, or by their fri
 | Ordinary discomfort | Being just upset, annoyed or uncomfortable is a normal human emotion, not a sign of PTSD |
 | Intentional behaviour | Trauma responses are ~reactive~. Behaviour that is strategized points more towards to choice |
 
-**An important caveat:** none of these is proof on its own. Someone with real PTSD can also lie, make plans and act selfishly. And someone can have a real trigger that only one person tends to set off. You're looking at **patterns over time**, not single incidents.
-
 > ### 🧩 Diagram exercise 4: Trauma response or not?
 >
 > This is the big one. Build a **top-down decision tree** (`TD`).
