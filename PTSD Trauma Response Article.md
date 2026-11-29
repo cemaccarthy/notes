@@ -51,7 +51,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 
 ### Hallmarks of a genuine trauma response
 
-These are not a checklist for catching people out. They are features clinicians tend to see:
+These are features 
 
 1. **It's involuntary.** The person didn't choose it, and often wishes it hadn't happened.
 2. **There's a link to a trigger.** A sound, smell, tone of voice, situation or anniversary connected to the trauma, even if the link isn't obvious at first.
