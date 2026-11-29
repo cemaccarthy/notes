@@ -71,14 +71,15 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 > **Stretch goal:** Use `classDef` to colour the "activated" nodes red and the "calm" nodes green.
 
 ```nomnoml
-[<class id=ACalm baseline] -> [<abstract>Trigger encountered
+[<class id=A>Calm baseline] -> [<abstract>Trigger encountered
 ] -> [<abstract>Body reacts
   (heart rate, breath)
 ] -> [Emotional flood or shutdown
 ] -> [<abstract>Behaviour
   (fight/flight/freeze/fawn)
 ] -> [Recovery period
-] -> [<state>Reflection / repair]
+] -> [<state>Reflection / repair
+] ->
 ```
 
 ---
