@@ -1,9 +1,5 @@
 # What Is (and Isn't) a PTSD Trauma Response
 
-*Telling the difference between a real trauma reaction and "trauma" used as a shield, without stigmatizing anyone*
-
----
-
 ## A note before we start
 
 This article is about **behaviours, not diagnoses**. It's tempting to sort people into "real trauma survivors" and "manipulators," but real life is messier than that:
