@@ -85,7 +85,6 @@ Often times, there may be things labelled by patients with PTSD, or by their fri
 |---|---|
 | Ordinary discomfort | Being just upset, annoyed or uncomfortable is a normal human emotion, not a sign of PTSD |
 | Intentional behaviour | Trauma responses are ~reactive~. Behaviour that is strategized points more towards to choice |
-| Patterns that serve a clear goal | Behaviour that reliably produces a payoff (avoiding a consequence, winning an argument, controlling someone) |
 | Refusing any reflection or repair, ever | People with real trauma responses can usually discuss them once calm, even if it's hard |
 | Using "trauma" to end every conversation about harm | "You're triggering me" as a universal shutdown, especially about harm the person caused |
 
