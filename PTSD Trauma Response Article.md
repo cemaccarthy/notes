@@ -21,17 +21,6 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 
 > *Symptoms must last more than a month and cause real distress or impairment.*
 
-> ### 🧩 Diagram exercise 1: The four clusters
->
-> Build a **top-down flowchart** (`TD`).
->
-> - Start with a single **rounded-rectangle** node at the top labelled *"Traumatic event"*.
-> - Connect it with an arrow to a **rectangle** labelled *"Threat system stays on high alert"*.
-> - From that node, branch **four arrows** to four separate rectangles: *Intrusion*, *Avoidance*, *Negative thoughts & mood*, *Arousal & reactivity*.
-> - Under each cluster, add one example node (for example *Intrusion → Flashbacks*).
->
-> **Stretch goal:** Put the four clusters inside a `subgraph` titled *"DSM-5-TR clusters"*.
-
 ```nomnoml
 [<class id=A>Traumatic Event] --> [<state id=B>Threat system stays on high alert]
 [B] --> [<table>Presents as:|Intrusion|Avoidance||Negative thoughts & mood|Arousal & reactivity]
