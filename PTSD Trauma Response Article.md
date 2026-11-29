@@ -10,7 +10,7 @@ PTSD develops after exposure to actual or threatened death, serious injury and v
 
 The brain's threat system essentially gets **stuck in "danger mode."** A trauma response is that system firing in the present because something resembles the past.
 
-### The four symptom clusters (DSM-5-TR)
+### The Four Symptom Clusters (DSM-5-TR)
 
 | Cluster | What it looks like |
 |---|---|
@@ -26,7 +26,7 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 [B] --> [<table>Presents as:|Intrusion|Avoidance||Negative thoughts & mood|Arousal & reactivity]
 ```
 
-### The fight / flight / freeze / fawn responses
+### The Fight / Flight / Freeze / Fawn responses
 
 When a trauma reminder is processed and happens, the nervous system often reacts before conscious thought catches up:
 
