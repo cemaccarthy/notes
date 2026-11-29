@@ -51,7 +51,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 
 ### Hallmarks of a Trauma Response
 
-These are features that clinicians usually see during a trauma response
+>These are features that clinicians usually see during a trauma response
 
 1. **It's involuntary.** The person didn't choose it, and often wishes it hadn't happened.
 2. **There's a link to a trigger.** A sound, smell, tone of voice, situation or anniversary connected to the trauma, even if the link isn't obvious at first.
