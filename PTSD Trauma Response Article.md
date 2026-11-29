@@ -47,6 +47,10 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 >
 > **Stretch goal:** Make the final node a **dotted arrow** (`-.->`) from each response, showing that settling takes time.
 
+```nomnoml
+
+```
+
 ### Hallmarks of a genuine trauma response
 
 These are not a checklist for catching people out. They are features clinicians tend to see:
