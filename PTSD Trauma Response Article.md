@@ -53,10 +53,10 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] --> [<abstract>Amygdala detects threat
 ] --> [<choice id=A>Which survival
   response?
-] --> [<reference>fight]
-[A] --> [<reference>flight]
-[A] --> [<reference>freeze]
-[A] --> [<reference>fawn]
+] --> [<reference>fight] --> [<>]
+[A] --> [<reference>flight] -->
+[A] --> [<reference>freeze] -->
+[A] --> [<reference>fawn] -->
 ```
 
 ### Hallmarks of a genuine trauma response
