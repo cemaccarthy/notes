@@ -53,8 +53,8 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] --> [<abstract>Amygdala detects threat
 ] --> [<choice id=A>Which survival
   response?
-] --> [<reference>fight] --> [<abstract id=B>Nervous system gradual res]
-[A] --> [<reference>flight] -->
+] --> [<reference>fight] --> [<abstract id=B>Nervous system gradual resettles]
+[A] --> [<reference>flight] --> []
 [A] --> [<reference>freeze] -->
 [A] --> [<reference>fawn] -->
 ```
