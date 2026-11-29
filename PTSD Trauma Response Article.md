@@ -32,6 +32,10 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 >
 > **Stretch goal:** Put the four clusters inside a `subgraph` titled *"DSM-5-TR clusters"*.
 
+```nomnoml
+
+```
+
 ### The fight / flight / freeze / fawn responses
 
 When a trauma reminder hits, the nervous system often reacts before conscious thought catches up:
