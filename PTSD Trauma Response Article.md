@@ -33,7 +33,8 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 > **Stretch goal:** Put the four clusters inside a `subgraph` titled *"DSM-5-TR clusters"*.
 
 ```nomnoml
-[Traumatic Event] --> [<state>Threat system stays on ]
+[<class id=A>Traumatic Event] --> [<state id=B>Threat system stays on high alert]
+[B] --> 
 ```
 
 ### The fight / flight / freeze / fawn responses
