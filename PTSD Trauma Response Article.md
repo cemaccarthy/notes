@@ -50,7 +50,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ```nomnoml
 [<state>Trigger
   (a reminder of the trauma)
-]
+] -> [<abstr>]
 ```
 
 ### Hallmarks of a genuine trauma response
