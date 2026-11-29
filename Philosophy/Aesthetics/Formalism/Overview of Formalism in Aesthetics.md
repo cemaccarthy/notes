@@ -1,3 +1,3 @@
 # Formalism in Aesthetics
 
-## I. A Brief History 
+## I. A Brief History
