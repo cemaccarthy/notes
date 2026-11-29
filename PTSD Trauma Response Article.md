@@ -84,7 +84,7 @@ Often times, there may be things labelled by patients with PTSD, or by their fri
 | Often called a "trauma response" | Why it may not be |
 |---|---|
 | Ordinary discomfort | Being just upset, annoyed or uncomfortable is a normal human emotion, not a sign of PTSD |
-| Intentional behaviour | Trauma responses are ~reactive~. Behaviour that is strategized  points to choice |
+| Intentional behaviour | Trauma responses are ~reactive~. Behaviour that is strategized points more towards to choice |
 | A "trauma" label that appears only after being called out | If the explanation consistently shows up *after* consequences arrive, and never before, it's worth noticing |
 | Selective reactions | Reactions that appear only with certain people, only when they're being held accountable, or vanish when the person gets what they want |
 | Patterns that serve a clear goal | Behaviour that reliably produces a payoff (avoiding a consequence, winning an argument, controlling someone) |
