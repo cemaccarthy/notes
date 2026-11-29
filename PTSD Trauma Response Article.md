@@ -73,7 +73,8 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ```nomnoml
 [Calm baseline] -> [<abstract>Trigger encountered
 ] -> [<abstract>Body reacts
-  (heart rate, )]
+  (heart rate, breath)
+]
 ```
 
 ---
