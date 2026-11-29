@@ -10,13 +10,13 @@
 
 >3. ==<blue>**; or a new line starts the next line inside a compartment**==
 
->4. ==<>==**A link is box, arrow, box, with optional labels on both sides:**==
+>4. ==<blue>**A link is box, arrow, box, with optional labels on both sides:**==
 >  - [Order] 1 +- 0..* [Line].
 
->5. **A shape type goes right after the bracket:**==
+>5. ==<blue>**A shape type goes right after the bracket:**==
 >  - [<actor>Shopper], [<database>orders].
 
->6. **A directive is a line that starts with # in the first column:**==
+>6. ==<b;u>==**A directive is a line that starts with # in the first column:**==
 >  - #direction: right.
 
 ---
