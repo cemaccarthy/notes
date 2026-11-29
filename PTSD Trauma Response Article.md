@@ -49,7 +49,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] --> [A]
 ```
 
-### Hallmarks of a trauma response
+### Hallmarks of a Trauma Response
 
 These are features that clinicians usually see during a trauma response
 
