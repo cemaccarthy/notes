@@ -57,7 +57,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 [B] -> [<reference>flight] -> [C]
 [B] -> [<reference>freeze] -> [C]
 [B] -> [<reference>fawn] -> [C]
-[C] --> [<>]
+[C] --> [<state>Cycle restarts]
 ```
 
 ### Hallmarks of a genuine trauma response
