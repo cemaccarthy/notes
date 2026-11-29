@@ -53,7 +53,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] --> [<abstract>Amygdala detects threat
 ] --> [<choice>Which survival
   response?
-] --
+] --> 
 ```
 
 ### Hallmarks of a genuine trauma response
