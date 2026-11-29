@@ -19,7 +19,7 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 | **3. Negative changes in thinking and mood** | Persistent guilt, shame, fear or numbness; feeling detached; distorted blame of self or others; trouble feeling positive emotions |
 | **4. Arousal and reactivity** | Hypervigilance, exaggerated startle, irritability or angry outbursts, reckless behaviour, poor concentration, sleep problems |
 
-Symptoms must last more than a month and cause real distress or impairment.
+> Symptoms must last more than a month and cause real distress or impairment.
 
 > ### 🧩 Diagram exercise 1: The four clusters
 >
