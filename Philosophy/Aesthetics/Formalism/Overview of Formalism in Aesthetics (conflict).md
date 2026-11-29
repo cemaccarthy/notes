@@ -1,4 +1,4 @@
 # Formalism in Aesthetics
 
 ## I. A Brief History
-### 19th Cent
+### 19th Century
