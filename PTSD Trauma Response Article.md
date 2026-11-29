@@ -34,7 +34,7 @@ The brain's threat system essentially gets **stuck in "danger mode."** A trauma 
 
 ```nomnoml
 [<class id=A>Traumatic Event] --> [<state id=B>Threat system stays on high alert]
-[B] --> [<table>Presents as:|Intrusion|Avoidance]
+[B] --> [<table>Presents as:|Intrusion|Avoidance||Negative thoughts & mood|Arousal & reactivity]
 ```
 
 ### The fight / flight / freeze / fawn responses
