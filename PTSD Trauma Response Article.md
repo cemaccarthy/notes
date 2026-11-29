@@ -48,7 +48,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 > **Stretch goal:** Make the final node a **dotted arrow** (`-.->`) from each response, showing that settling takes time.
 
 ```nomnoml
-[<state>Trigger
+[<state id=A>Trigger
   (a reminder of the trauma)
 ] --> [<abstract>Amygdala detects threat
 ] --> [<choice id=B>Which survival
