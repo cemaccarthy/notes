@@ -53,11 +53,11 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 
 >These are features that clinicians usually see during a trauma response
 
-1. **It's involuntary.** The person didn't choose it, and often wishes it hadn't happened.
-2. **There's a link to a trigger.** A sound, smell, tone of voice, situation or anniversary connected to the trauma, even if the link isn't obvious at first.
-3. **The body is involved.** Racing heart, sweating, shaking, shallow breathing, a startle reaction, dissociation.
-4. **It shows up across contexts.** It happens at work, at home, alone and with strangers, not only when there's something to gain.
-5. **It's usually distressing to the person.** Trauma responses tend to feel awful, embarrassing or frightening from the inside.
+1. **It's involuntary:** the person didn't choose it, and often wishes it hadn't happened.
+2. **There's a link to a trigger:** A sound, smell, tone of voice, situation or anniversary connected to the trauma, even if the link isn't obvious at first.
+3. **The body is involved:** racing heart, sweating, shaking, shallow breathing, a startle reaction, dissociation.
+4. **It shows up across contexts:** it happens at work, at home, alone and with strangers, not only when there's something to gain.
+5. **It's usually distressing to the person:** trauma responses tend to feel awful, embarrassing or frightening from the inside.
 6. **The person can often recognize it afterward,** once calm. ("I wasn't really reacting to you. That tone reminded me of…")
 
 > ### 🧩 Diagram exercise 3: Timeline of a trauma reaction
