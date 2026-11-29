@@ -75,7 +75,8 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] -> [<abstract>Body reacts
   (heart rate, breath)
 ] -> [<state>Emotional flood or shutdown
-] ->
+] -> [<abstract>Behaviour
+  fight/flight/freeze/f]
 ```
 
 ---
