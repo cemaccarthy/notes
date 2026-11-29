@@ -78,7 +78,7 @@ When a trauma reminder is processed and happens, the nervous system often reacts
 ] -> [<abstract>Behaviour
   (fight/flight/freeze/fawn)
 ] -> [Recovery period
-] -> [Reflection]
+] -> [<state>Reflection / repair]
 ```
 
 ---
