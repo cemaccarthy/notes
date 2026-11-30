@@ -15,4 +15,5 @@
 >A♯/B♭: Violet
 >B: Magenta-Violet
 
->1. Add two more themes to codeABC, a theme called "*Neuro-Chroma Light*", and one called "*Neuro*"
+> 1. Add two more themes to codeABC, a theme called "*Neuro-Chroma Light*", and one called "*Neuro-Chroma Dark*"
+> 2. 
