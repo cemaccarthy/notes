@@ -16,4 +16,4 @@
 >B: Magenta-Violet
 
 > 1. Add two more themes to codeABC, a theme called "*Neuro-Chroma Light*", and one called "*Neuro-Chroma Dark*"
-> 2. For Neuro-Chroma Light, make the background of the app white, and use the 
+> 2. For Neuro-Chroma Light, make the background of the app white, and use the basic primary colours 
