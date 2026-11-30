@@ -1,6 +1,6 @@
 # Features & Fixes for Pickup
 
-> This is a list of the fixes and new features that 
+> This is a list of the fixes and new features that are planned to 
 
 
 ## Old Fixes and Features to Be Added
