@@ -7,4 +7,4 @@
 - [ ] Make it so that the stem direction is normal, even if other voices where used, when only one voice is present in a measure
 - [ ] Update the length of the barlines. They aren't exact enough
 - [ ] Make is so that iPhone users, the top menu bars get condensed, and they have to press a button to bring them down
-- [ ] Add a small button that is a painting palette, this opens up a styling pop up. From here users should see a toggle that toggles between joining beams, and splitting beams. Then bellow that there sound be three directionality specifier buttons (with icons)
+- [ ] Add a small button that is a painting palette, this opens up a styling pop up. From here users should see a toggle that toggles between joining beams, and splitting beams. Then bellow that there sound be three directionality specifier buttons (with icons) for 
