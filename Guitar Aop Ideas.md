@@ -5,3 +5,4 @@
 
 ## I. Input Feaures
 - Allow the user to either input notes via pressing on a piano keyboard, pressing buttons labelled A through G (with a button at the top if the note needs a natural, sharp, flat, double flat, and double sharp sign). 
+  - The piano shou
