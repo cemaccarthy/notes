@@ -2,7 +2,6 @@
 
 - [ ] Ability to link up to three github repositories, just like how codeABC does it. 
 - [ ] Add an information button for users to press, that basically goes over how to use the app, mostly going over app sepcific stuff, like the custom syntax in mdnotes (like for highlighting or underlining). Make it terse. 
-
 - [ ] Get rid of the menu bar that contains the buttons "#", "**", "*", etc. 
   - [ ] Just include buttons for inserting photos, and linking to websites
     - [ ] When you press the button to add a link, it should bring up a pop-up menu with inputs for the user to put the text that appears in the document, then one bellow the where the user puts the actual link to the website itself. 
