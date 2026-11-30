@@ -9,4 +9,4 @@
   - For the guitar frettboard, usersers should have to slight the right to see futher down the frettboard.
     - Add a toggle switch to make it so that note notes can appear above the guitar fretboard. 
     - Add a toggle switch to label the frett numbers
-    - Include a way to not
+    - Include a way to notate an 
