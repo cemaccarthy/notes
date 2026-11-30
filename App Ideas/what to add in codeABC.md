@@ -20,4 +20,4 @@
 > 3. For Neuro-Chroma Dark, make the background a darkgrey. Once again, use the three primary colours to colour things that need to be colour highlighted, with the same tone for each colour being used throughout the app. 
 > 4. The noteheads, and just the noteheads, in the themes Neuro-Chroma Light and Dark should be coloured according to the schema. 
 > The exact colours of the noteheads between Neuro-Chroma Light & Dark should be a bit different. 
-> In Neuro-Chroma Light, the colour of the noteheads can appear a little darker because the background is white, and the staff upon which the notes will be placed should be black
+>>  - In Neuro-Chroma Light, the colour of the noteheads can appear a little darker because the background is white, and the staff upon which the notes will be placed should be black. 
