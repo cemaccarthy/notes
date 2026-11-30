@@ -4,4 +4,4 @@
 - [x] Move the toggle "Interface sounds" to the looks tab, get rid of the general tab, and rename the looks tab to "General"
 - [x] Add keyboard shortcuts for articulations
 - [x] Change the shortcut for rests from `[command] + [any number key (1-7)]` to `[Z] + [any number key (1-7)]` (The command, `[command] + [3]` takes a screenshot, so it interfers with any command using `[command]` with the number keys)
-- [ ] 
+- [ ] Make
