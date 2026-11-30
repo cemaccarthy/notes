@@ -1,6 +1,17 @@
-# What to Add to Pickup
+# Features & Fixes for Pickup
 
-- [x] Remove the "CRT effects" toggle under the general tab in settings
+> This is a list of the fixes and new features that are planned to get added into the webapp "Pickup". For the checklist under the heading "Current Fixes and Features", the items closer to the top are to be considered more impoerant.
+
+---
+
+## Current Fixes and Features
+
+- [ ] 
+
+---
+
+## Old Fixes and Features to Be Added
+- [x] Remove the "CRT effect" toggle under the general tab in settings
 - [x] Move the toggle "Interface sounds" to the looks tab, get rid of the general tab, and rename the looks tab to "General"
 - [x] Add keyboard shortcuts for articulations
 - [x] Change the shortcut for rests from `[command] + [any number key (1-7)]` to `[Z] + [any number key (1-7)]` (The command, `[command] + [3]` takes a screenshot, so it interfers with any command using `[command]` with the number keys)
