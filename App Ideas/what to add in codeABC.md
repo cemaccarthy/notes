@@ -2,8 +2,7 @@
 - [ ] coloured note heads
 
 C: Red 
-C♯ 
-D♭: Red-Orange / Darker Red 
+C♯ / D♭: Red-Orange / Darker Red 
 D: Orange
 D♯ / E♭: Yellow-Orange / Darker Orange 
 E: Yellow
