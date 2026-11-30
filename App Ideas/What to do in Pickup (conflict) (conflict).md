@@ -1,6 +1,6 @@
 # Features & Fixes for Pickup
 
-> This is a list of the fixes and new features that are planned to get added into the webapp "Pickup". For the l
+> This is a list of the fixes and new features that are planned to get added into the webapp "Pickup". For the checklist under the heading ""
 
 
 ## Old Fixes and Features to Be Added
