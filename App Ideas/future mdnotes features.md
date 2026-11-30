@@ -1,8 +1,9 @@
 # Features to Add to mdnotes
 
 - [ ] Ability to link up to three github repositories, just like how codeABC does it. 
+- [ ] Add an infio
 - [ ] Get rid of the menu bar that contains the buttons "#", "**", "*", etc. 
   - [ ] Just include buttons for inserting photos, and linking to websites
     - [ ] When you press the button to add a link, it should bring up a pop-up menu with inputs for the user to put the text that appears in the document, then one bellow the where the user puts the actual link to the website itself. 
 - [ ] Add the diagram programming language D2 into the app just like nomnoml
-- [ ] Fix the end node and how it renders the same as the start node in 
+- [ ] Fix the end node and how it renders the same as the start node in nomnoml
