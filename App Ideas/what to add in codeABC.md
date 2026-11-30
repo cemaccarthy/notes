@@ -14,3 +14,5 @@
 >A: Indigo
 >A♯/B♭: Violet
 >B: Magenta-Violet
+
+>1. Add two more 
