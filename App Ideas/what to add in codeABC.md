@@ -11,8 +11,10 @@ F♯/G♭: Forest Green
 G: Cyan-Blue 
 G♯/A♭: Blue
 A: Indigo
-A♯/B♭: Violet / Magenta
-B: Pink / Magenta-VioletC: Red 
+A♯/B♭: Violet
+B: Magenta-Violet
+
+C: Red 
 C♯ / D♭: Red-Orange / Darker Red 
 D: Orange
 D♯ / E♭: Yellow-Orange / Darker Orange 
