@@ -4,4 +4,4 @@
 - [ ] Get rid of the menu bar that contains the buttons "#", "**", "*", etc. 
   - [ ] Just include buttons for inserting photos, and linking to websites
     - [ ] When you press the button to add a link, it should bring up a pop-up menu with inputs for the user to put the text that appears in the document, then one bellow the where the user puts the actual link to the website itself. 
-- [ ] Add the programming language 
+- [ ] Add the diagram programming language D2 into the app just like nomnoml\
