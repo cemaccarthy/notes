@@ -8,4 +8,5 @@
   - The piano should be just a one octave keyboard, with button easily reachable just above the piano to change the octave. 
   - For the guitar frettboard, usersers should have to slight the right to see futher down the frettboard.
     - Add a toggle switch to make it so that note notes can appear above the guitar fretboard. 
-    - Add a toggle switch to label the 
+    - Add a toggle switch to label the frett numbers
+    - 
