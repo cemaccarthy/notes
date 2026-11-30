@@ -19,3 +19,4 @@
 > 2. For Neuro-Chroma Light, make the background of the app white, and use the basic primary colours to colour the buttons and other things that need to be coloured. Use the same exact tone of each colour throughtout the theme.
 > 3. For Neuro-Chroma Dark, make the background a darkgrey. Once again, use the three primary colours to colour things that need to be colour highlighted, with the same tone for each colour being used throughout the app. 
 > 4. The noteheads, and just the noteheads, in the themes Neuro-Chroma Light and Dark should be coloured according to the schema. 
+> The exact col
