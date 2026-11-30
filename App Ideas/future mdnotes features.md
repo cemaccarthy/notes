@@ -8,3 +8,4 @@
 - [ ] Add the diagram programming language D2 into the app just like nomnoml
 - [ ] Fix the end node and how it renders the same as the start node in nomnoml
 - [ ] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen should move with the cursor, Basically just make it so when the tab button is pressed it indents the list. 
+- [ ] A
