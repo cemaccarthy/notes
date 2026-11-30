@@ -5,4 +5,5 @@
 - [x] Add keyboard shortcuts for articulations
 - [x] Change the shortcut for rests from `[command] + [any number key (1-7)]` to `[Z] + [any number key (1-7)]` (The command, `[command] + [3]` takes a screenshot, so it interfers with any command using `[command]` with the number keys)
 - [ ] Make it so that the stem direction is normal, even if other voices where used, when only one voice is present in a measure
-- [ ] Update the length of the line for the
+- [ ] Update the length of the barlines. They aren't exact enough
+- [ ] 
