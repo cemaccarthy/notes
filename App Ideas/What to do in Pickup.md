@@ -2,4 +2,5 @@
 
 - [ ] Remove the "CRT effects" toggle under the general tab in settings
 - [ ] Move the toggle "Interface sounds" to the looks tab, get rid of the general tab, and rename the looks tab to "General"
-- [ ] Add keyboard shortcuts for
+- [ ] Add keyboard shortcuts for articulations
+- [ ] 
