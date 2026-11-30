@@ -4,4 +4,4 @@
 > Create an app that allows users to create guitar sheet music, including tableture
 
 ## I. Input Feaures
-- Allow the user to either input notes via pressing on a piano keyboard, pressing buttons labelled A through G (with a button at the top if the note nee)
+- Allow the user to either input notes via pressing on a piano keyboard, pressing buttons labelled A through G (with a button at the top if the note needs a natur)
