@@ -8,6 +8,7 @@
 
 - [ ] 
 
+---
 
 ## Old Fixes and Features to Be Added
 - [x] Remove the "CRT effect" toggle under the general tab in settings
