@@ -10,4 +10,5 @@
     - Add a toggle switch to make it so that note notes can appear above the guitar fretboard. 
     - Add a toggle switch to label the frett numbers. 
     - Include a way to notate an open string by pressing right above the first frett. 
-- Users should have to press a button labelled "Notate" in order to start writing. Once it's pressed, it should stay down 
+- Users should have to press a button labelled "Notate" in order to start writing. Once it's pressed, it should stay down untill pressed again. 
+  - If the user
