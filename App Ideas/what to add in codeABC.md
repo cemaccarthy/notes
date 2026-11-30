@@ -21,4 +21,4 @@
 > 4. The noteheads, and just the noteheads, in the themes Neuro-Chroma Light and Dark should be coloured according to the schema. 
 > The exact colours of the noteheads between Neuro-Chroma Light & Dark should be a bit different. 
 >>  - In Neuro-Chroma Light, the colour of the noteheads can appear a little darker because the background is white, and the staff upon which the notes will be placed should be black. 
->>  - In Neuro-Chroma Dark, the colour of the noteheads can appear a little lighter because the background will be dark grey, and the s
+>>  - In Neuro-Chroma Dark, the colour of the noteheads can appear a little lighter because the background will be dark grey, and the staff upon which the note
