@@ -15,4 +15,4 @@
 >A♯/B♭: Violet
 >B: Magenta-Violet
 
->1. Add two more themes to codeABC, a theme ca
+>1. Add two more themes to codeABC, a theme called
