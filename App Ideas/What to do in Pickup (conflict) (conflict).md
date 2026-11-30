@@ -2,6 +2,10 @@
 
 > This is a list of the fixes and new features that are planned to get added into the webapp "Pickup". For the checklist under the heading "Current Fixes and Features", the items closer to the top are to be considered more impoerant.
 
+---
+
+##
+
 
 ## Old Fixes and Features to Be Added
 - [x] Remove the "CRT effect" toggle under the general tab in settings
