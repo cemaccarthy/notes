@@ -4,7 +4,8 @@
  "pinned": [],
  "order": {
   "App Ideas/Guitar Aop Ideas.md": -5,
-  "App Ideas/What to do in Pickup.md": -7,
+  "App Ideas/What to do in Pickup (conflict).md": -7,
+  "App Ideas/What to do in Pickup.md": -6.5,
   "App Ideas/future mdnotes features (conflict) 2.md": -5.5,
   "App Ideas/future mdnotes features (conflict).md": -6,
   "App Ideas/what to add in codeABC.md": -8,
@@ -19,9 +20,13 @@
    1795995161,
    1796002088
   ],
-  "App Ideas/What to do in Pickup.md": [
+  "App Ideas/What to do in Pickup (conflict).md": [
    1796016687,
-   1796037109
+   1796037152
+  ],
+  "App Ideas/What to do in Pickup.md": [
+   1796037153,
+   1796037153
   ],
   "App Ideas/future mdnotes features (conflict) 2.md": [
    1796003597,
