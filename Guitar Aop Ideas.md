@@ -13,4 +13,4 @@
 - Users should have to press a button labelled "Notate" in order to start writing. Once it's pressed, it should stay down untill pressed again. 
   - If the user trys to input notes, it should just play the sound of the note but not input anything. 
   - When notating music, the sound of the note should play. 
-- For note and rest lengths, There should be a button that 
+- For note and rest lengths, There should be a button that users can press that looks like a qua
