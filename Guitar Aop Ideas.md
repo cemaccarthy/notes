@@ -1,4 +1,5 @@
 # Ideas for My Guitar App for Bri
+**App Name: Pickup
 
-Create an app that allows users to create guitar sheet music, including tableture
+## Create an app that allows users to create guitar sheet music, including tableture
 
