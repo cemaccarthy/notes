@@ -1,7 +1,7 @@
 # Features to Add to codeABC
-- [ ] coloured note heads
+- [ ] Coloured note heads
 
->**Sche**
+>**Schema for Coloured Noteheads Feature**
 >C: Red 
 >C♯/D♭: Red-Orange
 >D: Orange
