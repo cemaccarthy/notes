@@ -4,5 +4,6 @@
 mark: "Mark Carney"
 prime: "Prime Minister"
 mark -> prime: "is the"
-canada: ""
+canada: "Canada"
+prime -> Canada: "of"
 ```
