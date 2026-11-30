@@ -2,4 +2,4 @@
 
 - [ ] Ability to link up to three github repositories, just like how codeABC does it. 
 - [ ] Get rid of the menu bar that contains the buttons "#", "**", "*", etc. 
-  - [ ] Just include buttons that says in
+  - [ ] Just include buttons that says insert poh
