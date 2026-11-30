@@ -17,4 +17,4 @@
 
 > 1. Add two more themes to codeABC, a theme called "*Neuro-Chroma Light*", and one called "*Neuro-Chroma Dark*"
 > 2. For Neuro-Chroma Light, make the background of the app white, and use the basic primary colours to colour the buttons and other things that need to be coloured. Use the same exact tone of each colour throughtout the theme. The noteheads, and just the noteheads, in this theme should be coloured according to the schema. 
-> 3. For Neuro-Chroma Dark, make the background 
+> 3. For Neuro-Chroma Dark, make the background a darkgrey. Once again, use the three primary
