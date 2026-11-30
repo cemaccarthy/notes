@@ -7,4 +7,4 @@
     - [ ] When you press the button to add a link, it should bring up a pop-up menu with inputs for the user to put the text that appears in the document, then one bellow the where the user puts the actual link to the website itself. 
 - [ ] Add the diagram programming language D2 into the app just like nomnoml
 - [ ] Fix the end node and how it renders the same as the start node in nomnoml
-- [ ] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen 
+- [ ] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen should move with the cursor, Basically j
