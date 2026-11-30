@@ -2,12 +2,12 @@
 - [ ] coloured note heads
 
 C: Red 
-C♯/D♭: Red-Orange / Darker Red 
+C♯/D♭: Red-Orange
 D: Orange
-D♯ / E♭: Yellow-Orange / Darker Orange 
+D♯/E♭: Yellow-Orange
 E: Yellow
 F: Light Green
-F♯ / G♭: Forest Green / Darker Green
+F♯/G♭: Forest Green / Darker Green
 G: Teal / Cyan-Blue 
 G♯ / A♭: Blue / Darker Teal
 A: Indigo / Purple 
