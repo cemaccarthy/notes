@@ -10,4 +10,4 @@
 - [ ] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen should move with the cursor, Basically just make it so when the tab button is pressed it indents the list. 
 - [ ] Add syntax to change the style of the lists. 
   - [ ] Give options for having the icons be cirlces, 
-- [ ] Fix the bug where when a user is making checklists, and they add a regular bullet point bellow, and then they add another checkbox below that, it doesn't register. 
+- [ ] Fix the bug where when a user is making checklists, and they add a regular bullet point bellow, and then they add another checkbox below that, it doesn't register the new one as a checkbox because of the h
