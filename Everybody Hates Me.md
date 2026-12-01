@@ -8,7 +8,7 @@
   - Me and my girlfriend have gotten into some arguments and I have done some bad things / said some bad things when I'm angry or frustrated. 
   - Her family tells her that ~"they think I'm abusive"~. 
     - Unconfirmed as to what exact domestic violence I've done
-  - The fact that my girlfriend's mother has had several abusive p
+  - The fact that my girlfriend's mother has had several abusive previous partners in her life makes this fact even more upsetting, considering some of the things that they would do. 
 
 > ==How it makes me feel:== Upset because I try my very hardest to not cause harm anyone especially my own girlfriend. It would break my heart if I knew I hurt my girlfriend in a domestic violence sort-of way.    
 
@@ -30,3 +30,4 @@
     - the amount of mental will power one utilizes to "not be depressed anymore"
   - My parent's have told me I'm doing nothing with my life, and that I'm going to end up homeless on the street. They also keep telling me that they're going to stop supporting me, basically rendering me homeless. 
  
+> ==How it make me feel:==
