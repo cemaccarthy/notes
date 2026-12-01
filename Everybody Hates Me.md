@@ -30,4 +30,4 @@
     - the amount of mental will power one utilizes to "not be depressed anymore"
   - My parent's have told me I'm doing nothing with my life, and that I'm going to end up homeless on the street. They also keep telling me that they're going to stop supporting me, basically rendering me homeless. 
  
-> ==How it make me feel:== it is very hard feeling like your parents hate you. I want to feel like they love me, but all I see in their eyes is profound disappointment. I feel like a tremendously heavy boulder that is unformidible against even the strongest of heavy machinery,
+> ==How it make me feel:== it is very hard feeling like your parents hate you. I want to feel like they love me, but all I see in their eyes is profound disappointment. I feel like a tremendously heavy boulder that is unformidible against even the strongest of heavy machinery, that won't budge no matter what. I feel
