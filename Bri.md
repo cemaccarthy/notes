@@ -15,4 +15,4 @@
 
 > Why is Bri *confused* I acuse her of blatantly lying. Any rationale person would be just as concerned.
 
-The poem itself though is remarkably bad, and quite disappointing, so its understandable why she would be embaressed 
+The poem itself though is remarkably bad, and quite disappointing, so its understandable why she would be embarrassed.  
