@@ -8,10 +8,10 @@ In interpersonal settings, there is a pervasive pattern of grandiosity, need for
 
 - Having a grandiose sense of self-importance, such as exaggerating achievements and talents, expecting to be recognized as superior even without commensurate achievements
 - Preoccupation with fantasies of success, power, beauty, and idealization
-Belief in being "special" and that they can only be understood by or associated with other high-status people (or institutions)
-Demanding excessive admiration
-Sense of entitlement
-Exploitation behaviors
-Lack of empathy
-Envy towards others or belief that others are envious of them
-Arrogant, haughty behaviors and attitudes [1]
+- Belief in being "special" and that they can only be understood by or associated with other high-status people (or institutions)
+- Demanding excessive admiration
+- Sense of entitlement
+- Exploitation behaviors
+- Lack of empathy
+- Envy towards others or belief that others are envious of them
+- Arrogant, haughty behaviors and attitudes
