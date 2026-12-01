@@ -1,5 +1,1 @@
-```nomnoml
-[<actor>Bri
-] -- [<state>eats
-] --> [<class>Cake]
-```
+# Diagnosing my Borther (MacCarthy, Cai Thomas) With Nar
