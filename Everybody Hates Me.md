@@ -12,4 +12,4 @@
 
 2. **My Girlfriend's Friend**
   - My girlfriend texted her about me and they talked about how bad of a person I was and attacked my personality. They made fun of my interests, called me hurtful names behind my back, and made fun of me for dating my girlfriend. 
-  -  Her friend told my girlfriend she ~"feels bad we've been dating for two years"~. 
+  -  Her friend told my girlfriend she ~"feels bad we've been dating for two years"~.
