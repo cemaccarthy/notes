@@ -7,7 +7,7 @@
 In interpersonal settings, there is a pervasive pattern of grandiosity, need for admiration, and lack of empathy. This pattern of behaviors onsets in early adulthood and persists through various contexts. Clinical features include at least 5 of the following:
 
 - Having a grandiose sense of self-importance, such as exaggerating achievements and talents, expecting to be recognized as superior even without commensurate achievements
-  - He is currently studying musicology at the University of British Columbia. He has always thought of himself as a sort-of musical prodigy
+  - He is currently studying musicology at the University of British Columbia. He has always thought of himself as a sort-of musical prodigy, and he anticipated prior to enrolment to post-secondary education that he would see himself realize as a world renouned 
 - Preoccupation with fantasies of success, power, beauty, and idealization
 - Belief in being "special" and that they can only be understood by or associated with other high-status people (or institutions)
 - Demanding excessive admiration
