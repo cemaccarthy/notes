@@ -10,4 +10,6 @@
   - Also asked the LLM "how do I come out to my boyfriend as a lesbian"
 3. **Has a poem saved entitled ~"Sarah"~ about her leaving a guy, who's she's realized she is in love with**
   - Claims that the poem could be about a different Sarah, or about no one in specific in general
-  - Claims 
+  - Claims it was written in highschool
+    - The fact that it was written in highschool doesn't account for the fact that Bri added chord progression to it, turning into a song entitled Sarah. 
+> Why is Bri *confused* I acuse her of blantently lying
