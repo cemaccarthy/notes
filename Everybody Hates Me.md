@@ -9,3 +9,6 @@
   - Her family tells her that ~"they think I'm abusive"~. 
     - Unconfirmed as to what exact domestic violence I've done
 > ==How it makes me feel:== Upset because I try my very hardest to not cause harm anyone especially my own girlfriend. It would break my heart if I knew I hurt my girlfriend in a domestic violence sort-of way.    
+
+2. **My Girlfriend's Friend**
+  - My girlfriend texted her about me and they talked about how bad of a person I was and attacked my personality. They made fun o
