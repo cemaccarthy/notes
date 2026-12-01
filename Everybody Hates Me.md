@@ -8,7 +8,7 @@
   - Me and my girlfriend have gotten into some arguments and I have done some bad things / said some bad things when I'm angry or frustrated. 
   - Her family tells her that ~"they think I'm abusive"~. 
     - Unconfirmed as to what exact domestic violence I've done
-  
+  - The fact that my girlfriend's mother has had several abusive p
 
 > ==How it makes me feel:== Upset because I try my very hardest to not cause harm anyone especially my own girlfriend. It would break my heart if I knew I hurt my girlfriend in a domestic violence sort-of way.    
 
