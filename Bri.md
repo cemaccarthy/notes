@@ -12,4 +12,7 @@
   - Claims that the poem could be about a different Sarah, or about no one in specific in general
   - Claims it was written in highschool
     - The fact that it was written in highschool doesn't account for the fact that Bri added chord progression to it, turning into a song entitled Sarah. 
-> Why is Bri *confused* I acuse her of blatantly lying. Any rationale
+
+> Why is Bri *confused* I acuse her of blatantly lying. Any rationale person would be just as concerned.
+
+The poem itself though is remarkably bad, and quite disappointing. 
