@@ -23,4 +23,5 @@
 3. **My Parents**
   - I suffer from major-depressive disorder and my parents don't believe in the validity of the disorder. They believe that people *do* get sad, but there are factors in everyone's life that they have direct control overr to change this fact. Some of these factors include:
     - the amount of social interaction one gets
-    - the amount of time spent ex
+    - the amount of time spent exercising
+    - the amount of mental will pow one puts 
