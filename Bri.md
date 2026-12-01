@@ -7,3 +7,7 @@
   - Bri told Sarah that I "didn't get [she] only likes girls now"
 2. **Told the chinese LLM that ~Sarah~ was a potential romantic interest**
   - Claims she was confused, *only* because she was mad at me and nothing more
+  - Also asked the LLM "how do I come out to my boyfriend as a lesbian"
+3. **Has a poem saved entitled ~"Sarah"~ about her leaving a guy, who's she's realized she is in love with**
+  - Claims that the poem could be about a different Sarah, or about no one in specific in general
+  - Claims 
