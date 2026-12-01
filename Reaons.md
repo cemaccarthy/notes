@@ -10,4 +10,4 @@ I am a twenty-one year old male who suffers from major-depressive disorder (MDD)
 
 Growing up I had a relativly normal childhood, without any major life stressors that have occured. There was some trouble socially that precipitated when I was around the age of twelve. This is where my earliest symptoms of SAD and GAD became apparent, but there were no indications of MDD at this time. 
 
-In highschool, I had a lot of trouble socially, with anything social causing profound stress and anxiety. The anxiety mostly surrounding my fears of embarrassing myself infront of others. I often felt at this time that I wasn't equal   
+In highschool, I had a lot of trouble socially, with anything social causing profound stress and anxiety. The anxiety mostly surrounding my fears of embarrassing myself infront of others. I often felt at this time that I wasn't equal in value to my peers. I worried about future social interactions, and I also expirenced distress when those said social interaction would happen to occur. Panic attacks also started to appear during highschool, mostly 
