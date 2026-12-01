@@ -8,6 +8,8 @@
   - Me and my girlfriend have gotten into some arguments and I have done some bad things / said some bad things when I'm angry or frustrated. 
   - Her family tells her that ~"they think I'm abusive"~. 
     - Unconfirmed as to what exact domestic violence I've done
+  
+
 > ==How it makes me feel:== Upset because I try my very hardest to not cause harm anyone especially my own girlfriend. It would break my heart if I knew I hurt my girlfriend in a domestic violence sort-of way.    
 
 2. **My Girlfriend's Friend**
@@ -15,6 +17,7 @@
   -  Her friend told my girlfriend she ~"feels bad we've been dating for two years"~.
   - These text conversionations are **the nost hurtful things anyone has ever said about me**. 
   - My girlfriend confrimed that her friend didn't like me immediately after I told her I had broken her trust and look at her messages with her friend. 
+
     - I don't know if this is more proof that my girlfriend's friend thinks I'm evil, or if my girlfriend was just rightfully mad at me in the moment and decided to say that in order to make me feel bad. 
 > ==What I did:== I was talking to my girlfriend over the phone *(if i recall correctly)* and was unpset. I made the inappropriate decision to tell my girlfriend that I didn't think her mother getting physical counted as abuse. There is no good reason for why I said this, and I wasn't there, so it was not up to me whether or not what her mother did could be considered abuse. This also doesn't consider that fact that it doesn't matter what her mother even did, if my girlfriend says that what her mother did was harmful enough to be consider abuse, I should believe her.  
 
@@ -25,4 +28,5 @@
     - the amount of social interaction one gets
     - the amount of time spent exercising
     - the amount of mental will power one utilizes to "not be depressed anymore"
-  - My parent's have told me I'm doing nothing with my life, and that I'm going to end up homeless on the street. They also keep telling me that they're going to stop supporting me, basically rendering me homeless.  
+  - My parent's have told me I'm doing nothing with my life, and that I'm going to end up homeless on the street. They also keep telling me that they're going to stop supporting me, basically rendering me homeless. 
+ 
