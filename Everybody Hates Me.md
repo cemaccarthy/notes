@@ -32,4 +32,4 @@
  
 > ==How it make me feel:== it is very hard feeling like your parents hate you. I want to feel like they love me, but all I see in their eyes is profound disappointment. I feel like a tremendously heavy boulder that is unformidible against even the strongest of heavy machinery, that won't budge no matter what. I really do hate being depressed, and I need my parents now more than I ever have. It hurts not having that support. 
 
-> ==Viewing it from their persepective:== I can understand what it would be like for someone who doesn't ha
+> ==Viewing it from their persepective:== I can understand what it would be like for someone who doesn't have severe major-depressive disorder, trying to grasp how profoundly disabiling of a condition it really is. To help me understand their lack of awareness surounding my condition, I imagine 
