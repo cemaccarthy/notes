@@ -1,6 +1,6 @@
 # Bri
 
-Bri is a very cute girl who likes to learn about a lot of things, specifically, she likes to learn about:
+Bri is a very cute girl who likes to learn about a lot of things, because she is smart specifically, she likes to learn about:
 - geopolitics
 - marxism
 - music
@@ -11,7 +11,6 @@ Bri is a very cute girl who likes to learn about a lot of things, specifically, 
 
 Another cool thing about Bri is she is mentally ill. She has:
 - posttraumatic stress disorder (PTSD)
-  - +*trauma related disorder*
 - major-depressive disorder (MDD)
 - generalized anxiety disorder (GAD)
 - attention-deficit/hyperactivity disorder (ADHD)
