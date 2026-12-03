@@ -5,4 +5,3 @@
   - This is task A
 - [ ] Task B
   - This is task B
-
