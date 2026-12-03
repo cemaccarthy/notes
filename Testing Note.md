@@ -24,4 +24,10 @@
 
 > This is a quote block
 
-Quote blocks are very useful. You can use them for adding in quotes, obviously, but they also function for putting important text. 
+Quote blocks are very useful. You can use them for adding in quotes, obviously, but they also function for putting important text.
+
+```d2
+mark: "Mark Carney"
+prime_minister: "Prime Minister"
+mark -> prime_minister: "is the"
+```
