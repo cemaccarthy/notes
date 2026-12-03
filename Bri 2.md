@@ -11,5 +11,8 @@
 ```nomnoml
 [<actor id=bri>Bri
 ] - [<state>plays
-] -> [<class id=guitar>guitar]
+] -> [<class id=guitar>guitar
+] - [<state id=makes>makes
+] -> [<class id=music>music]
+[bri] - [makes]
 ```
