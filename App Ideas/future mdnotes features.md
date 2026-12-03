@@ -13,4 +13,4 @@
 - [x] Fix the bug where when a user is making checklists, and they add a regular bullet point bellow, and then they add another checkbox below that, it doesn't register the new one as a checkbox because of the bullet point above. 
 - [ ] Make is so when the user presses return from a bullet point, and a new one returns, if they haven't written anything, and they press return, get rid of the automatic bullet point that was created.
 - [ ] Adjust the pdf render so the quote blocks don't get rendered as a just a line, but make it so they look more similar to how they look in the read view, like a proper block
-- [ ] Add sound effects to all the buttons, some are missing for the settings button, information button, 
+- [ ] Add sound effects to all the buttons, some are missing for the settings button, information button, etc. 
