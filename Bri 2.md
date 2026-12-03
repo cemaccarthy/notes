@@ -7,3 +7,9 @@
 [bri] -> [<state>Plays
 ] -> [guitar]
 ```
+
+```nomnoml
+[<actor id=bri>Bri
+] -> [<state>plays
+] -> [<class id=guitar>guitar]
+```
