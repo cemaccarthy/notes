@@ -2,5 +2,8 @@
 
 ```nomnoml
 [<actor id=bri>Bri
-] ->likes [<abstract>Music]
+] ->likes [<abstract>Music
+] -> [<class id=guitar>Guitar]
+[bri] -> [<state>Plays
+] -> [guitar]
 ```
