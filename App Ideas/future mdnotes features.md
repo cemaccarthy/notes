@@ -14,4 +14,4 @@
 - [x] Make is so when the user presses return from a bullet point, and a new one returns, if they haven't written anything, and they press return, get rid of the automatic bullet point that was created.
 - [ ] Adjust the pdf render so the quote blocks don't get rendered as a just a line, but make it so they look more similar to how they look in the read view, like a proper block
 - [ ] Add sound effects to all the buttons, some are missing for the settings button, information button, etc. 
-- [ ] Add a small button in the corner of all the diagrams in the read view, to individually adjust their size of how they appear, and make it so that each note remembers the size for the diagrams. 
+- [ ] Add a small button in the corner of all the diagrams in the read view, to individually adjust their size of how they appear, and make it so that each note remembers the size for the diagrams. Do this just for read mode, having it not effect pdf exports. 
