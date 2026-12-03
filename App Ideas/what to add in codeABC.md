@@ -1,5 +1,5 @@
 # Features to Add to codeABC
-- [ ] Coloured Note Heads
+- [x] Coloured Note Heads
 
 >**Schema for Coloured Noteheads Feature**
 >C: Red 
