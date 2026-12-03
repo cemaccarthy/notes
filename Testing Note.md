@@ -23,3 +23,5 @@
   -<chevron> This point is a chevron shape  
 
 > This is a quote block
+
+Quote blocks are very useful. You can use them for adding in quotes, obviously, but they also function for putting important text. 
