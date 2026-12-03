@@ -5,3 +5,15 @@
   - This is task A
 - [ ] Task B
   - This is task B
+
+## A Shopping List
+- [ ] Eggs
+- [ ] Bread
+- [ ] Milk
+- [ ] Sugar
+- [ ] Pasta
+- [ ] Beef
+
+## Some Bullet Points
+- The sky is blue
+  - This is due to the fact that blue light scatters further in or atmosphere during the day time
