@@ -18,3 +18,6 @@
 - The sky is blue
   - This is due to the fact that blue light scatters further in or atmosphere during the day time
 - Mars has a red sky during the day, and a blue sunset and sunrise
+-<heart> I like this point
+-<star> This points a star
+  -<chevron> This point is a chevron shape  
