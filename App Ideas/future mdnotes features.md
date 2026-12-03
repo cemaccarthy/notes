@@ -7,7 +7,9 @@
     - [x] When you press the button to add a link, it should bring up a pop-up menu with inputs for the user to put the text that appears in the document, then one bellow the where the user puts the actual link to the website itself. 
 - [x] Add the diagram programming language D2 into the app just like nomnoml
 - [ ] Fix the end node and how it renders the same as the start node in nomnoml
-- [ ] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen should move with the cursor, Basically just make it so when the tab button is pressed it indents the list. 
+- [x] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen should move with the cursor, Basically just make it so when the tab button is pressed it indents the list. 
 - [ ] Add syntax to change the style of the lists. 
   - [ ] Give options for having the icons be cirlces, 
-- [ ] Fix the bug where when a user is making checklists, and they add a regular bullet point bellow, and then they add another checkbox below that, it doesn't register the new one as a checkbox because of the bullet point above. 
+- [x] Fix the bug where when a user is making checklists, and they add a regular bullet point bellow, and then they add another checkbox below that, it doesn't register the new one as a checkbox because of the bullet point above. 
+- [ ] Make is so when the user presses return from a bullet point, and a new one returns, if they haven't written anything, and they press return, get rid of the automatic bullet point that was created.
+  - [ ] Add
