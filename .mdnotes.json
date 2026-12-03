@@ -14,7 +14,6 @@
   "PTSD Trauma Response Article.md": -3,
   "Philosophy/Aesthetics/Formalism/Overview of Formalism in Aesthetics.md": -3.5,
   "Testing Note.md": -10,
-  "Why I'm Not Leaving Pica.md": -13,
   "nomnoml-syntax-guide.md": -2
  },
  "times": {
@@ -62,13 +61,14 @@
    1796281135,
    1796292395
   ],
-  "Why I'm Not Leaving Pica.md": [
-   1796297524,
-   1796298202
-  ],
   "nomnoml-syntax-guide.md": [
    1795915472,
    1795915661
   ]
+ },
+ "diagrams": {
+  "Testing Note.md": {
+   "0": 30
+  }
  }
 }
