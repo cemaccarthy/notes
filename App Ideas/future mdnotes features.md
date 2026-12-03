@@ -8,8 +8,7 @@
 - [x] Add the diagram programming language D2 into the app just like nomnoml
 - [ ] Fix the end node and how it renders the same as the start node in nomnoml
 - [x] Make it so when a list is being written, when a user presses the return key to move to the next line, and they press the tab button, the hyphen should move with the cursor, Basically just make it so when the tab button is pressed it indents the list. 
-- [ ] Add syntax to change the style of the lists.
-  - [ ] Add the 
-  - [ ] Give options for having the icons be cirlces, 
+- [ ] Add syntax to change the style of the lists. This includes adding new shapes and such. The current default system for the bullet points should stay the same, this should be for the user
+  - [ ] Add the syntax, and a guide to all the syntax in general, to the infromtion button.  
 - [x] Fix the bug where when a user is making checklists, and they add a regular bullet point bellow, and then they add another checkbox below that, it doesn't register the new one as a checkbox because of the bullet point above. 
 - [ ] Make is so when the user presses return from a bullet point, and a new one returns, if they haven't written anything, and they press return, get rid of the automatic bullet point that was created.
