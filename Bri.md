@@ -16,3 +16,6 @@ Another cool thing about Bri is she is mentally ill. She has:
 - attention-deficit/hyperactivity disorder (ADHD)
 - autism spectrum disorder (ASD)
 - anorexia nervosa
+  - binge purge subtype
+
+I also have an eating disorder myself, called pica. While it's similar to anorexia nervosa for me in the sense that both myself and a sufferer of anorexia nervosa
