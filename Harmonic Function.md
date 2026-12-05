@@ -12,6 +12,11 @@ Musicians use roman numerals to represent the chords that can be built within a 
 -<circle> ~Uppercase~ roman numerals are used for *major chords*
 -<circle> ~Lowercase~ roman numerals are used for *minor chords*
 -<circle> ~The degree symbol~ (°) is placed next to a roman numeral to denote that the quality of the chord is *diminished*
--<circle> 
+
+### The Basic Chords Built with Roman Numerals
+
+| Numeral | Chord in C Major | What it Sounds Like |
+|---------|------------------|---------------------|
+| I       | C
 
 
