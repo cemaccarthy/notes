@@ -9,4 +9,9 @@
 
 Musicians use roman numerals to represent the chords that can be built within a scale, only using the notes within that scale
 
--<circle> ~Uppercase~ roman numerals are used for 
+-<circle> ~Uppercase~ roman numerals are used for *major chords*
+-<circle> ~Lowercase~ roman numerals are used for *minor chords*
+-<circle> ~The degree symbol~ (°) is placed next to a roman numeral to denote that the quality of the chord is *diminished*
+-<circle> 
+
+
