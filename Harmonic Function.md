@@ -22,6 +22,9 @@ Musicians use roman numerals to represent the chords that can be built within a 
 | iii     | E Minor          | Darker              |
 | IV      | F Major          | Bright and Open     |
 | V       | G Major          | Bright and Restless |
-| vi 
+| vi      | A Minor          | Sad, Gentle         |
+| vii°    | B Diminished     | Tense, Unstable     |
+
+
 
 
