@@ -3,4 +3,7 @@
 ## I. Introduction
 
 -<circle> **Note:** a single sound *(e.g. a C or a G)*
--<circle> 
+-<circle> **Chord:** three or more notes played at once
+-<circle> **Key:** the tonal centre of a piece
+-<circle> **Scale:** the notes that belong to a key a or to a mode
+
