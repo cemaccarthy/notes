@@ -7,3 +7,5 @@
 -<circle> **Key:** the tonal centre of a piece
 -<circle> **Scale:** the notes that belong to a key a or to a mode
 
+> Musicians use roman numerals to represent the chords that can be built within a scale, only using the notes within that scale
+
