@@ -20,5 +20,8 @@ Musicians use roman numerals to represent the chords that can be built within a 
 | I       | C Major          | Bright and Stable   |
 | ii      | D Minor          | Soft and Darker     |
 | iii     | E Minor          | Darker              |
+| IV      | F Major          | Bright and Open     |
+| V       | G Major          | Bright and Restless |
+| vi 
 
 
