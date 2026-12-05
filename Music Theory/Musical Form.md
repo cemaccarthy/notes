@@ -2,4 +2,5 @@
 
 > **Musical form** is the *natural result* of ~what the music wants to do~.
 
-## I. Fundamental 
+## I. Fundamental Principles
+
