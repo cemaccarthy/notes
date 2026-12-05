@@ -25,6 +25,6 @@ Musicians use roman numerals to represent the chords that can be built within a 
 | vi      | A Minor          | Sad, Gentle         |
 | vii°    | B Diminished     | Tense, Unstable     |
 
-
+December 4<sup>th</sup> 
 
 
