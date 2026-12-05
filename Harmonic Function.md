@@ -17,6 +17,8 @@ Musicians use roman numerals to represent the chords that can be built within a 
 
 | Numeral | Chord in C Major | What it Sounds Like |
 |---------|------------------|---------------------|
-| I       | C
+| I       | C Major          | Bright and Stable   |
+| ii      | D Minor          | Soft and Darker     |
+| iii     | E Minor          | Darker              |
 
 
