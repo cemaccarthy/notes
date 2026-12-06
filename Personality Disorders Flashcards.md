@@ -1,6 +1,6 @@
 # Personality Disorders: Flashcards
 
-### General Criteria & Concepts
+## General Criteria & Concepts
 
 Q: What is the DSM-5 definition of a personality disorder?
 A: An enduring pattern of inner experience and behavior that deviates markedly from the expectations of the individual's culture, is pervasive and inflexible, begins by adolescence or early adulthood, is stable over time, and leads to distress or impairment.
@@ -30,53 +30,55 @@ Q: Can a personality disorder be diagnosed before age 18?
 A: Yes, if the maladaptive traits are pervasive, persistent, and unlikely to be limited to a developmental stage — present for at least 1 year. Exception: antisocial PD can never be diagnosed before 18.
 
 Q: Why shouldn't you diagnose a PD based only on behavior during a major depressive or psychotic episode?
-**A:** State-dependent symptoms can mimic personality traits; the pattern must be evident outside of episodes and stable across time and situations.
+A: State-dependent symptoms can mimic personality traits; the pattern must be evident outside of episodes and stable across time and situations.
 
-### Cluster A — Odd/Eccentric (11–20)
 
-**11. Q:** What is the core feature of paranoid PD?
-**A:** Pervasive distrust and suspiciousness of others, such that their motives are interpreted as malevolent, beginning by early adulthood.
+## Cluster A — Odd/Eccentric (11–20)
 
-**12. Q:** What is the criteria threshold for paranoid PD?
-**A:** At least 4 of 7 criteria.
+Q: What is the core feature of paranoid PD?
+A: Pervasive distrust and suspiciousness of others, such that their motives are interpreted as malevolent, beginning by early adulthood.
 
-**13. Q:** Name several paranoid PD criteria.
-**A:** Suspects exploitation/deception without basis; preoccupied with doubts about others' loyalty; reluctant to confide; reads hidden demeaning meanings into benign remarks; bears grudges; perceives attacks on reputation and counterattacks; recurrent unjustified suspicions of a partner's fidelity.
+Q: What is the criteria threshold for paranoid PD?
+A: At least 4 of 7 criteria.
 
-**14. Q:** What is the core feature of schizoid PD?
-**A:** Detachment from social relationships and a restricted range of emotional expression — the person genuinely prefers solitude (≥4 of 7 criteria).
+Q: Name several paranoid PD criteria.
+A: Suspects exploitation/deception without basis; preoccupied with doubts about others' loyalty; reluctant to confide; reads hidden demeaning meanings into benign remarks; bears grudges; perceives attacks on reputation and counterattacks; recurrent unjustified suspicions of a partner's fidelity.
 
-**15. Q:** Name several schizoid PD criteria.
-**A:** Neither desires nor enjoys close relationships; almost always chooses solitary activities; little interest in sexual experiences; takes pleasure in few activities; lacks close friends; indifferent to praise or criticism; emotional coldness or flattened affect.
+Q: What is the core feature of schizoid PD?
+A: Detachment from social relationships and a restricted range of emotional expression — the person genuinely prefers solitude (≥4 of 7 criteria).
 
-**16. Q:** What is the core feature of schizotypal PD?
-**A:** Social/interpersonal deficits with acute discomfort in close relationships, plus cognitive or perceptual distortions and eccentric behavior.
+Q: Name several schizoid PD criteria.
+A: Neither desires nor enjoys close relationships; almost always chooses solitary activities; little interest in sexual experiences; takes pleasure in few activities; lacks close friends; indifferent to praise or criticism; emotional coldness or flattened affect.
 
-**17. Q:** What is the schizotypal threshold, and what are example criteria?
-**A:** ≥5 of 9: ideas of reference; odd beliefs/magical thinking; unusual perceptual experiences; odd thinking and speech; suspiciousness; inappropriate or constricted affect; odd appearance/behavior; lack of close friends; excessive social anxiety rooted in paranoid fears.
+Q: What is the core feature of schizotypal PD?
+A: Social/interpersonal deficits with acute discomfort in close relationships, plus cognitive or perceptual distortions and eccentric behavior.
 
-**18. Q:** What's the difference between magical thinking and ideas of reference?
-**A:** Magical thinking = believing one's thoughts, words, or actions can influence events in defiance of normal causality (telepathy, "sixth sense"). Ideas of reference = interpreting casual incidents as having special personal meaning (but not fixed delusions).
+Q: What is the schizotypal threshold, and what are example criteria?
+A: ≥5 of 9: ideas of reference; odd beliefs/magical thinking; unusual perceptual experiences; odd thinking and speech; suspiciousness; inappropriate or constricted affect; odd appearance/behavior; lack of close friends; excessive social anxiety rooted in paranoid fears.
 
-**19. Q:** Schizoid vs. avoidant PD — what's the key difference?
-**A:** Schizoid: no desire for close relationships. Avoidant: wants relationships but avoids them out of fear of rejection and criticism.
+Q: What's the difference between magical thinking and ideas of reference?
+A: Magical thinking = believing one's thoughts, words, or actions can influence events in defiance of normal causality (telepathy, "sixth sense"). Ideas of reference = interpreting casual incidents as having special personal meaning (but not fixed delusions).
 
-**20. Q:** Which Cluster A disorder is most strongly linked to schizophrenia?
-**A:** Schizotypal PD — it's considered part of the schizophrenia spectrum and is more common in first-degree relatives of people with schizophrenia.
+Q: Schizoid vs. avoidant PD — what's the key difference?
+A: Schizoid: no desire for close relationships. Avoidant: wants relationships but avoids them out of fear of rejection and criticism.
 
-### Cluster B — Dramatic/Erratic (21–33)
+Q: Which Cluster A disorder is most strongly linked to schizophrenia?
+A: Schizotypal PD — it's considered part of the schizophrenia spectrum and is more common in first-degree relatives of people with schizophrenia.
 
-**21. Q:** What is the core feature of antisocial PD?
-**A:** A pervasive pattern of disregard for and violation of the rights of others, occurring since age 15.
 
-**22. Q:** What are the age/developmental requirements for antisocial PD?
-**A:** The person must be at least 18, with evidence of conduct disorder before age 15, and meet ≥3 of 7 criteria.
+## Cluster B — Dramatic/Erratic (21–33)
 
-**23. Q:** Name several antisocial PD criteria.
-**A:** Repeated unlawful acts; deceitfulness (lies, aliases, conning); impulsivity/failure to plan ahead; irritability and aggressiveness; reckless disregard for safety; consistent irresponsibility (work, finances); lack of remorse.
+Q: What is the core feature of antisocial PD?
+A: A pervasive pattern of disregard for and violation of the rights of others, occurring since age 15.
 
-**24. Q:** What is the core feature of borderline PD?
-**A:** Pervasive instability of interpersonal relationships, self-image, and affects, plus marked impulsivity, beginning by early adulthood.
+Q: What are the age/developmental requirements for antisocial PD?
+A: The person must be at least 18, with evidence of conduct disorder before age 15, and meet ≥3 of 7 criteria.
+
+Q: Name several antisocial PD criteria.
+A: Repeated unlawful acts; deceitfulness (lies, aliases, conning); impulsivity/failure to plan ahead; irritability and aggressiveness; reckless disregard for safety; consistent irresponsibility (work, finances); lack of remorse.
+
+Q: What is the core feature of borderline PD?
+A: Pervasive instability of interpersonal relationships, self-image, and affects, plus marked impulsivity, beginning by early adulthood.
 
 **25. Q:** What is the criteria threshold for borderline PD?
 **A:** At least 5 of 9 criteria.
