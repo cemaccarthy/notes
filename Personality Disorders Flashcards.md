@@ -129,36 +129,37 @@ Q: Name several OCPD criteria.
 A: Preoccupation with details/rules/lists; perfectionism that interferes with task completion; excessive devotion to work; rigid morality; can't discard worthless objects; reluctance to delegate; miserly spending; rigidity and stubbornness.
 
 Q: OCPD vs. OCD — what's the difference?
-**A:** OCD involves true obsessions and compulsions and is usually ego-dystonic (unwanted). OCPD is a pervasive personality style without true obsessions/compulsions, and is ego-syntonic (experienced as "the right way to be").
+A: OCD involves true obsessions and compulsions and is usually ego-dystonic (unwanted). OCPD is a pervasive personality style without true obsessions/compulsions, and is ego-syntonic (experienced as "the right way to be").
 
-**41. Q:** Avoidant vs. dependent PD — what's the key difference?
-**A:** Avoidant: responds to fear of rejection by withdrawing from relationships. Dependent: responds to fear of abandonment by clinging and seeking caretakers.
+Q: Avoidant vs. dependent PD — what's the key difference?
+A: Avoidant: responds to fear of rejection by withdrawing from relationships. Dependent: responds to fear of abandonment by clinging and seeking caretakers.
 
-**42. Q:** Which PD is often found to be the most prevalent in community studies?
-**A:** OCPD — estimates commonly range from ~2–8% depending on the survey, and some meta-analyses report rates of 10% or higher [[12]].
+Q: Which PD is often found to be the most prevalent in community studies?
+A: OCPD — estimates commonly range from ~2–8% depending on the survey, and some meta-analyses report rates of 10% or higher [[12]].
 
-### Models, Differentials & Extras (43–50)
 
-**43. Q:** What is the DSM-5 Section III "alternative model" for personality disorders?
-**A:** A hybrid dimensional–categorical model: Criterion A = level of personality functioning, Criterion B = pathological personality traits; it retains six PDs — antisocial, avoidant, borderline, narcissistic, obsessive-compulsive, and schizotypal [[6]].
+## Models, Differentials & Extras (43–50)
 
-**44. Q:** In the alternative model, Criterion A assesses functioning in which areas?
-**A:** Self-functioning (identity, self-direction) and interpersonal functioning (empathy, intimacy) — moderate or greater impairment is required.
+Q: What is the DSM-5 Section III "alternative model" for personality disorders?
+A: A hybrid dimensional–categorical model: Criterion A = level of personality functioning, Criterion B = pathological personality traits; it retains six PDs — antisocial, avoidant, borderline, narcissistic, obsessive-compulsive, and schizotypal [[6]].
 
-**45. Q:** What are the five pathological trait domains in the alternative model?
-**A:** Negative Affectivity, Detachment, Antagonism, Disinhibition, and Psychoticism — comprising 25 trait facets total [[20]].
+Q: In the alternative model, Criterion A assesses functioning in which areas?
+A: Self-functioning (identity, self-direction) and interpersonal functioning (empathy, intimacy) — moderate or greater impairment is required.
 
-**46. Q:** Roughly what proportion of the population meets criteria for any personality disorder?
-**A:** Around 9–10% in U.S. community surveys, though estimates vary considerably by study, method, and country.
+Q: What are the five pathological trait domains in the alternative model?
+A: Negative Affectivity, Detachment, Antagonism, Disinhibition, and Psychoticism — comprising 25 trait facets total [[20]].
 
-**47. Q:** What is "personality change due to another medical condition"?
-**A:** A persistent personality disturbance judged to be a direct physiological consequence of a medical condition (e.g., frontal lobe injury or tumor) — it is not classified as a personality disorder.
+Q: Roughly what proportion of the population meets criteria for any personality disorder?
+A: Around 9–10% in U.S. community surveys, though estimates vary considerably by study, method, and country.
 
-**48. Q:** When do you use "other specified" or "unspecified personality disorder"?
-**A:** When general PD criteria are met with distress/impairment, but the pattern doesn't match any single specific PD (e.g., mixed traits from several); the clinician may or may not state the reason.
+Q: What is "personality change due to another medical condition"?
+A: A persistent personality disturbance judged to be a direct physiological consequence of a medical condition (e.g., frontal lobe injury or tumor) — it is not classified as a personality disorder.
 
-**49. Q:** Which psychotherapy has the strongest evidence base for borderline PD?
-**A:** Dialectical behavior therapy (DBT); other supported options include mentalization-based therapy, transference-focused therapy, and schema therapy.
+Q: When do you use "other specified" or "unspecified personality disorder"?
+A: When general PD criteria are met with distress/impairment, but the pattern doesn't match any single specific PD (e.g., mixed traits from several); the clinician may or may not state the reason.
 
-**50. Q:** What's a common mnemonic for the three clusters?
-**A:** A = "weird" (odd/eccentric), B = "wild" (dramatic/erratic), C = "worried" (anxious/fearful).
+Q: Which psychotherapy has the strongest evidence base for borderline PD?
+A: Dialectical behavior therapy (DBT); other supported options include mentalization-based therapy, transference-focused therapy, and schema therapy.
+
+Q: What's a common mnemonic for the three clusters?
+A: A = "weird" (odd/eccentric), B = "wild" (dramatic/erratic), C = "worried" (anxious/fearful).
