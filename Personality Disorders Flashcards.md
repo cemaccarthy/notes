@@ -80,54 +80,55 @@ A: Repeated unlawful acts; deceitfulness (lies, aliases, conning); impulsivity/f
 Q: What is the core feature of borderline PD?
 A: Pervasive instability of interpersonal relationships, self-image, and affects, plus marked impulsivity, beginning by early adulthood.
 
-**25. Q:** What is the criteria threshold for borderline PD?
-**A:** At least 5 of 9 criteria.
+Q: What is the criteria threshold for borderline PD?
+A: At least 5 of 9 criteria.
 
-**26. Q:** Name several borderline PD criteria.
-**A:** Frantic efforts to avoid abandonment; unstable relationships alternating idealization/devaluation; identity disturbance; impulsivity in ≥2 self-damaging areas; recurrent suicidal behavior or self-harm; affective instability (hours to days); chronic emptiness; inappropriate intense anger; transient stress-related paranoia or dissociation.
+Q: Name several borderline PD criteria.
+A: Frantic efforts to avoid abandonment; unstable relationships alternating idealization/devaluation; identity disturbance; impulsivity in ≥2 self-damaging areas; recurrent suicidal behavior or self-harm; affective instability (hours to days); chronic emptiness; inappropriate intense anger; transient stress-related paranoia or dissociation.
 
-**27. Q:** What is "splitting" in borderline PD?
-**A:** Alternating between extremes of idealization and devaluation of the same person.
+Q: What is "splitting" in borderline PD?
+A: Alternating between extremes of idealization and devaluation of the same person.
 
-**28. Q:** What is the core feature of histrionic PD?
-**A:** Pervasive excessive emotionality and attention-seeking (≥5 of 8 criteria).
+Q: What is the core feature of histrionic PD?
+A: Pervasive excessive emotionality and attention-seeking (≥5 of 8 criteria).
 
-**29. Q:** Name several histrionic PD criteria.
-**A:** Uncomfortable when not the center of attention; inappropriate seductive/provocative behavior; shallow, rapidly shifting emotions; uses appearance to draw attention; impressionistic, vague speech; theatrical self-dramatization; suggestibility; considers relationships more intimate than they are.
+Q: Name several histrionic PD criteria.
+A: Uncomfortable when not the center of attention; inappropriate seductive/provocative behavior; shallow, rapidly shifting emotions; uses appearance to draw attention; impressionistic, vague speech; theatrical self-dramatization; suggestibility; considers relationships more intimate than they are.
 
-**30. Q:** What is the core feature of narcissistic PD?
-**A:** Pervasive grandiosity, need for admiration, and lack of empathy (≥5 of 9 criteria).
+Q: What is the core feature of narcissistic PD?
+A: Pervasive grandiosity, need for admiration, and lack of empathy (≥5 of 9 criteria).
 
-**31. Q:** Name several narcissistic PD criteria.
-**A:** Grandiose self-importance; fantasies of unlimited success/power/beauty; believes self is "special" and unique; requires excessive admiration; entitlement; interpersonally exploitative; lacks empathy; envious (or believes others envy them); arrogant, haughty attitudes.
+Q: Name several narcissistic PD criteria.
+A: Grandiose self-importance; fantasies of unlimited success/power/beauty; believes self is "special" and unique; requires excessive admiration; entitlement; interpersonally exploitative; lacks empathy; envious (or believes others envy them); arrogant, haughty attitudes.
 
-**32. Q:** How do you distinguish borderline from histrionic PD?
-**A:** Both are dramatic/emotional, but BPD adds identity disturbance, chronic emptiness, self-harm, and angry disruptions of relationships; histrionic PD centers on attention-seeking without those self-destructive and identity features.
+Q: How do you distinguish borderline from histrionic PD?
+A: Both are dramatic/emotional, but BPD adds identity disturbance, chronic emptiness, self-harm, and angry disruptions of relationships; histrionic PD centers on attention-seeking without those self-destructive and identity features.
 
-**33. Q:** What are the sex-ratio patterns for antisocial vs. borderline PD?
-**A:** Antisocial PD is more common in males. BPD is diagnosed predominantly in females in clinical settings (~75%), though community samples suggest roughly equal rates.
+Q: What are the sex-ratio patterns for antisocial vs. borderline PD?
+A: Antisocial PD is more common in males. BPD is diagnosed predominantly in females in clinical settings (~75%), though community samples suggest roughly equal rates.
 
-### Cluster C — Anxious/Fearful (34–42)
 
-**34. Q:** What is the core feature of avoidant PD?
-**A:** Social inhibition, feelings of inadequacy, and hypersensitivity to negative evaluation (≥4 of 7 criteria).
+## Cluster C — Anxious/Fearful (34–42)
 
-**35. Q:** Name several avoidant PD criteria.
-**A:** Avoids occupational activities involving interpersonal contact; unwilling to get involved unless certain of being liked; restraint in intimate relationships for fear of shame; preoccupation with criticism/rejection; inhibition in new interpersonal situations; views self as socially inept or inferior; reluctance to take personal risks.
+Q: What is the core feature of avoidant PD?
+A: Social inhibition, feelings of inadequacy, and hypersensitivity to negative evaluation (≥4 of 7 criteria).
 
-**36. Q:** What is the core feature of dependent PD?
-**A:** A pervasive, excessive need to be taken care of, leading to submissive, clinging behavior and fears of separation (≥5 of 8 criteria).
+Q: Name several avoidant PD criteria.
+A: Avoids occupational activities involving interpersonal contact; unwilling to get involved unless certain of being liked; restraint in intimate relationships for fear of shame; preoccupation with criticism/rejection; inhibition in new interpersonal situations; views self as socially inept or inferior; reluctance to take personal risks.
 
-**37. Q:** Name several dependent PD criteria.
-**A:** Can't make everyday decisions without advice/reassurance; needs others to assume responsibility; fears expressing disagreement; difficulty initiating projects; goes to excessive lengths for nurturance; feels helpless when alone; urgently seeks a replacement relationship; unrealistically preoccupied with fears of being left to care for self.
+Q: What is the core feature of dependent PD?
+A: A pervasive, excessive need to be taken care of, leading to submissive, clinging behavior and fears of separation (≥5 of 8 criteria).
 
-**38. Q:** What is the core feature of obsessive-compulsive PD?
-**A:** Preoccupation with orderliness, perfectionism, and mental/interpersonal control, at the expense of flexibility, openness, and efficiency (≥4 of 8 criteria).
+Q: Name several dependent PD criteria.
+A: Can't make everyday decisions without advice/reassurance; needs others to assume responsibility; fears expressing disagreement; difficulty initiating projects; goes to excessive lengths for nurturance; feels helpless when alone; urgently seeks a replacement relationship; unrealistically preoccupied with fears of being left to care for self.
 
-**39. Q:** Name several OCPD criteria.
-**A:** Preoccupation with details/rules/lists; perfectionism that interferes with task completion; excessive devotion to work; rigid morality; can't discard worthless objects; reluctance to delegate; miserly spending; rigidity and stubbornness.
+Q: What is the core feature of obsessive-compulsive PD?
+A: Preoccupation with orderliness, perfectionism, and mental/interpersonal control, at the expense of flexibility, openness, and efficiency (≥4 of 8 criteria).
 
-**40. Q:** OCPD vs. OCD — what's the difference?
+Q: Name several OCPD criteria.
+A: Preoccupation with details/rules/lists; perfectionism that interferes with task completion; excessive devotion to work; rigid morality; can't discard worthless objects; reluctance to delegate; miserly spending; rigidity and stubbornness.
+
+Q: OCPD vs. OCD — what's the difference?
 **A:** OCD involves true obsessions and compulsions and is usually ego-dystonic (unwanted). OCPD is a pervasive personality style without true obsessions/compulsions, and is ego-syntonic (experienced as "the right way to be").
 
 **41. Q:** Avoidant vs. dependent PD — what's the key difference?
