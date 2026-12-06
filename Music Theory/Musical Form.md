@@ -4,4 +4,3 @@
 
 ## I. Fundamental Principles
 
-1<sup>st</sup>
