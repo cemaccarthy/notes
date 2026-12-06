@@ -1,3 +1,4 @@
 ## Personality Disorders: Flashcards
 
-Q:
+Q: What is the DSM-V definition of a personality disorder?
+A: 
