@@ -1,2 +1,0 @@
-# Harmonic Function Flashcards
-
