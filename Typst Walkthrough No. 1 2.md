@@ -67,4 +67,8 @@ Keeping one is less about precision and more about rhythm.
 
   -<chevron> Notice that the first three lines end up as one flowing paragraph. Typst ~treats a single line break~ in your source **like a space**. That's deliberate, because it lets you break lines wherever is comfortable in your editor (some people like one sentence per line, which makes version control diffs lovely) without affecting the output.
   -<chevron> To start a new paragraph, leave a blank line, as in the example above before the last sentence.
-  -<chevron> 
+  -<chevron> If you really do want a line break inside a paragraph, say in an address or a poem, end the line with a backslash:
+
+```typst
+
+```
