@@ -193,4 +193,26 @@ type(x)  repr(x)
 
 ---
 
-## 
+## Set Rules (Defualt)
+
+```typst
+#set page(
+  paper: "a4",                 // "us-letter", ...
+  margin: (x: 2cm, y: 2.5cm),
+  numbering: "1",              // "i", "1 / 1"
+  number-align: center,
+  header: [My Report #h(1fr) Draft],
+  columns: 1,
+  flipped: false,
+)
+#set text(font: "New Computer Modern", size: 11pt, lang: "en", fill: black)
+#set par(justify: true, leading: 0.65em, first-line-indent: 1.2em, spacing: 1.2em)
+#set heading(numbering: "1.1.")
+#set list(marker: [–], indent: 1em)
+#set enum(numbering: "a)")
+#set figure(gap: 1em)
+#set image(width: 80%)
+#set table(stroke: 0.5pt, inset: 6pt)
+#set document(title: "My Doc", author: "Me")
+```
+
