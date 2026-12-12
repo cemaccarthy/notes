@@ -290,4 +290,4 @@ type(x)  repr(x)
 | `pagebreak()`, `pagebreak(weak: true)` | New page |
 | `colbreak()` | New column |
 | `box(...)` | Inline container |
-| `block(fill:, inset:, radius:, )`
+| `block(fill:, inset:, radius:, stroke:, width:, )`
