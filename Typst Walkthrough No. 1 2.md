@@ -110,5 +110,10 @@ A sourdough starter is a living culture of wild yeast and bacteria.
   -<chevron> Lists come in three flavours, and each has its own little marker.
     1. ==Use a hyphen for an unordered list:==
 ```typst
-
+You will need:
+- a glass jar
+- flour (whole wheat or rye gets things going fastest)
+- water
+- patience
 ```
+      -<arrow> 
