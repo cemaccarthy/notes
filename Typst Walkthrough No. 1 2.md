@@ -108,7 +108,7 @@ A sourdough starter is a living culture of wild yeast and bacteria.
 
 **C.** ==<orange>**Lists**==
   -<chevron> Lists come in three flavours, and each has its own little marker.
-    1. ==Use a hyphen for an unordered list:==
+    1. ==~Use a hyphen for an unordered list:~==
 ```typst
 You will need:
 - a glass jar
@@ -118,4 +118,5 @@ You will need:
 ```
       -<arrow> Indent an item to nest it under the one above. Typst works out the structure from your indentation, so there's no special syntax to remember.
 
-    2. ====
+    2. ==~Ordered Lists~==
+      -<chevron> 
