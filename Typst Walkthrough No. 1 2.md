@@ -242,4 +242,10 @@ A set rule says, *"from here on, whenever you use this function, use these argum
   -<chevron> Font choice sets the whole mood of a document, so it's worth a moment's thought. New Computer Modern gives the classic academic look that LaTeX users will recognize instantly. Typst's own default, Libertinus Serif, is a bit warmer and more bookish. Both come bundled with Typst, so they'll work everywhere without any extra setup.
   -<chevron> For a friendly report about bread, something warmer still would also suit. If you have other fonts installed (or you're on the web app, which offers a large library), try swapping in a few and watching the preview. That instant feedback is one of the real joys of Typst. To see what's available from the command line, run `typst fonts`.
 
-2. ==<blue>==
+2. ==<blue>~Font Size & Language~==
+
+```typst
+
+```
+
+  -<chevron> 
