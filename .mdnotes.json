@@ -12,6 +12,7 @@
   "Borderline Personality Disorder.md": -16,
   "Bri 2.md": -12,
   "Bri.md": -11,
+  "Brief Guide to Typst.md": -24,
   "D2 Test.md": -9,
   "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": -1,
   "Harmonic Function.md": -14,
@@ -20,7 +21,6 @@
   "PTSD Trauma Response Article.md": -3,
   "Personality Disorders Flashcards.md": -17,
   "Testing Note.md": -10,
-  "Typst Guide.md": -21,
   "chord-functions-for-beginners.md": -13,
   "nomnoml-syntax-guide.md": -2
  },
@@ -61,6 +61,10 @@
    1796282024,
    1796282694
   ],
+  "Brief Guide to Typst.md": [
+   1797104217,
+   1797104227
+  ],
   "D2 Test.md": [
    1796055552,
    1796055673
@@ -92,10 +96,6 @@
   "Testing Note.md": [
    1796281135,
    1796337494
-  ],
-  "Typst Guide.md": [
-   1797094056,
-   1797094383
   ],
   "chord-functions-for-beginners.md": [
    1796433754,
