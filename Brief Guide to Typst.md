@@ -91,6 +91,7 @@
 
 ## III. Scripting 
 
+### ==<green>Values & Types==
 ```typst
 # let n = 42
 # let f = 3.14
