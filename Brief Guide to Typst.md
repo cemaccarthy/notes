@@ -92,6 +92,6 @@
 ## III. Scripting 
 
 ```typst
-# let n=42
-
+# let n = 42
+#
 ```
