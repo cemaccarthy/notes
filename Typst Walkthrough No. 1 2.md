@@ -272,4 +272,6 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 #set heading(numbering: "1.1")
 ```
 
--<chevron> 
+-<chevron> Remember numbering patterns from the page numbers? Same idea here. Now your sections read "1 Introduction," "2 Daily Care," "2.1 Feeding," and so on. Try `"I.a"` for a more old-fashioned outline feel, or `"1.1."` if you like a trailing dot.
+
+Numbering isn't only cosmetic. As Section 8 shows, you need numbered headings if you want to write "see Section 2" and have Typst fill in the number for you.
