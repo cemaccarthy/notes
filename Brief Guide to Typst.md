@@ -73,4 +73,5 @@
 | `lr(( ... ))` | Autosized delimiters (usually automatic) |
 | `hat(x)`, `tilde(x)`, `dot(x)`, `overline(x)`, `arrow(v)` | Accents |
 | `overbrace(x, "label")`, `underbrace(...)` | Braces |
-| `&`, `\` | Aligh
+| `&`, `\` | Alignment points and line breakers |
+| ``
