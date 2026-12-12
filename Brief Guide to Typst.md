@@ -284,4 +284,4 @@ type(x)  repr(x)
 
 | Function | Use |
 ------------------
-`align`
+| `align(centre)[...]` | 
