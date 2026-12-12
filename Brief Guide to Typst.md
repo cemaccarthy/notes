@@ -238,3 +238,4 @@ type(x)  repr(x)
 #show: rest => columns(2, rest)                  // "everything" show rule
 ```
 
+Inside it ``=> ..`. you can read element fields such as it.body, it.level, it.numbering, it.text (raw), and it.caption. Returning it keeps the default rendering.
