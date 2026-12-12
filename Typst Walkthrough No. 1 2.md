@@ -165,5 +165,7 @@ Two plus two is #(2 + 2).
   -<chevron> Most of what you do in code mode is call ==**functions**==. Typst comes with lots of them, and they look the way you'd expect:
 
 ```typst
+#text(fill: green)[This sentence is a healthy shade of green.]
 
+#lorem(30)
 ```
