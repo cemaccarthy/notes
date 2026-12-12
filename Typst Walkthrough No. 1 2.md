@@ -140,4 +140,4 @@ You will need:
 / Hooch: The greyish liquid that collects on a hungry starter.
 ```
 
-      -<chevron> 
+      -<chevron> The slash, a term, a colon, and a description. Simple, and much nicer than wrestling a table into acting like a glossary.
