@@ -130,4 +130,5 @@ You will need:
 + Stir, cover loosely, and wait.
 ```
 
-      -<chevron> You might wonder why it's `+` and not `1`. as in Markdown. Typst numbers the items for you, so you can reorder steps freely without renumbering anything by hand. (If you really want explicit numbers, `1`. works too.)
+      -<chevron> You might wonder why it's `+` and not `1`. as in Markdown. Typst numbers the items for you, so you can reorder steps freely without renumbering anything by hand. (If you really want explicit numbers, `1.` works too.)
+
