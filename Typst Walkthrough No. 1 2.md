@@ -6,4 +6,5 @@
 
 ## Before Commencing to the Rest of the Guide
 
-### ==<>==
+### ==<green>A. What is Typst==
+
