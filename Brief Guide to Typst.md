@@ -296,4 +296,4 @@ type(x)  repr(x)
 | `columns(2, gutter: 1em)[...]` | Multi-column region |
 | `grid(columns(1fr, 2fr), gutter: 1em, a, b, c, d)` | Layout grid |
 | `place(top + right, dx: -1cm, dy: 1cm)[...]` | Absolute positioning (`float: true` for floats) |
-| ``
+| `move(dx: dy:)`
