@@ -6,7 +6,7 @@
 
 ## Before Commencing to the Rest of the Guide
 
-### ==<green>A. What is Typst==
+### A: ==<green>What is Typst==
 
 Typst is a ==**typesetting system**==: you write *plain text* with a little *light markup*, and Typst turns it into a ~beautifully laid-out PDF~. If that sounds like LaTeX, you're not wrong. The two tools share a goal, but Typst goes about it in a very different way.
 
@@ -14,7 +14,7 @@ Where LaTeX can feel like **negotiating with an ancient bureaucracy**, Typst fee
 
 What Typst isn't is *a word processor*. There's no ribbon of buttons and no dragging images around with your mouse. You **describe what your document is** (a heading here, a figure there, this is emphasized), and you **describe separately how those things should look**. That split between content and style is the secret to documents that stay consistent no matter how long they grow.
 
-### ==<green>Getting Set-Up==
+### B: ==<green>Getting Set-Up==
 
 You have **~two good options~**, and you can't really go wrong with either. 
 
@@ -48,13 +48,13 @@ You have **~two good options~**, and you can't really go wrong with either.
 
 ## I. Basic Document Structure
 
-**A.** ==<green>**A Minimal Document:**==
-  -<chevron> Type this into your file:
-    -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
-    -<chevron> Save it, and there it is: a page with your sentence on it. No preamble, no `\documentclass`, no `\begin{document}`. Typst assumes that if you wrote words, you probably want them on a page. It picks sensible defaults (an A4 page, a pleasant serif font, reasonable margins) so you can start writing immediately and worry about appearance later.
+### A: ==<green>A Minimal Document:==
+-<chevron> Type this into your file:
+  -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
+-<chevron> Save it, and there it is: a page with your sentence on it. No preamble, no `\documentclass`, no `\begin{document}`. Typst assumes that if you wrote words, you probably want them on a page. It picks sensible defaults (an A4 page, a pleasant serif font, reasonable margins) so you can start writing immediately and worry about appearance later.
     -<chevron> That's an important part of Typst's philosophy. You never *have to configure anything*, but **you can configure everything**. 
 
-**B.** ==<green>**Paragraphs & Line Breaks:**==
+### B: ==<green>Paragraphs & Line Breaks:==
   -<chevron> Now add a bit more:
 
 ```typst
@@ -81,8 +81,8 @@ Rising Hills
 
 ## II. Text Markup
 
-**A.** ==<green>**Emphasis and Strong Emphasis**==
-  -<chevron> Typst's markup will feel familiar if you've ever written Markdown, though with a couple of twists:
+### A: ==<green>Emphasis and Strong Emphasis==
+-<chevron> Typst's markup will feel familiar if you've ever written Markdown, though with a couple of twists:
 
 ```typst
 A starter is *alive*, which means it can also be _neglected_.
@@ -91,7 +91,7 @@ A starter is *alive*, which means it can also be _neglected_.
   -<chevron> Asterisks make text **strong** (bold by default), and underscores make it *emphasized* (italic by default). Note the words "by default." These marks describe meaning, not appearance. You're saying "this word matters" or "this word is stressed," and later you'll be free to decide that strong text should be dark red instead of bold. Section 6 shows exactly how.
   -<chevron> For inline code or other literal text, use backticks, just as in Markdown: `flour:water`. Triple backticks give you a code block, complete with syntax highlighting if you name a language.
 
-**B.** ==<green>**Headings**== 
+### B: ==<green>Headings== 
 
   -<chevron> Headings use ~equals signs~, *one per level*:
 
