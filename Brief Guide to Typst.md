@@ -24,4 +24,5 @@
 | `_emph_` | *italic* |
 | ``code`` | Raw inline |
 | ````py ... ```` | Code block with highlighting |
-| 
+| `= H1`, `== H2`, `=== H3` | Headings |
+
