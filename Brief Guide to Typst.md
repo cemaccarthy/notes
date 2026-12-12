@@ -71,4 +71,5 @@
 | `cases(1 "if" x > 0, 0 else)` | Piecewise |
 | `abs(x)`, `norm(x)`, `floor(x)`, `ceil(x)` | Delimiters |
 | `lr(( ... ))` | Autosized delimiters (usually automatic) |
-| `hat(x)`, `tilde(x)`, `dot(x)`, `overline(x)`, `arrow(v)` | 
+| `hat(x)`, `tilde(x)`, `dot(x)`, `overline(x)`, `arrow(v)` | Accents |
+| ``
