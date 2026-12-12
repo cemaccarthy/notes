@@ -162,3 +162,8 @@ Two plus two is #(2 + 2).
 
 **B:** ==<green>**Function Calls**==
 
+  -<chevron> Most of what you do in code mode is call ==**functions**==. Typst comes with lots of them, and they look the way you'd expect:
+
+```typst
+
+```
