@@ -8,4 +8,7 @@
 
 **Writing Headings:** `=` before text
 - e.g. `= Heading`
-- 
+
+**Italicized Text:** `_` before and after text
+- e.g. `_emphacized_`
+
