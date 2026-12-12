@@ -101,8 +101,8 @@
 # let a = (1, 2, 3)           // array
 # let one = (1,)              // 1-element array
 # let d = (x: 1, y: 2)        // dictionary
-# let empty = (:)             // 
-# let l = 2cm                 //
+# let empty = (:)             // empty dictionary
+# let l = 2cm                 // 
 # let r = 50%                 //
 # let fr = 1fr                //
 # let ang = 45deg             //
