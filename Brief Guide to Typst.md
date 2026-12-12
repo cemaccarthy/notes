@@ -103,6 +103,6 @@
 # let d = (x: 1, y: 2)
 # let empty = (:)
 # let l = 2cm
-# let r = %50
-
+# let r = 50%
+# let 
 ```
