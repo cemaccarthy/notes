@@ -57,5 +57,12 @@ You have **~two good options~**, and you can't really go wrong with either.
 2. ==<orange>**Paragraphs & Line Breaks:**==
   -<chevron> Now add a bit more:
 
+```typst
+A sourdough starter is a living culture of wild yeast and bacteria.
+It lives happily in a jar on your counter,
+and with a little care it will outlive most houseplants.
+
+Keeping one is less about precision and more about rhythm.
 ```
-```
+
+  -<chevron> 
