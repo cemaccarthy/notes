@@ -101,5 +101,6 @@
 # let a = (1, 2, 3)
 # let one = (1,)
 # let d = (x: 1, y: 2)
+# let empty = (:)
 # let 
 ```
