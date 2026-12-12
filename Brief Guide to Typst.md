@@ -240,3 +240,26 @@ type(x)  repr(x)
 
 > Inside it ``=> ...` you can read element fields such as `it.body`, `it.level`, `it.numbering`, `it.text` (raw), and `it.caption`. Returning it keeps the default rendering.
 
+### ==<green>Template Pattern==
+
+```typst
+// template.typ
+#let paper(title: none, authors: (), body) = {
+  set document(title: title)
+  set page(numbering: "1")
+  set text(font: "Libertinus Serif", size: 11pt)
+  set heading(numbering: "1.")
+  align(center)[
+    #text(17pt, weight: "bold", title) \
+    #authors.join(", ")
+  ]
+  body
+}
+
+// main.typ
+#import "template.typ": paper
+#show: paper.with(title: [On Things], authors: ("A. B.", "C. D."))
+= Introduction
+...
+```
+
