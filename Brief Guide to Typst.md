@@ -340,3 +340,23 @@ type(x)  repr(x)
 
 ## IX. Figures, References, Outline, Bibliography
 
+```typst
+#figure(
+  image("plot.svg", width: 70%),
+  caption: [Results.],
+) <fig:results>
+
+#figure(table(columns: 2, [a], [b]), caption: [Data.]) <tab:data>
+
+As shown in @fig:results and @tab:data, see also @sec:intro.
+
+= Introduction <sec:intro>      // needs heading numbering to reference
+
+#outline()                                         // table of contents
+#outline(title: [Figures], target: figure.where(kind: image))
+#outline(target: figure.where(kind: table))
+
+Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
+#bibliography("refs.bib", style: "ieee")           // .bib or Hayagriva .yml
+```
+
