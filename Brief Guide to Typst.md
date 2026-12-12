@@ -59,4 +59,4 @@
 ----------------------------------------
 | `x^2`, `x_i`, `x_(i j)^(2n)` | Super-/subscript (parens group) |
 | `a/b`, `(a+b/c)` | Fraction |
-| `sqrt()`
+| `sqrt(x)`, `root(3, x)` |
