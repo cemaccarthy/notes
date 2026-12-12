@@ -21,4 +21,4 @@
 | Blank line | New paragraph |
 | `\` at the end of a line | Line break |
 | `*bold*` | **Bold** |
-| ``_emph_` | *emphac*
+| ``_emph_` | *itali*
