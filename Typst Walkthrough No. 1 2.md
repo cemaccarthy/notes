@@ -150,3 +150,9 @@ You will need:
 
 **A:** ==<green>Markup Mode & Code Mode==
 
+  -<chevron> Everything you've written so far has been in markup mode: you type text, and it appears on the page. But Typst also has a code mode, a small and friendly programming language that lives inside your document. The # character is the doorway between the two.
+  -<chevron> When Typst sees # in your text, it reads the next thing as code, evaluates it, and drops the result into your document. Then it slips straight back into markup. Try this:
+
+```typst
+
+```
