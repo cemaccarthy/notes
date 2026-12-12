@@ -42,4 +42,8 @@
 
 > ~Lists~ are **nested** by *indentation.*
 
-> ~~
+> ~Quotes~ are **smart** by *defult*. 
+
+---
+
+## II. 
