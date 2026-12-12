@@ -91,7 +91,7 @@ A starter is *alive*, which means it can also be _neglected_.
   -<chevron> Asterisks make text **strong** (bold by default), and underscores make it *emphasized* (italic by default). Note the words "by default." These marks describe meaning, not appearance. You're saying "this word matters" or "this word is stressed," and later you'll be free to decide that strong text should be dark red instead of bold. Section 6 shows exactly how.
   -<chevron> For inline code or other literal text, use backticks, just as in Markdown: `flour:water`. Triple backticks give you a code block, complete with syntax highlighting if you name a language.
 
-**B.** ==<orange>**Headings**== 
+**B.** ==<green>**Headings**== 
 
   -<chevron> Headings use ~equals signs~, *one per level*:
 
@@ -106,10 +106,10 @@ A sourdough starter is a living culture of wild yeast and bacteria.
 
   -<chevron> One = gives a top-level section, two give a subsection, and so on. Why equals signs instead of Markdown's #? Because in Typst, ~# has a much more important job~, which Section 4 explains. It's a small adjustment, and after an hour you won't even notice it.
 
-**C.** ==<orange>**Lists**==
+**C.** ==<green>**Lists**==
 
   -<chevron> Lists come in three flavours, and each has its own little marker.
-    1. ==~Use a hyphen for an unordered list:~==
+    1. ==<blue>~Use a hyphen for an unordered list:~==
 
 ```typst
 You will need:
@@ -121,7 +121,7 @@ You will need:
       
       -<arrow> Indent an item to nest it under the one above. Typst works out the structure from your indentation, so there's no special syntax to remember.
 
-    2. ==~Ordered Lists~==
+    2. ==<blue>~Ordered Lists~==
       -<chevron> Use a plus sign when the order matters:
 
 ```typst
@@ -132,7 +132,7 @@ You will need:
 
       -<chevron> You might wonder why it's `+` and not `1`. as in Markdown. Typst numbers the items for you, so you can reorder steps freely without renumbering anything by hand. (If you really want explicit numbers, `1.` works too.)
 
-    3. ==~Term Lists~==
+    3. ==<blue>~Term Lists~==
       -<chevron> Finally, there's a list for definitions, which is perfect for a glossary:
 
 ```typst
@@ -141,3 +141,4 @@ You will need:
 ```
 
       -<chevron> The slash, a term, a colon, and a description. Simple, and much nicer than wrestling a table into acting like a glossary.
+
