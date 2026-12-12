@@ -148,4 +148,5 @@ You will need:
 
 > Here's the one big idea mentioned in Section 1. Once it clicks, Typst stops being a collection of syntax rules and becomes a single coherent system.
 
-**A:** ==<green>==
+**A:** ==<green>Markup Mode & Code Mode==
+
