@@ -230,3 +230,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 ```
 
     -<chevron> The numbering argument takes a pattern. `"1"` means plain Arabic numerals, `"i"` gives lowercase Roman numerals (lovely for front matter), and `"1 of 1"` gives you `"3 of 7"` style numbering automatically. Typst knows the total page count even though it hasn't finished laying out the document. It quietly runs layout a few times until everything settles.
+
+**C:** 
