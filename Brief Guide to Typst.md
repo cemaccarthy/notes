@@ -176,3 +176,7 @@ type(x)  repr(x)
 ```
 
 ### ==<green>In Markup==
+-<s> #x, #f(a), #x.field, #x.method() work directly.
+- Use parentheses for anything more complex: #(1 + 2).
+- In code mode no # is needed.
+- Statements in markup can end with ;.
