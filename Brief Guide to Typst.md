@@ -93,10 +93,10 @@
 
 ### ==<green>Values & Types==
 ```typst
-# let n = 42                  // 
-# let f = 3.14                //
-# let s = "hi"                //
-# let b = true                //
+# let n = 42                  // int
+# let f = 3.14                // float
+# let s = "hi"                // str
+# let b = true                // 
 # let c = [*content*]         //   
 # let a = (1, 2, 3)           //
 # let one = (1,)              //
