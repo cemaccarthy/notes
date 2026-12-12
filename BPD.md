@@ -8,7 +8,7 @@ For each question, give yourself **1 point** if the statement is **TRUE** for yo
 
 **1. Fear of Abandonment**
 Do you go to extreme lengths, feel panicked, or act desperately to avoid being abandoned or rejected by someone you care about (e.g., repeatedly texting, begging them not to leave, or clinging to them)?
-[ ] 0 (No)   
+[x] 0 (No)   
 [ ] 1 (Yes)
 
 **2. Unstable Relationships**
