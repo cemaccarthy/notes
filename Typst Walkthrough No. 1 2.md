@@ -292,3 +292,4 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> Read the first line as "for headings, set the text colour to a warm brown." Text elsewhere is unaffected, because the set rule only applies inside headings. The second line makes links blue, which helps readers spot them, especially in a PDF they'll read on screen.
 -<chevron> Why brown? The report is about bread, and a crusty-loaf brown ties the visual style to the subject. Small touches like this make a document feel designed rather than defaulted.
 -<chevron> You can narrow the selector, too. `heading.where(level: 1)` targets only top-level headings, leaving subsections alone.
+
