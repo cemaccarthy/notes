@@ -16,7 +16,8 @@
 ---
 
 ## I. Markup
-| Syntax | Result |
+| ==<blue>Syntax== | ==<blue>Result== |
 -------------------
 | Blank line | New paragraph |
-| `\` at the end of a line | 
+| `\` at the end of a line | Line break |
+|
