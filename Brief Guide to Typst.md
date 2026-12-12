@@ -75,4 +75,4 @@
 | `overbrace(x, "label")`, `underbrace(...)` | Braces |
 | `&`, `\` | Alignment points and line breaks |
 | `#x` | Insert a code value |
-| `op("argmax", )`
+| `op("argmax", l)`
