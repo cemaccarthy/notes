@@ -148,7 +148,7 @@ You will need:
 
 > Here's the one big idea mentioned in Section 1. Once it clicks, Typst stops being a collection of syntax rules and becomes a single coherent system.
 
-**A:** ==<green>Markup Mode & Code Mode==
+**A:** ==<green>**Markup Mode & Code Mode**==
 
   -<chevron> Everything you've written so far has been in markup mode: you type text, and it appears on the page. But Typst also has a code mode, a small and friendly programming language that lives inside your document. The `#` character is the doorway between the two.
   -<chevron> When Typst sees `#` in your text, it reads the next thing as code, evaluates it, and drops the result into your document. Then it slips straight back into markup. Try this:
@@ -160,4 +160,5 @@ Two plus two is #(2 + 2).
   -<chevron> You'll see "Two plus two is 4." That's the whole trick. Everything in Typst, from images to tables to the page layout itself, is reached through this one doorway.
   -<chevron> There's also a doorway in the other direction. Inside code, square brackets `[...]` take you back into markup, giving you a piece of content. You'll see this constantly, as in the very next section.
 
-**B:** ==<green>==
+**B:** ==<green>**Function Calls**==
+
