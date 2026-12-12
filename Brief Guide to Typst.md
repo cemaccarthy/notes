@@ -6,3 +6,4 @@
 
 ## Preliminaries
 
+- A `.typ` file
