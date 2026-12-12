@@ -72,4 +72,5 @@
 | `abs(x)`, `norm(x)`, `floor(x)`, `ceil(x)` | Delimiters |
 | `lr(( ... ))` | Autosized delimiters (usually automatic) |
 | `hat(x)`, `tilde(x)`, `dot(x)`, `overline(x)`, `arrow(v)` | Accents |
-| `overbrace(x, "label")`, `underbrace(...)` | Brac
+| `overbrace(x, "label")`, `underbrace(...)` | Braces |
+| ``
