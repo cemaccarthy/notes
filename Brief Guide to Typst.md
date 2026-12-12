@@ -96,10 +96,10 @@
 # let n = 42                  // int
 # let f = 3.14                // float
 # let s = "hi"                // str
-# let b = true                // 
-# let c = [*content*]         //   
-# let a = (1, 2, 3)           //
-# let one = (1,)              //
+# let b = true                // bool
+# let c = [*content*]         // content
+# let a = (1, 2, 3)           // array
+# let one = (1,)              // 
 # let d = (x: 1, y: 2)        //   
 # let empty = (:)             //
 # let l = 2cm                 //
