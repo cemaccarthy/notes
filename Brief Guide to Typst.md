@@ -27,4 +27,5 @@
 | `= H1`, `== H2`, `=== H3` | Headings |
 | `- item` | Bullet point |
 | `+ item` | Numbered list |
-| `/ Term: definition` | T
+| `/ Term: definition` | Term list |
+| ``
