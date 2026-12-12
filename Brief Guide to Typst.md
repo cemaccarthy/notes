@@ -288,4 +288,4 @@ type(x)  repr(x)
 | `h1em`, `h1fr` | Horizon space (`1fr` pushes things apart) |
 | `v(1em)`, `v(1fr)` | Vertical space |
 | `pagebreak()`, `pagebreak(weak: true)` | New page |
-| ``
+| `col`
