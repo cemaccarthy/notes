@@ -408,6 +408,8 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 #table(columns: rows.first().len(), ..rows.flatten())
 ```
 
+> Paths are relative to the current file. `/abs` is relative to the project root.
+
 ---
 
 ## 
