@@ -68,4 +68,4 @@
 | `bold(x)`, `upright(x)`, `italic(x)`, `cal(A)`, `bb(R)`, `frak(g)` | Styles |
 | `vec(1, 2, 3)` | Column vector |
 | `mat(1, 2; 3, 4)` | Matrix (`;` = new row) |
-| `cases(1 "if" x > 0, 0  )`
+| `cases(1 "if" x > 0, 0 else)` | 
