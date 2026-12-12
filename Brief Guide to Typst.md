@@ -10,4 +10,5 @@
   - `#` switches to code for *one expression*.
 - `[...]` is a ==content block== (markup code inside).
 - `{...}` is a ==code block==. 
-- Everything is stylized with ==set rules== (def)
+- Everything is stylized with ==set rules== (defults), and show ==rules== (transformations). 
+- 
