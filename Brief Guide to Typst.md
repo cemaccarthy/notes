@@ -35,4 +35,5 @@
 | `~` | Non-breaking space |
 | `--` / `---` | En-dash / em-dash |
 | `...` | Elipsis |
+| `-?` | Soft hyphen |
 | ``
