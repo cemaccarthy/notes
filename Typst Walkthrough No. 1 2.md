@@ -18,4 +18,4 @@ What Typst isn't is *a word processor*. There's no ribbon of buttons and no drag
 
 You have **~two good options~**, and you can't really go wrong with either:
 
-1. ==<orange>==
+1. ==<orange>**The Web App**==
