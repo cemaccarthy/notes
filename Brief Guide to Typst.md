@@ -18,4 +18,4 @@
 ## I. Markup
 | Syntax | Result |
 -------------------
-|
+| Blank line | New paragraph |
