@@ -96,7 +96,12 @@ A starter is *alive*, which means it can also be _neglected_.
   -<chevron> Headings use ~equals signs~, *one per level*:
 
 ```typst
+= Introduction
+A sourdough starter is a living culture of wild yeast and bacteria.
 
+= Daily Care
+== Feeding
+== Storage
 ```
 
   -<chevron> x
