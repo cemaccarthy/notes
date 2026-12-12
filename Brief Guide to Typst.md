@@ -287,4 +287,4 @@ type(x)  repr(x)
 | `align(centre)[...]` | `left right centre top bottom horizon`, combine with `+` |
 | `h1em`, `h1fr` | Horizon space (`1fr` pushes things apart) |
 | `v(1em)`, `v(1fr)` | Vertical space |
-| `pagebreak()`, 
+| `pagebreak()`, `pagebreak(weak; true)`
