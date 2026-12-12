@@ -221,4 +221,20 @@ type(x)  repr(x)
 
 ---
 
-## Show Rules  
+## Show Rules (Transformations)
+
+```typst
+#show heading: set text(navy)                    // set rule scoped to element
+#show heading.where(level: 1): it => {           // full control
+  pagebreak(weak: true)
+  block(text(18pt, it.body))
+}
+#show link: underline
+#show "Typst": name => box(fill: yellow, name)   // string selector
+#show regex("\d+"): set text(red)                // regex selector
+#show <important>: set text(weight: "bold")      // label selector
+#show raw.where(block: true): block.with(fill: luma(240), inset: 8pt, radius: 4pt)
+#show figure.caption: emph
+#show: rest => columns(2, rest)                  // "everything" show rule
+```
+
