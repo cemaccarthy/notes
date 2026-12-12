@@ -14,7 +14,7 @@ Where LaTeX can feel like **negotiating with an ancient bureaucracy**, Typst fee
 
 What Typst isn't is *a word processor*. There's no ribbon of buttons and no dragging images around with your mouse. You **describe what your document is** (a heading here, a figure there, this is emphasized), and you **describe separately how those things should look**. That split between content and style is the secret to documents that stay consistent no matter how long they grow.
 
-### ==<green>B. Getting Set-Up==
+### ==<green>Getting Set-Up==
 
 You have **~two good options~**, and you can't really go wrong with either. 
 
