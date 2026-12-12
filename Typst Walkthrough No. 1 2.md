@@ -192,3 +192,5 @@ Every morning, I lift the lid on #jar and check for bubbles.
 
 #tip[A rubber band around the jar marks how high it started.]
 ```
+
+  -<chevron> 
