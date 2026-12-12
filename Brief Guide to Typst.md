@@ -193,7 +193,7 @@ type(x)  repr(x)
 
 ---
 
-## Set Rules (Defualt)
+## IV. Set Rules (Defualt)
 
 ```typst
 #set page(
@@ -221,7 +221,7 @@ type(x)  repr(x)
 
 ---
 
-## Show Rules (Transformations)
+## V. Show Rules (Transformations)
 
 ```typst
 #show heading: set text(navy)                    // set rule scoped to element
