@@ -195,3 +195,6 @@ Every morning, I lift the lid on #jar and check for bubbles.
 
   -<chevron> Now `tip` is a reusable little component. If you ever decide tips should be blue, you change it in one place and every tip updates. This is the content-versus-style split in action, and the next sections take it much further.
 
+---
+
+## IV. Set Rules
