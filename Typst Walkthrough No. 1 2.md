@@ -253,3 +253,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 ```
 
   -<chevron> Eleven points is a comfortable reading size for a printed page. Typst defaults to 11pt as well, but writing it explicitly documents your intent. The `lang` setting matters more than it looks: it tells Typst which hyphenation rules to use, which quotation marks are "smart" for your language, and what to call things like "Figure" and "Table" automatically. Write in French, set `lang: "fr"``, and your figures become Figure with French typographic spacing, all for free.
+
+**D:** ==<green>==
