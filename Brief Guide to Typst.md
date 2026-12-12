@@ -301,4 +301,8 @@ type(x)  repr(x)
 | `layout(size => ...)` | Access the available |
 | `measure(content)` | Size of the content (inside `context`) |
 
-> Column/row sizes: `auto`, a fixed length, `1fr`, or a percentage. An integer `n` means n auto columns.
+> Column/row sizes: `auto`, a fixed length, `1fr`, or a percentage. An integer `n` means n `auto` columns.
+
+---
+
+## 
