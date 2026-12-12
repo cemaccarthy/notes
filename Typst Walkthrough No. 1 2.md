@@ -82,4 +82,10 @@ Rising Hills
 ## II. Text Markup
 
 1. ==<orange>**Emphasis and Strong Emphasis**==
+  -<chevron> Typst's markup will feel familiar if you've ever written Markdown, though with a couple of twists:
+
+```typst
+
+```
   -<chevron> 
+  -<chevron> z
