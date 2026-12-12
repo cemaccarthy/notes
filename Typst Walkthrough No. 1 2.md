@@ -23,5 +23,6 @@ You have **~two good options~**, and you can't really go wrong with either.
 2. ==<orange>The Command Line:==
   -<chevron> If you prefer your own text editor, install the Typst CLI. It's a single small program, available through most package managers or from the project's GitHub releases. Once it's installed, two commands are all you need for now:
   -<chevron> ```typst
-  -<chevron> 
+  -<chevron> typst compile report.typ    # produces report.pdf
+  -<chevron> typst watch report.typ      # recompiles every time you save
   -<chevron> ```
