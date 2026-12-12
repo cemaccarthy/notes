@@ -266,4 +266,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> Justified text gives that clean, book-like column with straight edges on both sides. Typst's line-breaking algorithm is smart enough to make it look good rather than full of awkward gaps. Some people prefer ragged-right text for readability on screen, and that's a perfectly valid choice too. Just leave out `justify`.
 -<chevron> The first-line indent is a classic typographic convention: paragraphs are marked by an indent rather than a blank gap. Notice the unit, `em`, which is relative to the current font size. So if you ever bump the text up to 12pt, the indent scales with it. Relative units like `em` are your friend for anything that should feel proportional to the text.
 
-**E:** ==<green>****==
+**E:** ==<green>**Heading Numbering**==
+
