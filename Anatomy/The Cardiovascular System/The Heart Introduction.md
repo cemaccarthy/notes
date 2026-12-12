@@ -11,3 +11,11 @@ This article will go over:
 
 ## I. The Function of the Heart
 
+Every cell in your body needs two things in order to survive:
+
+1. a constant supply of oxygen and nutrients
+2. a way to get rid of waste, such as carbon dioxide
+
+The heart is the organ that keeps blood circulating throughout the body, so that:
+ 
+- oxygen that get's picked-up
