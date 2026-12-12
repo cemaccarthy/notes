@@ -323,5 +323,17 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> Typst doesn't impose a particular title page on you, which means you get to design one. Here's something simple and elegant:
 
 ```typst
+#align(center)[
+  #text(size: 22pt, weight: "bold")[The Care and Feeding of a Sourdough Starter]
 
+  #v(0.5em)
+  A Practical Guide for the Patient Baker
+
+  #v(0.3em)
+  #text(size: 10pt, fill: luma(100))[
+    Jordan Baker · #datetime.today().display("[month repr:long] [day], [year]")
+  ]
+]
+
+#v(1.5em)
 ```
