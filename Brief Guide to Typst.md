@@ -48,7 +48,11 @@
 
 ## II. Math
 
-> Example math syntax: 
+> ==<green>**Example math syntax:**== 
 > ```typst
-> 
+> Inline: $a^2 + b^2 = c^2$
+>Block (spaces inside the dollars):
+>$ sum_(i=1)^n i = (n(n+1)) / 2 $
 > ```
+
+| ==<blue>Syntax== | ==<blue>==
