@@ -217,4 +217,4 @@ type(x)  repr(x)
 ```
 
 -<square> A set rule applies until the end of its enclosing block: [ #set text(red); only here ].
--<square> Conditional: `#set text(red)` if draft.
+-<square> Conditional: `#set text(red) if draft.
