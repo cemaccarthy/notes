@@ -412,4 +412,20 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 
 ---
 
-## 
+## CLI
+
+```typst
+typst compile main.typ                 # -> main.pdf
+typst compile main.typ out.pdf
+typst compile main.typ out-{p}.png --format png --ppi 200   # one PNG per page
+typst compile main.typ out.svg --format svg
+typst watch main.typ                   # recompile on change
+typst compile --root .. main.typ       # set project root
+typst compile --font-path ./fonts main.typ
+typst compile --input mode=draft main.typ   # read via sys.inputs.mode
+typst fonts                            # list available fonts
+typst init @preview/<template>         # start from a template
+typst query main.typ "<label>"         # extract metadata
+```
+
+> 
