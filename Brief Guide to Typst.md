@@ -150,5 +150,8 @@
 ### ==<green>Destructuring % Spread==
 
 ```typst
-
+#let (a, b) = (1, 2)
+#let (x, .., last) = (1, 2, 3, 4)
+#let (name: n) = (name: "Bo")
+#f(..args)
 ```
