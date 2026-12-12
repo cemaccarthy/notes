@@ -25,4 +25,5 @@
 | ``code`` | Raw inline |
 | ````py ... ```` | Code block with highlighting |
 | `= H1`, `== H2`, `=== H3` | Headings |
-
+| `- item` | Bullet point |
+| ``
