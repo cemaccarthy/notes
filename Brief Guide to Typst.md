@@ -360,3 +360,4 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 #bibliography("refs.bib", style: "ieee")           // .bib or Hayagriva .yml
 ```
 
+> Built-in styles include "ieee", "apa", "chicago-author-date", "mla", and "nature". A custom .csl file also works. Use #ref(<label>, supplement: [Fig.]) or #set figure(supplement: [Fig.]) to change the reference text.
