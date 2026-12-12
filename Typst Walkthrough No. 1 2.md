@@ -85,7 +85,7 @@ Rising Hills
   -<chevron> Typst's markup will feel familiar if you've ever written Markdown, though with a couple of twists:
 
 ```typst
-
+A starter is *alive*, which means it can also be _neglected_.
 ```
-  -<chevron> 
+
   -<chevron> z
