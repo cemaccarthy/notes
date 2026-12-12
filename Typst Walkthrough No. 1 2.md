@@ -28,4 +28,6 @@ You have **~two good options~**, and you can't really go wrong with either.
 > typst watch report.typ      # recompiles every time you save
 > ```
 
-3. 
+A good suggestion is to run typst watch in a terminal, open the PDF in a viewer that reloads automatically, and put your editor beside it. Many editors also have Typst extensions that add syntax highlighting and an inline preview, and they're well worth a minute to set up.
+
+3. ==<orange>==
