@@ -93,18 +93,18 @@
 
 ### ==<green>Values & Types==
 ```typst
-# let n = 42
-# let f = 3.14
-# let s = "hi"
-# let b = true
-# let c = [*content*]
-# let a = (1, 2, 3)
-# let one = (1,)
-# let d = (x: 1, y: 2)
-# let empty = (:)
-# let l = 2cm
-# let r = 50%
-# let fr = 1fr 
-# let ang = 45deg
-# let 
+# let n = 42                  // 
+# let f = 3.14                //
+# let s = "hi"                //
+# let b = true                //
+# let c = [*content*]         //   
+# let a = (1, 2, 3)           //
+# let one = (1,)              //
+# let d = (x: 1, y: 2)        //   
+# let empty = (:)             //
+# let l = 2cm                 //
+# let r = 50%                 //
+# let fr = 1fr                //
+# let ang = 45deg             //
+#let col = rgb("#3366ff")
 ```
