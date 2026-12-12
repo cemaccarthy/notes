@@ -75,4 +75,6 @@ The Starter Society \
 Rising Hills
 ```
 
-  -<ceh>
+  -<chevron> You'll rarely need it, but it's good to know it's there.
+
+3. ==<orange>==
