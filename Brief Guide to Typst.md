@@ -99,7 +99,7 @@
 # let b = true                // bool
 # let c = [*content*]         // content
 # let a = (1, 2, 3)           // array
-# let one = (1,)              // 
+# let one = (1,)              // 1-
 # let d = (x: 1, y: 2)        //   
 # let empty = (:)             //
 # let l = 2cm                 //
