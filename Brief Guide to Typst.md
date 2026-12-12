@@ -159,5 +159,20 @@
 ### ==<green>Common Method==
 
 ```typst
+arr.len()  arr.first()  arr.last()  arr.at(i)  arr.push(x)
+arr.map(x => x * 2)  arr.filter(x => x > 1)  arr.fold(0, (a, x) => a + x)
+arr.sorted()  arr.rev()  arr.join(", ")  arr.contains(x)  arr.enumerate()
+arr.zip(other)  range(5)  range(1, 10, step: 2)
 
+str.len()  str.split(",")  str.trim()  str.replace("a", "b")
+str.starts-with("x")  upper(s)  lower(s)  str(42)  int("7")  float("1.5")
+
+dict.keys()  dict.values()  dict.pairs()  dict.at("k", default: 0)  dict.insert("k", v)
+
+calc.max(1, 2)  calc.min  calc.abs  calc.pow(2, 8)  calc.sqrt  calc.round(x, digits: 2)
+calc.floor  calc.ceil  calc.rem(7, 3)  calc.sin(30deg)  calc.pi
+
+type(x)  repr(x)
 ```
+
+### ==<green>In Markup==
