@@ -7,5 +7,6 @@
 ## Preliminaries
 
 - A `.typ` file starts in ==markup mode==. 
-  - `#` switches to code for *one expression*
-- `[...]` is a content block
+  - `#` switches to code for *one expression*.
+- `[...]` is a ==content block== (markup code inside).
+  - 
