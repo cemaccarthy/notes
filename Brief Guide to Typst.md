@@ -48,4 +48,7 @@
 
 ## II. Math
 
-> E
+> Example math syntax: 
+> ```typst
+> 
+> ```
