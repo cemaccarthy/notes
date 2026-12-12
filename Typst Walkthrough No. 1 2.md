@@ -253,7 +253,7 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
   -<arrow> Eleven points is a comfortable reading size for a printed page. Typst defaults to 11pt as well, but writing it explicitly documents your intent. The `lang` setting matters more than it looks: it tells Typst which hyphenation rules to use, which quotation marks are "smart" for your language, and what to call things like "Figure" and "Table" automatically. Write in French, set `lang: "fr"``, and your figures become Figure with French typographic spacing, all for free.
 
-D: ==<green>Paragraph Configuration==
+### D: ==<green>Paragraph Configuration==
 
 ```typst
 #set par(
@@ -265,7 +265,7 @@ D: ==<green>Paragraph Configuration==
 -<chevron> Justified text gives that clean, book-like column with straight edges on both sides. Typst's line-breaking algorithm is smart enough to make it look good rather than full of awkward gaps. Some people prefer ragged-right text for readability on screen, and that's a perfectly valid choice too. Just leave out `justify`.
 -<chevron> The first-line indent is a classic typographic convention: paragraphs are marked by an indent rather than a blank gap. Notice the unit, `em`, which is relative to the current font size. So if you ever bump the text up to 12pt, the indent scales with it. Relative units like `em` are your friend for anything that should feel proportional to the text.
 
-**E:** ==<green>**Heading Numbering**==
+### E: ==<green>Heading Numbering==
 
 ```typst
 #set heading(numbering: "1.1")
@@ -273,4 +273,3 @@ D: ==<green>Paragraph Configuration==
 
 -<chevron> Remember numbering patterns from the page numbers? Same idea here. Now your sections read "1 Introduction," "2 Daily Care," "2.1 Feeding," and so on. Try `"I.a"` for a more old-fashioned outline feel, or `"1.1."` if you like a trailing dot.
 -<chevron> Numbering isn't only cosmetic. As Section 8 shows, you need numbered headings if you want to write "see Section 2" and have Typst fill in the number for you.
-
