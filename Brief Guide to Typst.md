@@ -61,4 +61,4 @@
 | `a/b`, `(a+b/c)` | Fraction |
 | `sqrt(x)`, `root(3, x)` | Roots |
 | `sum`, `prod`, `integral`, `lim` | Big operators |
-| `alpha`, `Gamma`, 
+| `alpha`, `Gamma`, `pi`, `oo`, 
