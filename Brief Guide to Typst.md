@@ -6,4 +6,4 @@
 
 ## Preliminaries
 
-- A `.typ` file
+- A `.typ` file starts in ==markup mode==. 
