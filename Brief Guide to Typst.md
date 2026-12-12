@@ -67,4 +67,4 @@
 | `"text"` | Upright text |
 | `bold(x)`, `upright(x)`, `italic(x)`, `cal(A)`, `bb(R)`, `frak(g)` | Styles |
 | `vec(1, 2, 3)` | Column vector |
-| `mat(1, 2; 3, 4)` | Matrix
+| `mat(1, 2; 3, 4)` | Matrix (`;` = new row) |
