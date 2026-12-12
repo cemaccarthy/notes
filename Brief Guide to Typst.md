@@ -298,4 +298,4 @@ type(x)  repr(x)
 | `place(top + right, dx: -1cm, dy: 1cm)[...]` | Absolute positioning (`float: true` for floats) |
 | `move(dx:, dy:)`, `rotate(45deg)`, `scale(x: 50%)` | Transformations |
 | `hide[...]` | Takes space |
-| `layout`
+| `layout(size => )`
