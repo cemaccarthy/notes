@@ -337,3 +337,6 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 #v(1.5em)
 ```
+
+-<chevron> he align function centres everything inside its content block. The text function appears again for a large bold title, v (for vertical space) to add breathing room, and a smaller grey line for the byline. The date comes from datetime.today(), so it updates whenever you compile. The display pattern spells the month out in full, giving something like "December 12, 2026."
+-<chevron> It's also good practice to set the document's metadata near the top of the file:
