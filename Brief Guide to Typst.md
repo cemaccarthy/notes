@@ -303,6 +303,10 @@ type(x)  repr(x)
 
 > Column/row sizes: `auto`, a fixed length, `1fr`, or a percentage. An integer `n` means n `auto` columns.
 
+### ==<green>Shapes & Images==
+
+
+
 ---
 
 ## VIII. 
