@@ -104,5 +104,5 @@
 # let empty = (:)
 # let l = 2cm
 # let r = 50%
-# let 
+# let fr 
 ```
