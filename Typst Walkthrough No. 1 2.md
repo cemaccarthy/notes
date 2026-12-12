@@ -142,3 +142,6 @@ You will need:
 
       -<chevron> The slash, a term, a colon, and a description. Simple, and much nicer than wrestling a table into acting like a glossary.
 
+---
+
+## III. Code Mode
