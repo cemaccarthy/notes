@@ -6,4 +6,6 @@
 
 ## The Basics
 
-****
+**Writing Headings:** `=` before text
+- e.g. `= Heading`
+- 
