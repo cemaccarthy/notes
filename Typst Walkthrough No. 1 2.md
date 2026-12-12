@@ -214,4 +214,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 )
 ```
 
-    -<chevron> 
+    -<chevron> This example uses US Letter, but use `"a4"` if you're anywhere other than North America. That's the default anyway, so you could leave it out entirely. The margins use a dictionary with `x` and `y` keys to set horizontal and vertical margins separately. You could also write a single value like margin: `2.5cm` for all four sides, or spell out top, bottom, left, and right individually.
+    -<chevron> Why bother with slightly larger top and bottom margins? Because a page number is about to go at the bottom, and a little extra breathing room keeps it from crowding the text. Also notice that Typst wants explicit units, such as cm, mm, in, or pt. A bare 2.5 would be an error, and honestly that's a kindness, since it prevents a whole class of "why is this margin microscopic?" mysteries.
