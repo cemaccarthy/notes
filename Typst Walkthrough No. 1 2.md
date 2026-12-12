@@ -107,8 +107,10 @@ A sourdough starter is a living culture of wild yeast and bacteria.
   -<chevron> One = gives a top-level section, two give a subsection, and so on. Why equals signs instead of Markdown's #? Because in Typst, ~# has a much more important job~, which Section 4 explains. It's a small adjustment, and after an hour you won't even notice it.
 
 **C.** ==<orange>**Lists**==
+
   -<chevron> Lists come in three flavours, and each has its own little marker.
     1. ==~Use a hyphen for an unordered list:~==
+
 ```typst
 You will need:
 - a glass jar
@@ -116,7 +118,8 @@ You will need:
 - water
 - patience
 ```
+      
       -<arrow> Indent an item to nest it under the one above. Typst works out the structure from your indentation, so there's no special syntax to remember.
 
     2. ==~Ordered Lists~==
-      -<chevron> 
+      -<chevron> Use a plus sign when the order matters:
