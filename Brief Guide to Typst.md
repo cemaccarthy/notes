@@ -96,5 +96,5 @@
 # let f = 3.14
 # let s = "hi"
 # let b = true
-# let 
+# let c
 ```
