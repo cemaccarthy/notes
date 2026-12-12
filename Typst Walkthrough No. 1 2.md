@@ -298,5 +298,11 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> The more powerful form gives Typst a function that receives the element and returns whatever you like in its place:
 
 ```typst
-
+#show heading.where(level: 1): it => block(
+  width: 100%,
+  inset: (bottom: 0.3em),
+  stroke: (bottom: 0.5pt + luma(150)),
+  below: 1em,
+  it,
+)
 ```
