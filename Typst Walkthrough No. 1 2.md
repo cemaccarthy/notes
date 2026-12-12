@@ -345,4 +345,4 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 #set document(title: "The Care and Feeding of a Sourdough Starter", author: "Jordan Baker")
 ```
 
--<chevron> 
+-<chevron> This doesn't change anything you can see on the page, but it fills in the PDF's properties. Your title shows up in the reader's window bar instead of "report.pdf," and search tools can find it.
