@@ -434,3 +434,13 @@ typst query main.typ "<label>"         # extract metadata
 
 # XIII. Common Shortcommings
 
+-<sqBlock math needs a space or newline after the opening $ and before the closing $.
+Lengths need units: use 1em, not 1.
+(x) is just x. A one-element array is (x,).
+[...] makes content, "..." makes a string. Many functions accept either, but string methods only work on strings.
+In markup, #f(x) [y] with a space passes no content argument. Write #f(x)[y].
+Set/show rules are lexically scoped. Wrap a section in [...] or {...} to limit them.
+Position-dependent values (counters, here(), query, current text size) require context.
+To reference a heading or equation, set its numbering first.
+Typst iterates layout to resolve forward references, so totals and the TOC "just work".
+#show: f applies f to the rest of the document. Put it near the top.
