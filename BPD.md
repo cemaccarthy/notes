@@ -28,27 +28,27 @@ Do you engage in impulsive behaviors that are potentially self-damaging in at le
 
 **5. Self-Harm or Suicidal Behavior**
 Have you had recurrent suicidal thoughts, threats, or engaged in self-harming behaviors (like cutting or burning) specifically in response to interpersonal stress or feelings of rejection/abandonment?
-[ ] 0 (No)
+[x] 0 (No)
 [ ] 1 (Yes)
 
 **6. Extreme Mood Swings (Affective Instability)**
 Do you experience extreme, intense mood swings (e.g., intense sadness, irritability, or anxiety) that are highly reactive to your environment and typically last only a few hours (and rarely more than a few days)? 
-[ ] 0 (No)
+[x] 0 (No)
 [ ] 1 (Yes)
 
 **7. Chronic Emptiness**
 Do you frequently experience a chronic, painful feeling of emptiness, or feel like there is a "void" or "hole" inside of you that you can't fill?
 [ ] 0 (No)
-[ ] 1 (Yes)
+[x] 1 (Yes)
 
 **8. Inappropriate, Intense Anger**
 Do you have difficulty controlling your temper, leading to frequent outbursts of intense anger, sarcasm, bitterness, or physical fights that feel disproportionate to the situation?
-[ ] 0 (No)
+[x] 0 (No)
 [ ] 1 (Yes)
 
 **9. Stress-Related Paranoia or Dissociation**
 During times of extreme stress, do you experience paranoia (feeling like people are out to get you) or dissociation (feeling numb, detached from your body, or like the world around you isn't real)?
-[ ] 0 (No)
+[x] 0 (No)
 [ ] 1 (Yes)
 
 ### Tally Your Score:
