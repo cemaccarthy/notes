@@ -256,3 +256,11 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 **D:** ==<green>**Paragraph Configuration**==
 
+```typst
+#set par(
+  justify: true,
+  first-line-indent: 1.2em,
+)
+```
+
+-<chevron> 
