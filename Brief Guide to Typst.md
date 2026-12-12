@@ -34,4 +34,5 @@
 | `#link("url")[text]` | Link with text |
 | `~` | Non-breaking space |
 | `--` / `---` | En-dash / em-dash |
-
+| `...` | Elipsis |
+| ``
