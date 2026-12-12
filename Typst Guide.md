@@ -6,9 +6,14 @@
 
 ## The Basics
 
+### Stylizing
+
 **Writing Headings:** `=` before text
 - e.g. `= Heading`
 
 **Italicized Text:** `_` before and after text
 - e.g. `_emphacized_`
 
+### Paragraphs
+
+**Adding a New Paragraph:** 
