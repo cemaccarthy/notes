@@ -155,3 +155,9 @@
 #let (name: n) = (name: "Bo")
 #f(..args)
 ```
+
+### ==<green>Common Method==
+
+```typst
+
+```
