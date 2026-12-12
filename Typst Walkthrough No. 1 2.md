@@ -21,4 +21,7 @@ You have **~two good options~**, and you can't really go wrong with either.
 1. ==<orange>**The Web App:**==
   -<chevron> The quickest way to start is the official web editor at `typst.app`. Make a free account, create a new project, and you'll get an editor on the left with a live preview on the right. Nothing to install, fonts are already there, and you can share projects with collaborators.
 2. ==<orange>The Command Line:==
+  -<chevron> If you prefer your own text editor, install the Typst CLI. It's a single small program, available through most package managers or from the project's GitHub releases. Once it's installed, two commands are all you need for now:
+  -<chevron> ```typst
   -<chevron> 
+  -<chevron> ```
