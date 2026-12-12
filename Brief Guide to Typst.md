@@ -28,4 +28,5 @@
 | `- item` | Bullet point |
 | `+ item` | Numbered list |
 | `/ Term: definition` | Term list |
+| `<label>` | Attach label to preceding element |
 | ``
