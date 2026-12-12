@@ -44,3 +44,6 @@ You have **~two good options~**, and you can't really go wrong with either.
     9. *and a bibliography.*
   -<chevron> Create a file called `report.typ` before begining.
 
+--- 
+
+## 
