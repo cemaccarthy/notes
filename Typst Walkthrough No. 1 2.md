@@ -70,5 +70,8 @@ Keeping one is less about precision and more about rhythm.
   -<chevron> If you really do want a line break inside a paragraph, say in an address or a poem, end the line with a backslash:
 
 ```typst
-
+The Starter Society \
+42 Fermentation Lane \
+Rising Hills
 ```
+
