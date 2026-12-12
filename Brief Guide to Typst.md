@@ -22,4 +22,4 @@
 | `\` at the end of a line | Line break |
 | `*bold*` | **Bold** |
 | `_emph_` | *italic* |
-|
+| ``code`` | Raw inline |
