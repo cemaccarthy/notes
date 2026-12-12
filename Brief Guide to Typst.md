@@ -263,3 +263,21 @@ type(x)  repr(x)
 ...
 ```
 
+---
+
+## Text Functions
+
+```typst
+#text(14pt, fill: blue, weight: "bold", style: "italic")[styled]
+#strong[bold]  #emph[italic]  #underline[u]  #strike[s]  #overline[o]
+#highlight[hl]  #smallcaps[Small Caps]  #super[2]  #sub[2]
+#upper[abc]  #lower[ABC]  #lorem(40)
+#raw("let x = 1", lang: "rust")
+#quote(block: true, attribution: [Ada])[Quote text.]
+#footnote[A footnote.]
+#datetime.today().display("[year]-[month]-[day]")
+```
+
+---
+
+## 
