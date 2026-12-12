@@ -70,4 +70,5 @@
 | `mat(1, 2; 3, 4)` | Matrix (`;` = new row) |
 | `cases(1 "if" x > 0, 0 else)` | Piecewise |
 | `abs(x)`, `norm(x)`, `floor(x)`, `ceil(x)` | Delimiters |
-| `lr(( ... ))` | Autosized delimiters (ua)
+| `lr(( ... ))` | Autosized delimiters (usually automatic) |
+| ``
