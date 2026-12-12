@@ -321,3 +321,15 @@ type(x)  repr(x)
 
 ## VIII. Tables
 
+```typst
+#table(
+  columns: (auto, 1fr, 1fr),
+  align: (left, center, right),
+  stroke: none,
+  fill: (x, y) => if y == 0 { luma(220) },
+  table.header[*Name*][*Qty*][*Price*],
+  table.hline(),
+  [Apple], [3], [\$1.20],
+  table.cell(colspan: 2)[Merged], [x],
+)
+```
