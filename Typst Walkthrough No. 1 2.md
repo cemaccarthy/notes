@@ -48,7 +48,7 @@ You have **~two good options~**, and you can't really go wrong with either.
 
 ## I. Basic Document Structure
 
-1. ==<orange>**A Minimal Document:**==
+A. ==<orange>**A Minimal Document:**==
   -<chevron> Type this into your file:
     -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
     -<chevron> Save it, and there it is: a page with your sentence on it. No preamble, no `\documentclass`, no `\begin{document}`. Typst assumes that if you wrote words, you probably want them on a page. It picks sensible defaults (an A4 page, a pleasant serif font, reasonable margins) so you can start writing immediately and worry about appearance later.
@@ -81,7 +81,7 @@ Rising Hills
 
 ## II. Text Markup
 
-1. ==<orange>**Emphasis and Strong Emphasis**==
+A. ==<orange>**Emphasis and Strong Emphasis**==
   -<chevron> Typst's markup will feel familiar if you've ever written Markdown, though with a couple of twists:
 
 ```typst
@@ -91,4 +91,4 @@ A starter is *alive*, which means it can also be _neglected_.
   -<chevron> Asterisks make text **strong** (bold by default), and underscores make it *emphasized* (italic by default). Note the words "by default." These marks describe meaning, not appearance. You're saying "this word matters" or "this word is stressed," and later you'll be free to decide that strong text should be dark red instead of bold. Section 6 shows exactly how.
   -<chevron> For inline code or other literal text, use backticks, just as in Markdown: `flour:water`. Triple backticks give you a code block, complete with syntax highlighting if you name a language.
 
-2. ==<orange>==
+B. ==<orange>**Headings**== 
