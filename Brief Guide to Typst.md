@@ -282,4 +282,4 @@ type(x)  repr(x)
 
 ## Layout
 
-| Function | 
+| Function | Use |
