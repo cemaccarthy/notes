@@ -136,5 +136,8 @@ You will need:
       -<chevron> Finally, there's a list for definitions, which is perfect for a glossary:
 
 ```typst
-
+/ Levain: A portion of starter built up specifically for one bake.
+/ Hooch: The greyish liquid that collects on a hungry starter.
 ```
+
+      -<chevron> 
