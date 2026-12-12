@@ -78,11 +78,12 @@
 | `op("argmax", limits: #true)` | Cutstom operator |
 
 > ~Multi-letter words~ such as ab are read as a **variable/symbol name**. Write a b for a product.
-> ```
+> ```typst
 > #set math.equation(numbering: "(1)")
 >$ E = m c^2 $ <eq:einstein>
 >See @eq:einstein.
-
-$ f(x) &= (x+1)^2 \
-       &= x^2 + 2x + 1 $
+>
+>$ f(x) &= (x+1)^2 \
+>       &= x^2 + 2x + 1 $
 > ```
+
