@@ -31,4 +31,12 @@ You have **~two good options~**, and you can't really go wrong with either.
 -<square> A good suggestion is to run typst watch in a terminal, open the PDF in a viewer that reloads automatically, and put your editor beside it. Many editors also have Typst extensions that add syntax highlighting and an inline preview, and they're well worth a minute to set up.
 
 3. ==<orange>What Will Be Built and Demonstrated Within This Article==
-  -<chevron> 
+  -<chevron> Learning a tool in the abstract is boring, so this article makes something. Over the course of this guide, there will be built a short report called ~"The Care and Feeding of a Sourdough Starter."~ It's a small, cheerful document, but it will have everything a real one needs: 
+    1. A title
+    2. numbered sections
+    3. lists, a figure
+    4. a table
+    5. a couple of equations
+    6. cross-references
+    7. a footnote
+    8. a table of contents, and a bibliography.
