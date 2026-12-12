@@ -18,6 +18,7 @@
   "PTSD Trauma Response Article.md": -3,
   "Personality Disorders Flashcards.md": -17,
   "Testing Note.md": -10,
+  "Typst Guide.md": -21,
   "chord-functions-for-beginners.md": -13,
   "nomnoml-syntax-guide.md": -2
  },
@@ -81,6 +82,10 @@
   "Testing Note.md": [
    1796281135,
    1796337494
+  ],
+  "Typst Guide.md": [
+   1797094056,
+   1797094148
   ],
   "chord-functions-for-beginners.md": [
    1796433754,
