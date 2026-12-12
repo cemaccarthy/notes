@@ -105,5 +105,6 @@
 # let l = 2cm
 # let r = 50%
 # let fr = 1fr 
+# let ang = 45deg
 # let 
 ```
