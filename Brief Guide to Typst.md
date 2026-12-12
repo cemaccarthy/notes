@@ -36,5 +36,5 @@
 | `--` / `---` | En-dash / em-dash |
 | `...` | Elipsis |
 | `-?` | Soft hyphen |
-| `// line`, / `/* line */` | Comments |
-|
+| `// line`, / `/* block */` | Comments |
+| `#`, `*`
