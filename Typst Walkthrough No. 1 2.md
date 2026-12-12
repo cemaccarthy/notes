@@ -222,8 +222,12 @@ A set rule says, *"from here on, whenever you use this function, use these argum
     -<chevron> Add one more argument to the same rule:
 
 ```typst
-
+#set page(
+  paper: "us-letter",
+  margin: (x: 2.5cm, y: 3cm),
+  numbering: "1",
+)
 ```
 
-    -<chevron> x
+    -<chevron> 
     -<chevron> x
