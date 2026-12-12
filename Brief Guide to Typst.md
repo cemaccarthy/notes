@@ -31,4 +31,5 @@
 | `<label>` | Attach label to preceding element |
 | `@ label` | Citation / reference |
 | `www.website.com` | Autolink |
-| `#link("url")[text]` | 
+| `#link("url")[text]` | Link with text |
+| ``
