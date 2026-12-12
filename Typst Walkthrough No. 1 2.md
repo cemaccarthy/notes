@@ -81,4 +81,5 @@ Rising Hills
 
 ## II. Text Markup
 
-1. ==<orange>==
+1. ==<orange>**Emphasis and Strong Emphasis**==
+  -<chevron> 
