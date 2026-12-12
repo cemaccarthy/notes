@@ -309,3 +309,4 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 -<chevron> It's worth unpacking slowly, because this pattern unlocks almost everything.
 -<chevron> The `it => ...` part is an anonymous function, and `it` is the heading being shown. The rule wraps that heading in a `block` that spans the full width, gives it a little padding at the bottom, and draws a thin grey line along its bottom edge. The `0.5pt + luma(150)` is a stroke: a thickness plus a colour, where `luma(150)` is a medium grey. Then `below: 1em` adds space between the heading and the text that follows.
+-<chevron> Notice that it itself, not just its text, goes into the block. That keeps the section number and the brown colour from the earlier rule. Writing `it.body` instead would give only the heading's words, without the number. Sometimes that's exactly what you want, but not here.
