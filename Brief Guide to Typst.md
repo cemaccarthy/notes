@@ -103,7 +103,7 @@
 # let d = (x: 1, y: 2)        // dictionary
 # let empty = (:)             // empty dictionary
 # let l = 2cm                 // length: pt mm cm im em
-# let r = 50%                 //
+# let r = 50%                 // ratio
 # let fr = 1fr                //
 # let ang = 45deg             //
 #let col = rgb("#3366ff")
