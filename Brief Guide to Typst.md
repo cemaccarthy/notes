@@ -124,3 +124,10 @@
 #box-it[Trailing content block is the last positional arg]
 ```
 
+> `f.with(a: 1)` pre-applies arguments
+
+### ==<green>Control Flow==
+
+```typst
+
+```
