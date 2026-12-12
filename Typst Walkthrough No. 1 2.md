@@ -51,4 +51,4 @@ You have **~two good options~**, and you can't really go wrong with either.
 1. ==<orange>**A Minimal Document**==
   -<chevron> Type this into your file:
     -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
-  -<chevron> 
+    -<chevron> Save it, and there it is: a page with your sentence on it. No preamble, no `\documentclass`, no `\begin{document}`. Typst assumes that if you wrote words, you probably want them on a page. It picks sensible defaults (an A4 page, a pleasant serif font, reasonable margins) so you can start writing immediately and worry about appearance later.
