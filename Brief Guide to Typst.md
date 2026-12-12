@@ -145,3 +145,4 @@
 
 ### ==<green>Operators==
 
+`+ - * /`, ``==  !=  <  <=  >  >=, and or not, in, not in, += etc. Concatenate strings, arrays, or content with +.
