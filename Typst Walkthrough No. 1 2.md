@@ -235,4 +235,8 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 1. ==<blue>~Font Selection~==
 
+```typst
+#set text(font: "New Computer Modern")
+```
+
   -<chevron> 
