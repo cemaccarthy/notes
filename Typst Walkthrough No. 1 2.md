@@ -180,5 +180,9 @@ Two plus two is #(2 + 2).
   -<chevron> You can store values for later with let:
 
 ```typst
+#let jar = [the Jar of Destiny]
 
+Every morning, I lift the lid on #jar and check for bubbles.
 ```
+
+  -<chevron> 
