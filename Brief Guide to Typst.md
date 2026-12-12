@@ -294,4 +294,5 @@ type(x)  repr(x)
 | `pad(X: 1em, top: 2pt)[...]` | Padding |
 | `stack(dir: ltr, spacing: 1em, a, b)` | `ltr rtl ttb btt` |
 | `columns(2, gutter: 1em)[...]` | Multi-column region |
-| `grid(columns(1fr, 2fr), gutter: 1em, a, b, c, d)` | 
+| `grid(columns(1fr, 2fr), gutter: 1em, a, b, c, d)` | Layout grid |
+| ``
