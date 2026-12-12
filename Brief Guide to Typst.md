@@ -105,6 +105,8 @@
 # let l = 2cm                 // length: pt mm cm im em
 # let r = 50%                 // ratio
 # let fr = 1fr                // fraction (remaining space)
-# let ang = 45deg             // 
+# let ang = 45deg             // angle
 #let col = rgb("#3366ff")
 ```
+
+### ==<green>==
