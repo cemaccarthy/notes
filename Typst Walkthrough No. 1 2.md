@@ -116,4 +116,6 @@ You will need:
 - water
 - patience
 ```
-      -<arrow> 
+      -<arrow> Indent an item to nest it under the one above. Typst works out the structure from your indentation, so there's no special syntax to remember.
+
+    2. ====
