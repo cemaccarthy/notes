@@ -265,7 +265,7 @@ type(x)  repr(x)
 
 ---
 
-## Text Functions
+## VI. Text Functions
 
 ```typst
 #text(14pt, fill: blue, weight: "bold", style: "italic")[styled]
@@ -280,7 +280,7 @@ type(x)  repr(x)
 
 ---
 
-## Layout
+## VII. Layout
 
 | ==<blue>Function== | ==<blue>Use== |
 --------------------------------------
@@ -305,4 +305,4 @@ type(x)  repr(x)
 
 ---
 
-## 
+## VIII. 
