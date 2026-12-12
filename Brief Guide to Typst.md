@@ -289,4 +289,5 @@ type(x)  repr(x)
 | `v(1em)`, `v(1fr)` | Vertical space |
 | `pagebreak()`, `pagebreak(weak: true)` | New page |
 | `colbreak()` | New column |
-| `box()`
+| `box(...)` | Inline container |
+| ``
