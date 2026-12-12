@@ -18,13 +18,13 @@ Do your relationships tend to be intense and unstable, swinging drastically betw
 
 **3. Unstable Sense of Self**
 Do you experience a significantly unstable sense of who you are? (e.g., your goals, values, career paths, sexual identity, or the type of friends you want change frequently, or you feel like you are "chameleon-like" depending on who you are around?)
-[ ] 0 (No)
+[x] 0 (No)
 [ ] 1 (Yes)
 
 **4. Impulsivity**
 Do you engage in impulsive behaviors that are potentially self-damaging in at least two areas? (e.g., reckless spending, unsafe sex, substance abuse, reckless driving, or binge eating). *Note: Think about whether these actions feel self-destructive rather than just spontaneous.*
 [ ] 0 (No)
-[ ] 1 (Yes)
+[x] 1 (Yes)
 
 **5. Self-Harm or Suicidal Behavior**
 Have you had recurrent suicidal thoughts, threats, or engaged in self-harming behaviors (like cutting or burning) specifically in response to interpersonal stress or feelings of rejection/abandonment?
