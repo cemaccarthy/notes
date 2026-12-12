@@ -97,5 +97,6 @@
 # let s = "hi"
 # let b = true
 # let c = [*content*]
+# let a = (1, 2, 3)
 # let 
 ```
