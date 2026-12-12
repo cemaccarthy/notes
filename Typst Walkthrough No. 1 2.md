@@ -104,5 +104,6 @@ A sourdough starter is a living culture of wild yeast and bacteria.
 == Storage
 ```
 
-  -<chevron> One = gives a top-level section, two give a subsection, and so on. Why equals signs instead of Markdown's #? Because in Typst, # has a much more important job, which Section 4 explains. It's a small adjustment, and after an hour you won't even notice it.
-  -<chevron> x
+  -<chevron> One = gives a top-level section, two give a subsection, and so on. Why equals signs instead of Markdown's #? Because in Typst, ~# has a much more important job~, which Section 4 explains. It's a small adjustment, and after an hour you won't even notice it.
+
+**C.** ==<orange>****==
