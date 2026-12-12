@@ -313,5 +313,7 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> There's one more show rule worth knowing about, the "everything" rule:
 
 ```typst
-
+#show: rest => columns(2, rest)
 ```
+
+-<chevron> With no selector, the function receives the entire rest of the document. This example would set everything that follows in two columns. The report doesn't use it, but keep it in mind. It's the foundation of how templates work, and Section 10 returns to it.
