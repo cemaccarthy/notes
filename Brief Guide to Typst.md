@@ -19,4 +19,4 @@
 | Syntax | Result |
 -------------------
 | Blank line | New paragraph |
-| `\` at
+| `\` at the end of a line | 
