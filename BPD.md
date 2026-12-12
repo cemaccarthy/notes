@@ -52,7 +52,7 @@ During times of extreme stress, do you experience paranoia (feeling like people 
 [ ] 1 (Yes)
 
 ### Tally Your Score:
-**Total Score: _____ / 9**
+**Total Score: ==2== / 9**
 
 * **0 - 3:** Low likelihood of BPD traits.
 * **4 - 6:** Moderate likelihood / Some BPD traits present.
