@@ -125,5 +125,9 @@ You will need:
       -<chevron> Use a plus sign when the order matters:
 
 ```typst
-
++ Discard all but a spoonful of the starter.
++ Add equal weights of flour and water.
++ Stir, cover loosely, and wait.
 ```
+
+      -<chevron> 
