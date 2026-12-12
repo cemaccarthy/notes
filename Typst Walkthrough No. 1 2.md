@@ -188,5 +188,7 @@ Every morning, I lift the lid on #jar and check for bubbles.
   -<chevron> Variables can hold anything: numbers, strings, content, colours, lengths, even functions. Speaking of which, you can define your own functions just as easily:
 
 ```typst
+#let tip(body) = text(fill: rgb("#2e7d32"), [*Tip:* #body])
 
+#tip[A rubber band around the jar marks how high it started.]
 ```
