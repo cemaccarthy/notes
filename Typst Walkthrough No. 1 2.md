@@ -50,4 +50,5 @@ You have **~two good options~**, and you can't really go wrong with either.
 
 1. ==<orange>**A Minimal Document**==
   -<chevron> Type this into your file:
-    -<arrow> 
+    -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
+  -<chevron> 
