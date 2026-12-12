@@ -52,10 +52,10 @@ You have **~two good options~**, and you can't really go wrong with either.
 -<chevron> Type this into your file:
   -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
 -<chevron> Save it, and there it is: a page with your sentence on it. No preamble, no `\documentclass`, no `\begin{document}`. Typst assumes that if you wrote words, you probably want them on a page. It picks sensible defaults (an A4 page, a pleasant serif font, reasonable margins) so you can start writing immediately and worry about appearance later.
-    -<chevron> That's an important part of Typst's philosophy. You never *have to configure anything*, but **you can configure everything**. 
+  -<arrow> That's an important part of Typst's philosophy. You never *have to configure anything*, but **you can configure everything**. 
 
 ### B: ==<green>Paragraphs & Line Breaks:==
-  -<chevron> Now add a bit more:
+-<chevron> Now add a bit more:
 
 ```typst
 A sourdough starter is a living culture of wild yeast and bacteria.
@@ -65,9 +65,9 @@ and with a little care it will outlive most houseplants.
 Keeping one is less about precision and more about rhythm.
 ```
 
-  -<chevron> Notice that the first three lines end up as one flowing paragraph. Typst ~treats a single line break~ in your source **like a space**. That's deliberate, because it lets you break lines wherever is comfortable in your editor (some people like one sentence per line, which makes version control diffs lovely) without affecting the output.
-  -<chevron> To start a new paragraph, leave a blank line, as in the example above before the last sentence.
-  -<chevron> If you really do want a line break inside a paragraph, say in an address or a poem, end the line with a backslash:
+-<chevron> Notice that the first three lines end up as one flowing paragraph. Typst ~treats a single line break~ in your source **like a space**. That's deliberate, because it lets you break lines wherever is comfortable in your editor (some people like one sentence per line, which makes version control diffs lovely) without affecting the output.
+-<chevron> To start a new paragraph, leave a blank line, as in the example above before the last sentence.
+-<chevron> If you really do want a line break inside a paragraph, say in an address or a poem, end the line with a backslash:
 
 ```typst
 The Starter Society \
@@ -88,12 +88,12 @@ Rising Hills
 A starter is *alive*, which means it can also be _neglected_.
 ```
 
-  -<chevron> Asterisks make text **strong** (bold by default), and underscores make it *emphasized* (italic by default). Note the words "by default." These marks describe meaning, not appearance. You're saying "this word matters" or "this word is stressed," and later you'll be free to decide that strong text should be dark red instead of bold. Section 6 shows exactly how.
-  -<chevron> For inline code or other literal text, use backticks, just as in Markdown: `flour:water`. Triple backticks give you a code block, complete with syntax highlighting if you name a language.
+-<chevron> Asterisks make text **strong** (bold by default), and underscores make it *emphasized* (italic by default). Note the words "by default." These marks describe meaning, not appearance. You're saying "this word matters" or "this word is stressed," and later you'll be free to decide that strong text should be dark red instead of bold. Section 6 shows exactly how.
+-<chevron> For inline code or other literal text, use backticks, just as in Markdown: `flour:water`. Triple backticks give you a code block, complete with syntax highlighting if you name a language.
 
 ### B: ==<green>Headings== 
 
-  -<chevron> Headings use ~equals signs~, *one per level*:
+-<chevron> Headings use ~equals signs~, *one per level*:
 
 ```typst
 = Introduction
@@ -104,12 +104,12 @@ A sourdough starter is a living culture of wild yeast and bacteria.
 == Storage
 ```
 
-  -<chevron> One = gives a top-level section, two give a subsection, and so on. Why equals signs instead of Markdown's #? Because in Typst, ~# has a much more important job~, which Section 4 explains. It's a small adjustment, and after an hour you won't even notice it.
+-<chevron> One = gives a top-level section, two give a subsection, and so on. Why equals signs instead of Markdown's #? Because in Typst, ~# has a much more important job~, which Section 4 explains. It's a small adjustment, and after an hour you won't even notice it.
 
-**C.** ==<green>**Lists**==
+### C. ==<green>Lists==
 
-  -<chevron> Lists come in three flavours, and each has its own little marker.
-    1. ==<blue>~Use a hyphen for an unordered list:~==
+-<chevron> Lists come in three flavours, and each has its own little marker.
+  1. ==<blue>~Use a hyphen for an unordered list:~==
 
 ```typst
 You will need:
@@ -119,10 +119,10 @@ You will need:
 - patience
 ```
       
-      -<arrow> Indent an item to nest it under the one above. Typst works out the structure from your indentation, so there's no special syntax to remember.
+    -<arrow> Indent an item to nest it under the one above. Typst works out the structure from your indentation, so there's no special syntax to remember.
 
-    2. ==<blue>~Ordered Lists~==
-      -<chevron> Use a plus sign when the order matters:
+  1. ==<blue>~Ordered Lists~==
+    -<arrow> Use a plus sign when the order matters:
 
 ```typst
 + Discard all but a spoonful of the starter.
@@ -130,17 +130,17 @@ You will need:
 + Stir, cover loosely, and wait.
 ```
 
-      -<chevron> You might wonder why it's `+` and not `1`. as in Markdown. Typst numbers the items for you, so you can reorder steps freely without renumbering anything by hand. (If you really want explicit numbers, `1.` works too.)
+-<chevron> You might wonder why it's `+` and not `1`. as in Markdown. Typst numbers the items for you, so you can reorder steps freely without renumbering anything by hand. (If you really want explicit numbers, `1.` works too.)
 
-    3. ==<blue>~Term Lists~==
-      -<chevron> Finally, there's a list for definitions, which is perfect for a glossary:
+  1. ==<blue>~Term Lists~==
+    -<arrow> Finally, there's a list for definitions, which is perfect for a glossary:
 
 ```typst
 / Levain: A portion of starter built up specifically for one bake.
 / Hooch: The greyish liquid that collects on a hungry starter.
 ```
 
-      -<chevron> The slash, a term, a colon, and a description. Simple, and much nicer than wrestling a table into acting like a glossary.
+-<chevron> The slash, a term, a colon, and a description. Simple, and much nicer than wrestling a table into acting like a glossary.
 
 ---
 
@@ -148,21 +148,21 @@ You will need:
 
 > Here's the one big idea mentioned in Section 1. Once it clicks, Typst stops being a collection of syntax rules and becomes a single coherent system.
 
-**A:** ==<green>**Markup Mode & Code Mode**==
+### A: ==<green>****Markup Mode & Code Mode****==
 
-  -<chevron> Everything you've written so far has been in markup mode: you type text, and it appears on the page. But Typst also has a code mode, a small and friendly programming language that lives inside your document. The `#` character is the doorway between the two.
-  -<chevron> When Typst sees `#` in your text, it reads the next thing as code, evaluates it, and drops the result into your document. Then it slips straight back into markup. Try this:
+-<chevron> Everything you've written so far has been in markup mode: you type text, and it appears on the page. But Typst also has a code mode, a small and friendly programming language that lives inside your document. The `#` character is the doorway between the two.
+-<chevron> When Typst sees `#` in your text, it reads the next thing as code, evaluates it, and drops the result into your document. Then it slips straight back into markup. Try this:
 
 ```typst
 Two plus two is #(2 + 2).
 ```
 
-  -<chevron> You'll see "Two plus two is 4." That's the whole trick. Everything in Typst, from images to tables to the page layout itself, is reached through this one doorway.
-  -<chevron> There's also a doorway in the other direction. Inside code, square brackets `[...]` take you back into markup, giving you a piece of content. You'll see this constantly, as in the very next section.
+-<chevron> You'll see "Two plus two is 4." That's the whole trick. Everything in Typst, from images to tables to the page layout itself, is reached through this one doorway.
+-<chevron> There's also a doorway in the other direction. Inside code, square brackets `[...]` take you back into markup, giving you a piece of content. You'll see this constantly, as in the very next section.
 
-**B:** ==<green>**Function Calls**==
+### B: ==<green>Function Calls==
 
-  -<chevron> Most of what you do in code mode is call ==**functions**==. Typst comes with lots of them, and they look the way you'd expect:
+-<chevron> Most of what you do in code mode is call ==**functions**==. Typst comes with lots of them, and they look the way you'd expect:
 
 ```typst
 #text(fill: green)[This sentence is a healthy shade of green.]
@@ -170,8 +170,8 @@ Two plus two is #(2 + 2).
 #lorem(30)
 ```
 
-  -<chevron> The first line calls the `text` function with a named argument, `fill: green`, followed by a content block in square brackets. That trailing block is a lovely piece of design: whenever a function's ~last argument is content~, you can **write it in brackets right after the parentheses instead of cramming it inside**. It reads almost like markup, because it nearly is.
-  -<chevron> The second line calls `lorem`, which produces placeholder text. It's handy while you're working on layout and haven't written the words yet.
+-<chevron> The first line calls the `text` function with a named argument, `fill: green`, followed by a content block in square brackets. That trailing block is a lovely piece of design: whenever a function's ~last argument is content~, you can **write it in brackets right after the parentheses instead of cramming it inside**. It reads almost like markup, because it nearly is.
+-<chevron> The second line calls `lorem`, which produces placeholder text. It's handy while you're working on layout and haven't written the words yet.
 
 > **A quick note on named versus positional arguments:** ~positional arguments~ are matched *by order*, and ~named arguments~ are *matched by name*. Named arguments make *code self-documenting*. `text(fill: green)` tells you exactly what's going on, while a mystery `text(green)` would make you guess. (It happens to work too, because Typst is clever about types, but being explicit is kind to your future self.)
 
