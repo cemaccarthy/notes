@@ -170,7 +170,8 @@ Two plus two is #(2 + 2).
 #lorem(30)
 ```
 
-  -<chevron> The first line calls the text function with a named argument, `fill: green`, followed by a content block in square brackets. That trailing block is a lovely piece of design: whenever a function's ~last argument is content~, you can **write it in brackets right after the parentheses instead of cramming it inside**. It reads almost like markup, because it nearly is.
+  -<chevron> The first line calls the `text` function with a named argument, `fill: green`, followed by a content block in square brackets. That trailing block is a lovely piece of design: whenever a function's ~last argument is content~, you can **write it in brackets right after the parentheses instead of cramming it inside**. It reads almost like markup, because it nearly is.
   -<chevron> The second line calls `lorem`, which produces placeholder text. It's handy while you're working on layout and haven't written the words yet.
 
 > **A quick note on named versus positional arguments:** ~positional arguments~ are matched *by order*, and ~named arguments~ are *matched by name*. Named arguments make *code self-documenting*. `text(fill: green)` tells you exactly what's going on, while a mystery `text(green)` would make you guess. (It happens to work too, because Typst is clever about types, but being explicit is kind to your future self.)
+
