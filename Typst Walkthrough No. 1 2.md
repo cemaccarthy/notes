@@ -175,9 +175,9 @@ Two plus two is #(2 + 2).
 
 > **A quick note on named versus positional arguments:** ~positional arguments~ are matched *by order*, and ~named arguments~ are *matched by name*. Named arguments make *code self-documenting*. `text(fill: green)` tells you exactly what's going on, while a mystery `text(green)` would make you guess. (It happens to work too, because Typst is clever about types, but being explicit is kind to your future self.)
 
-**C:** ==<green>**Variables & User-Defined Functions**==
+### C: ==<green>Variables & User-Defined Functions==
 
-  -<chevron> You can store values for later with let:
+-<chevron> You can store values for later with let:
 
 ```typst
 #let jar = [the Jar of Destiny]
@@ -185,7 +185,7 @@ Two plus two is #(2 + 2).
 Every morning, I lift the lid on #jar and check for bubbles.
 ```
 
-  -<chevron> Variables can hold anything: numbers, strings, content, colours, lengths, even functions. Speaking of which, you can define your own functions just as easily:
+-<chevron> Variables can hold anything: numbers, strings, content, colours, lengths, even functions. Speaking of which, you can define your own functions just as easily:
 
 ```typst
 #let tip(body) = text(fill: rgb("#2e7d32"), [*Tip:* #body])
@@ -193,7 +193,7 @@ Every morning, I lift the lid on #jar and check for bubbles.
 #tip[A rubber band around the jar marks how high it started.]
 ```
 
-  -<chevron> Now `tip` is a reusable little component. If you ever decide tips should be blue, you change it in one place and every tip updates. This is the content-versus-style split in action, and the next sections take it much further.
+-<chevron> Now `tip` is a reusable little component. If you ever decide tips should be blue, you change it in one place and every tip updates. This is the content-versus-style split in action, and the next sections take it much further.
 
 ---
 
@@ -203,9 +203,9 @@ So far the report has used Typst's defaults. They're good, but every document de
 
 A set rule says, *"from here on, whenever you use this function, use these arguments by default."* It's written as `#set` followed by what looks exactly like a function call. Set rules usually live at the top of your file, where they act like your document's settings panel.
 
-**A:** ==<green>**Page Configuration**==
+### A: ==<green>Page Configuration==
 
-  1. ==<blue>~Paper Size & Margins~==
+1. ==<blue>~Paper Size & Margins~==
 
 ```typst
 #set page(
@@ -214,12 +214,11 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 )
 ```
 
-    -<chevron> This example uses US Letter, but use `"a4"` if you're anywhere other than North America. That's the default anyway, so you could leave it out entirely. The margins use a dictionary with `x` and `y` keys to set horizontal and vertical margins separately. You could also write a single value like `margin: 2.5cm` for all four sides, or spell out `top`, `bottom`, `left`, and `right` individually.
-    -<chevron> Why bother with slightly larger top and bottom margins? Because a page number is about to go at the bottom, and a little extra breathing room keeps it from crowding the text. Also notice that Typst wants explicit units, such as `cm`, `mm`, `in`, or `pt`. A bare `2.5` would be an error, and honestly that's a kindness, since it prevents a whole class of "why is this margin microscopic?" mysteries.
+  -<arrow> This example uses US Letter, but use `"a4"` if you're anywhere other than North America. That's the default anyway, so you could leave it out entirely. The margins use a dictionary with `x` and `y` keys to set horizontal and vertical margins separately. You could also write a single value like `margin: 2.5cm` for all four sides, or spell out `top`, `bottom`, `left`, and `right` individually.
+  -<arrow> Why bother with slightly larger top and bottom margins? Because a page number is about to go at the bottom, and a little extra breathing room keeps it from crowding the text. Also notice that Typst wants explicit units, such as `cm`, `mm`, `in`, or `pt`. A bare `2.5` would be an error, and honestly that's a kindness, since it prevents a whole class of "why is this margin microscopic?" mysteries.
 
-  2. ==<blue>~Page Numbering~==
-
-    -<chevron> Add one more argument to the same rule:
+2. ==<blue>~Page Numbering~==
+  -<arrow> Add one more argument to the same rule:
 
 ```typst
 #set page(
@@ -229,9 +228,9 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 )
 ```
 
-    -<chevron> The numbering argument takes a pattern. `"1"` means plain Arabic numerals, `"i"` gives lowercase Roman numerals (lovely for front matter), and `"1 of 1"` gives you `"3 of 7"` style numbering automatically. Typst knows the total page count even though it hasn't finished laying out the document. It quietly runs layout a few times until everything settles.
+  -<arrow> The numbering argument takes a pattern. `"1"` means plain Arabic numerals, `"i"` gives lowercase Roman numerals (lovely for front matter), and `"1 of 1"` gives you `"3 of 7"` style numbering automatically. Typst knows the total page count even though it hasn't finished laying out the document. It quietly runs layout a few times until everything settles.
 
-**C:** ==<green>**Text Configuration**==
+### C: ==<green>Text Configuration==
 
 1. ==<blue>~Font Selection~==
 
@@ -239,8 +238,8 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 #set text(font: "New Computer Modern")
 ```
 
-  -<chevron> Font choice sets the whole mood of a document, so it's worth a moment's thought. New Computer Modern gives the classic academic look that LaTeX users will recognize instantly. Typst's own default, Libertinus Serif, is a bit warmer and more bookish. Both come bundled with Typst, so they'll work everywhere without any extra setup.
-  -<chevron> For a friendly report about bread, something warmer still would also suit. If you have other fonts installed (or you're on the web app, which offers a large library), try swapping in a few and watching the preview. That instant feedback is one of the real joys of Typst. To see what's available from the command line, run `typst fonts`.
+  -<arrow> Font choice sets the whole mood of a document, so it's worth a moment's thought. New Computer Modern gives the classic academic look that LaTeX users will recognize instantly. Typst's own default, Libertinus Serif, is a bit warmer and more bookish. Both come bundled with Typst, so they'll work everywhere without any extra setup.
+  -<arrow> For a friendly report about bread, something warmer still would also suit. If you have other fonts installed (or you're on the web app, which offers a large library), try swapping in a few and watching the preview. That instant feedback is one of the real joys of Typst. To see what's available from the command line, run `typst fonts`.
 
 2. ==<blue>~Font Size & Language~==
 
@@ -252,7 +251,7 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 )
 ```
 
-  -<chevron> Eleven points is a comfortable reading size for a printed page. Typst defaults to 11pt as well, but writing it explicitly documents your intent. The `lang` setting matters more than it looks: it tells Typst which hyphenation rules to use, which quotation marks are "smart" for your language, and what to call things like "Figure" and "Table" automatically. Write in French, set `lang: "fr"``, and your figures become Figure with French typographic spacing, all for free.
+  -<arrow> Eleven points is a comfortable reading size for a printed page. Typst defaults to 11pt as well, but writing it explicitly documents your intent. The `lang` setting matters more than it looks: it tells Typst which hyphenation rules to use, which quotation marks are "smart" for your language, and what to call things like "Figure" and "Table" automatically. Write in French, set `lang: "fr"``, and your figures become Figure with French typographic spacing, all for free.
 
 **D:** ==<green>**Paragraph Configuration**==
 
