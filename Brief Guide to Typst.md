@@ -99,9 +99,9 @@
 # let b = true                // bool
 # let c = [*content*]         // content
 # let a = (1, 2, 3)           // array
-# let one = (1,)              // 1-
-# let d = (x: 1, y: 2)        //   
-# let empty = (:)             //
+# let one = (1,)              // 1-element array
+# let d = (x: 1, y: 2)        // dictionary
+# let empty = (:)             // 
 # let l = 2cm                 //
 # let r = 50%                 //
 # let fr = 1fr                //
