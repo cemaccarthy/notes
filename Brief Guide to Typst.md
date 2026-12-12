@@ -313,7 +313,9 @@ type(x)  repr(x)
 #image("photo.jpg", width: 60%, fit: "cover")   // png jpg gif svg pdf* webp*
 ```
 
->
+>`*` depends on the Typst version.
+>Strokes: 2pt + red, or (paint: blue, thickness: 1pt, dash: "dashed").
+>Colors: red, rgb("#ff8800"), rgb(255, 0, 0), luma(128), cmyk(...), oklch(...), c.lighten(30%), c.darken(10%), c.transparentize(50%), gradient.linear(red, blue)
 
 ---
 
