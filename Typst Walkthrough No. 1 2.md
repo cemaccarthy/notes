@@ -65,4 +65,5 @@ and with a little care it will outlive most houseplants.
 Keeping one is less about precision and more about rhythm.
 ```
 
+  -<chevron> Notice that the first three lines end up as one flowing paragraph. Typst ~treats a single line break~ in your source **like a space**. That's deliberate, because it lets you break lines wherever is comfortable in your editor (some people like one sentence per line, which makes version control diffs lovely) without affecting the output.
   -<chevron> 
