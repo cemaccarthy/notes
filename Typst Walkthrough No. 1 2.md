@@ -203,4 +203,4 @@ So far the report has used Typst's defaults. They're good, but every document de
 
 A set rule says, *"from here on, whenever you use this function, use these arguments by default."* It's written as `#set` followed by what looks exactly like a function call. Set rules usually live at the top of your file, where they act like your document's settings panel.
 
-**A:** ==<green>==
+**A:** ==<green>Pa==
