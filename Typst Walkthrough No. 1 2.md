@@ -205,4 +205,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 **A:** ==<green>**Page Configuration**==
 
-  1. 
+  1. ==<blue>Paper Size & Margins==
+    -<chevron> 
