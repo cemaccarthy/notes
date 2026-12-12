@@ -434,7 +434,7 @@ typst query main.typ "<label>"         # extract metadata
 
 ---
 
-# XIII. Common Shortcommings
+## XIII. Common Shortcommings
 
 -<square> Block math needs a space or newline after the opening $ and before the closing $.
 -<square> Lengths need units: use 1em, not 1.
