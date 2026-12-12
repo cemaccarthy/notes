@@ -185,4 +185,8 @@ Two plus two is #(2 + 2).
 Every morning, I lift the lid on #jar and check for bubbles.
 ```
 
-  -<chevron> 
+  -<chevron> Variables can hold anything: numbers, strings, content, colours, lengths, even functions. Speaking of which, you can define your own functions just as easily:
+
+```typst
+
+```
