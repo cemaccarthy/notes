@@ -299,4 +299,4 @@ type(x)  repr(x)
 | `move(dx:, dy:)`, `rotate(45deg)`, `scale(x: 50%)` | Transformations |
 | `hide[...]` | Takes space |
 | `layout(size => ...)` | Access the available |
-| `measure(content)` | Siz
+| `measure(content)` | Size of the content (inside `context`) |
