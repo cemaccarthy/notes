@@ -275,3 +275,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> Numbering isn't only cosmetic. As Section 8 shows, you need numbered headings if you want to write "see Section 2" and have Typst fill in the number for you.
 
 ---
+
+## 
