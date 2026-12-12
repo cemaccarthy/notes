@@ -113,5 +113,14 @@
 
 ### ==<green>Functions==
 ```typst
+#let greet(name, greeting: "Hello") = [#greeting, #name!]
+#greet("Ana")
+#greet("Ana", greeting: "Hi")
 
+#let sq = x => x * x           // anonymous function
+#let sum(..nums) = nums.pos().sum()   // variadic
+
+#let box-it(body) = rect(inset: 4pt, body)
+#box-it[Trailing content block is the last positional arg]
 ```
+
