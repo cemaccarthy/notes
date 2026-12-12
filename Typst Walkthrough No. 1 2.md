@@ -320,3 +320,8 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 ### C: ==<green>Title Block Design==
 
+-<chevron> Typst doesn't impose a particular title page on you, which means you get to design one. Here's something simple and elegant:
+
+```typst
+
+```
