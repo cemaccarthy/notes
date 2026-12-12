@@ -338,4 +338,5 @@ type(x)  repr(x)
 
 ---
 
-## IX. 
+## IX. Figures, References, Outline, Bibliography
+
