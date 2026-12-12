@@ -147,4 +147,8 @@
 
 `+ - * /`, `==  !=  <  <=  >  >=`, `and or not`, `in`, `not in`, `+=`, etc. Concatenate strings, arrays, or content with `+`.
 
-### ==<green>==
+### ==<green>Destructuring % Spread==
+
+```typst
+
+```
