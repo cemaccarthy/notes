@@ -42,4 +42,5 @@ You have **~two good options~**, and you can't really go wrong with either.
     7. *a footnote*
     8. *a table of contents*
     9. *and a bibliography.*
+  -<chevron> Create a file called `report.typ` before begining.
 
