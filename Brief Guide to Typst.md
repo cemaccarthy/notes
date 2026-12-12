@@ -397,3 +397,17 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 
 ---
 
+## Data Loading
+
+```typst
+#let data = json("data.json")
+#let rows = csv("data.csv")          // array of arrays
+#let cfg = yaml("cfg.yaml")          // also toml(), xml()
+#let txt = read("notes.txt")
+
+#table(columns: rows.first().len(), ..rows.flatten())
+```
+
+---
+
+## 
