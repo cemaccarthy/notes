@@ -308,4 +308,4 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 ```
 
 -<chevron> It's worth unpacking slowly, because this pattern unlocks almost everything.
--<chevron> The `it => ...` part is an anonymous function, and `it` is the heading being shown. The rule wraps that heading in a block that spans the full width, gives it a little padding at the bottom, and draws a thin grey line along its bottom edge. The 0.5pt + luma(150) is a stroke: a thickness plus a colour, where luma(150) is a medium grey. Then below: 1em adds space between the heading and the text that follows.
+-<chevron> The `it => ...` part is an anonymous function, and `it` is the heading being shown. The rule wraps that heading in a `block` that spans the full width, gives it a little padding at the bottom, and draws a thin grey line along its bottom edge. The `0.5pt + luma(150)` is a stroke: a thickness plus a colour, where luma(150) is a medium grey. Then below: 1em adds space between the heading and the text that follows.
