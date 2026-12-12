@@ -109,6 +109,9 @@
 #let col = rgb("#3366ff")
 ```
 
-> 
+> ~Special values:~ `none`, `auto`.
 
 ### ==<green>Functions==
+```typst
+
+```
