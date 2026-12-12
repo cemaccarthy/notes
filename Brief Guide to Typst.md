@@ -129,5 +129,14 @@
 ### ==<green>Control Flow==
 
 ```typst
+#if n > 10 [big] else if n > 5 [mid] else [small]
 
+#for x in (1, 2, 3) [Item #x. ]
+#for (k, v) in d [#k = #v; ]
+
+#{
+  let i = 0
+  while i < 3 { i += 1 }
+  i
+}
 ```
