@@ -22,3 +22,7 @@ The heart is the organ that keeps blood circulating throughout the body, so that
 - carbon dioxide get's picked-up from cells throughout the body, and taken to the lungs to be breathed out
 - nutrients, hormones, and immune cells can circulate and travel to where they're needed within the body
 
+Without the heart beating constantly, the brain will within minutes become damaged due to a lack of oxygen
+
+---
+
