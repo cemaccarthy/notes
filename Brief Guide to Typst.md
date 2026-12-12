@@ -364,4 +364,7 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 
 ---
 
-## X. 
+## X. Context, Counters, State, Queries
+
+> ~Anything~ that depends on d**ocument position** must be *inside context*.
+
