@@ -1,1 +1,3 @@
-# A Brief Guide to the Typeset
+# A Brief Guide to the Typeset "Typst"
+
+> 
