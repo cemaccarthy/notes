@@ -268,3 +268,8 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 **E:** ==<green>**Heading Numbering**==
 
+```typst
+#set heading(numbering: "1.1")
+```
+
+-<chevron> 
