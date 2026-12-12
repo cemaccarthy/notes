@@ -18,7 +18,16 @@
 
 - **Uppercase:** major (I, IV, V)
 - **Lowercase:** minor (ii, iii, vi)
-- **°**  diminished (vii°)
-- **+** = augmented (III+, which appears in harmonic minor)
-- **7** = seventh chord (V7, ii7, viiø7, vii°7)
+- **°:** diminished (vii°)
+- **+:** augmented (III+, which appears in harmonic minor)
+- **7:** seventh chord (V7, ii7, viiø7, vii°7)
 
+| Numeral | Chord	| Quality	| Function |
+----------------------------------------
+| I	| C	| Major | Tonic |
+| ii |	Dm	minor	| Predominant |
+| iii |	Em	minor	| Tonic (weak) / sometimes Dominant |
+| IV | F	Major	| Predominant |
+| V	| G	Major	| Dominant |
+| vi	| Am	| minor	Tonic (substitute) / sometimes Predominant |
+| vii° | B°	| diminished	| Dominant |
