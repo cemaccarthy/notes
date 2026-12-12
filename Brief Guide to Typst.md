@@ -182,3 +182,15 @@ type(x)  repr(x)
 -<square> Statements in markup can end with `;`.
 
 ### ==<green>Modules==
+
+```typst
+#import "utils.typ": helper, other
+#import "utils.typ": *
+#import "utils.typ" as u        // u.helper
+#include "chapter1.typ"         // paste rendered content
+#import "@preview/cetz:x.y.z"   // package from Typst Universe
+```
+
+---
+
+## 
