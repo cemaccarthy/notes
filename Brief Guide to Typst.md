@@ -63,4 +63,4 @@
 | `sum`, `prod`, `integral`, `lim` | Big operators |
 | `alpha`, `Gamma`, `pi`, `oo`, `nabla`, `partial` | Symbols |
 | `->`, `=>`, `<=`, `>=`, `!=`, `approx`, `in`, `subset.eq` | Relations ||
-| `arrow.r.long` | 
+| `arrow.r.long` | Symbol variants via `.`
