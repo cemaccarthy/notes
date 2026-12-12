@@ -333,3 +333,5 @@ type(x)  repr(x)
   table.cell(colspan: 2)[Merged], [x],
 )
 ```
+
+> You can also use `table.vline()`, `table.footer(...)`, and table.cell(rowspan:, fill:, align:). grid takes the same arguments for borderless layout.
