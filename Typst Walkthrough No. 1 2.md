@@ -154,5 +154,7 @@ You will need:
   -<chevron> When Typst sees # in your text, it reads the next thing as code, evaluates it, and drops the result into your document. Then it slips straight back into markup. Try this:
 
 ```typst
-
+Two plus two is #(2 + 2).
 ```
+
+  -<chevron> 
