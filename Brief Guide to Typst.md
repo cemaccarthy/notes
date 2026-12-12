@@ -292,4 +292,4 @@ type(x)  repr(x)
 | `box(...)` | Inline container |
 | `block(fill:, inset:, radius:, stroke:, width:, breakable:)` | Block container |
 | `pad(X: 1em, top: 2pt)[...]` | Padding |
-| `stack(dir: ltr, spacing: 1em, a, b)` | 
+| `stack(dir: ltr, spacing: 1em, a, b)` | `ltr `
