@@ -447,4 +447,8 @@ typst query main.typ "<label>"         # extract metadata
 
 ---
 
-## XIV. 
+## XIV. Minimal Starter
+
+```typst
+
+```
