@@ -66,3 +66,5 @@
 | `arrow.r.long` | Symbol variants via `.modifier` |
 | `"text"` | Upright text |
 | `bold(x)`, `upright(x)`, `italic(x)`, `cal(A)`, `bb(R)`, `frak(g)` | Styles |
+| `vec(1, 2, 3)` | Column vector |
+|
