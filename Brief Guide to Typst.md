@@ -221,4 +221,4 @@ type(x)  repr(x)
 
 ---
 
-## Show Rules 
+## Show Rules  
