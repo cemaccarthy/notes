@@ -432,4 +432,5 @@ typst query main.typ "<label>"         # extract metadata
 
 ---
 
-# XIII. 
+# XIII. Common Shortcommings
+
