@@ -25,9 +25,12 @@
 | Numeral | Chord	| Quality	| Function |
 ----------------------------------------
 | I	| C	| Major | Tonic |
-| ii |	Dm	minor	| Predominant |
-| iii |	Em	minor	| Tonic (weak) / sometimes Dominant |
-| IV | F	Major	| Predominant |
-| V	| G	Major	| Dominant |
-| vi	| Am	| minor	Tonic (substitute) / sometimes Predominant |
+| ii |	Dm	| minor	| Predominant |
+| iii |	Em	| minor	| Tonic (weak) / sometimes Dominant |
+| IV | F	| Major	| Predominant |
+| V	| G	| Major	| Dominant |
+| vi	| Am	| minor	| Tonic (substitute) / sometimes Predominant |
 | vii° | B°	| diminished	| Dominant |
+
+> **Pattern to memorize (major):** M m m M M m dim
+
