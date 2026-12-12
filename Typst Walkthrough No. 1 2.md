@@ -108,4 +108,7 @@ A sourdough starter is a living culture of wild yeast and bacteria.
 
 **C.** ==<orange>**Lists**==
   -<chevron> Lists come in three flavours, and each has its own little marker.
-    1. 
+    1. ==Use a hyphen for an unordered list:==
+```typst
+
+```
