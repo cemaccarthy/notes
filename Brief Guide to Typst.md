@@ -32,4 +32,5 @@
 | `@ label` | Citation / reference |
 | `www.website.com` | Autolink |
 | `#link("url")[text]` | Link with text |
+| `~` | Non-breaking space |
 | ``
