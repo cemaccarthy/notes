@@ -334,4 +334,8 @@ type(x)  repr(x)
 )
 ```
 
-> You can also use `table.vline()`, `table.footer(...)`, and table.cell(rowspan:, fill:, align:). grid takes the same arguments for borderless layout.
+> You can also use `table.vline()`, `table.footer(...)`, and `table.cell(rowspan:, fill:, align:)`. grid takes the same arguments for borderless layout.
+
+---
+
+## IX. 
