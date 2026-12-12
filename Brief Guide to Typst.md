@@ -109,4 +109,6 @@
 #let col = rgb("#3366ff")
 ```
 
-### ==<green>==
+> 
+
+### ==<green>Functions==
