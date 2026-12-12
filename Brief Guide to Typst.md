@@ -73,5 +73,6 @@
 | `lr(( ... ))` | Autosized delimiters (usually automatic) |
 | `hat(x)`, `tilde(x)`, `dot(x)`, `overline(x)`, `arrow(v)` | Accents |
 | `overbrace(x, "label")`, `underbrace(...)` | Braces |
-| `&`, `\` | Alignment points and line breakers |
+| `&`, `\` | Alignment points and line breaks |
+| `#x` | Insert a code value |
 | ``
