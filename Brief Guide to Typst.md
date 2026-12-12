@@ -181,3 +181,4 @@ type(x)  repr(x)
 -<square> In code mode no `#` is needed.
 -<square> Statements in markup can end with `;`.
 
+### ==<green>Modules==
