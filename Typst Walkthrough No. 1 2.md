@@ -133,4 +133,8 @@ You will need:
       -<chevron> You might wonder why it's `+` and not `1`. as in Markdown. Typst numbers the items for you, so you can reorder steps freely without renumbering anything by hand. (If you really want explicit numbers, `1.` works too.)
 
     3. ==~Term Lists~==
-      -<chevron> 
+      -<chevron> Finally, there's a list for definitions, which is perfect for a glossary:
+
+```typst
+
+```
