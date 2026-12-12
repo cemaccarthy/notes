@@ -280,4 +280,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 > ~Set rules~ *adjust the arguments of elements*. But sometimes you want to change how something looks in a way no argument covers. You might want a line under every top-level heading, or a particular word always highlighted. **That's what show rules are for**, and they're where Typst really starts to feel like magic.
 
-### A. ==<green>==
+### A. ==<green>Show-Set Rules==
+
