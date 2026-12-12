@@ -77,3 +77,7 @@
 | `#x` | Insert a code value |
 | `op("argmax", limits: #true)` | Cutstom operator |
 
+> ~Multi-letter words~ such as ab are read as a **variable/symbol name**. Write a b for a product.
+> ```
+> 
+> ```
