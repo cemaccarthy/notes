@@ -49,3 +49,5 @@ You have **~two good options~**, and you can't really go wrong with either.
 ## I. Basic Document Structure
 
 1. ==<orange>**A Minimal Document**==
+  -<chevron> Type this into your file:
+    -<arrow> 
