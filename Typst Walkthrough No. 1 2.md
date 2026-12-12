@@ -158,5 +158,4 @@ Two plus two is #(2 + 2).
 ```
 
   -<chevron> You'll see "Two plus two is 4." That's the whole trick. Everything in Typst, from images to tables to the page layout itself, is reached through this one doorway.
-
-There's also a doorway in the other direction. Inside code, square brackets [...] take you back into markup, giving you a piece of content. You'll see this constantly, as in the very next section.
+  -<chevron> There's also a doorway in the other direction. Inside code, square brackets `[...]` take you back into markup, giving you a piece of content. You'll see this constantly, as in the very next section.
