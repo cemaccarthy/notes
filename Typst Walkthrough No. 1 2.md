@@ -175,3 +175,4 @@ Two plus two is #(2 + 2).
 
 > **A quick note on named versus positional arguments:** ~positional arguments~ are matched *by order*, and ~named arguments~ are *matched by name*. Named arguments make *code self-documenting*. `text(fill: green)` tells you exactly what's going on, while a mystery `text(green)` would make you guess. (It happens to work too, because Typst is clever about types, but being explicit is kind to your future self.)
 
+**C:** 
