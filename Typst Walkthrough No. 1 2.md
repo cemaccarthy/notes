@@ -219,4 +219,7 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
   2. ==<blue>~Page Numbering~==
 
-    -<chevron> 
+    -<chevron> Add one more argument to the same rule:
+    -<chevr
+    -<chevron> x
+    -<chevron> x
