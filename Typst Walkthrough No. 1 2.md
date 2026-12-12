@@ -93,3 +93,11 @@ A starter is *alive*, which means it can also be _neglected_.
 
 **B.** ==<orange>**Headings**== 
 
+  -<chevron> Headings use ~equals signs~, *one per level*:
+
+```typst
+
+```
+
+  -<chevron> x
+  -<chevron> x
