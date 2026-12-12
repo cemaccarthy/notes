@@ -16,4 +16,4 @@
 
 ### Paragraphs
 
-**Adding a New Paragraph:** 
+**Adding a New Paragraph:** add a blank line between two lines of text
