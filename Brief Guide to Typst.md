@@ -30,4 +30,5 @@
 | `/ Term: definition` | Term list |
 | `<label>` | Attach label to preceding element |
 | `@ label` | Citation / reference |
-| `www.website.com` | Autolink
+| `www.website.com` | Autolink |
+| ``
