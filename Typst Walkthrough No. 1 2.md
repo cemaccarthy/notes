@@ -18,9 +18,9 @@ What Typst isn't is *a word processor*. There's no ribbon of buttons and no drag
 
 You have **~two good options~**, and you can't really go wrong with either. 
 
-1. ==<orange>**The Web App:**==
+1. ==<blue>**The Web App:**==
   -<chevron> The quickest way to start is the official web editor at `typst.app`. Make a free account, create a new project, and you'll get an editor on the left with a live preview on the right. Nothing to install, fonts are already there, and you can share projects with collaborators.
-2. ==<orange>**The Command Line:**==
+2. ==<blue>**The Command Line:**==
   -<chevron> If you prefer your own text editor, install the Typst CLI. It's a single small program, available through most package managers or from the project's GitHub releases. Once it's installed, two commands are all you need for now:
 
 > ```typst
@@ -30,7 +30,7 @@ You have **~two good options~**, and you can't really go wrong with either.
 
 -<square> A good suggestion is to run typst watch in a terminal, open the PDF in a viewer that reloads automatically, and put your editor beside it. Many editors also have Typst extensions that add syntax highlighting and an inline preview, and they're well worth a minute to set up.
 
-3. ==<orange>**What Will Be Built and Demonstrated Within This Article**==
+3. ==<blue>**What Will Be Built and Demonstrated Within This Article**==
   -<chevron> Learning a tool in the abstract is boring, so this article makes something. Over the course of this guide, there will be built a short report called ~"The Care and Feeding of a Sourdough Starter."~ It's a small, cheerful document, but it will have everything a real one needs: 
     1. *A title*
     2. *numbered sections*
@@ -48,13 +48,13 @@ You have **~two good options~**, and you can't really go wrong with either.
 
 ## I. Basic Document Structure
 
-**A.** ==<orange>**A Minimal Document:**==
+**A.** ==<green>**A Minimal Document:**==
   -<chevron> Type this into your file:
     -<arrow> `A sourdough starter is a living culture of wild yeast and bacteria.`
     -<chevron> Save it, and there it is: a page with your sentence on it. No preamble, no `\documentclass`, no `\begin{document}`. Typst assumes that if you wrote words, you probably want them on a page. It picks sensible defaults (an A4 page, a pleasant serif font, reasonable margins) so you can start writing immediately and worry about appearance later.
     -<chevron> That's an important part of Typst's philosophy. You never *have to configure anything*, but **you can configure everything**. 
 
-**B.** ==<orange>**Paragraphs & Line Breaks:**==
+**B.** ==<green>**Paragraphs & Line Breaks:**==
   -<chevron> Now add a bit more:
 
 ```typst
@@ -81,7 +81,7 @@ Rising Hills
 
 ## II. Text Markup
 
-**A.** ==<orange>**Emphasis and Strong Emphasis**==
+**A.** ==<green>**Emphasis and Strong Emphasis**==
   -<chevron> Typst's markup will feel familiar if you've ever written Markdown, though with a couple of twists:
 
 ```typst
