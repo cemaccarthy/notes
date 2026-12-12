@@ -291,4 +291,5 @@ type(x)  repr(x)
 | `colbreak()` | New column |
 | `box(...)` | Inline container |
 | `block(fill:, inset:, radius:, stroke:, width:, breakable:)` | Block container |
-| `pad(X: 1em, top: 2pt)` |
+| `pad(X: 1em, top: 2pt)[...]` | Padding |
+| ``
