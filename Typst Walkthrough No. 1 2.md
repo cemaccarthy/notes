@@ -55,4 +55,5 @@ You have **~two good options~**, and you can't really go wrong with either.
     -<chevron> That's an important part of Typst's philosophy. You never *have to configure anything*, but **you can configure everything**. 
 
 2. ==<orange>**Paragraphs & Line Breaks:**==
-  -<chevron> 
+  -<chevron> Now add a bit more:
+    -<arrow> 
