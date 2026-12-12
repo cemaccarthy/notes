@@ -100,5 +100,5 @@
 # let c = [*content*]
 # let a = (1, 2, 3)
 # let one = (1,)
-# let d = (x: )
+# let d = (x: 1, yL)
 ```
