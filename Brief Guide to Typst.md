@@ -216,5 +216,6 @@ type(x)  repr(x)
 #set document(title: "My Doc", author: "Me")
 ```
 
--<square> A set rule applies until the end of its enclosing block: [ #set text(red); only here ].
+-<square> A set rule applies until the end of its enclosing block: `[ #set text(red); only here ]`.
 -<square> Conditional: `#set text(red) if draft`.
+
