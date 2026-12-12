@@ -6,9 +6,13 @@
 
 ## Preliminaries
 
-- A `.typ` file starts in ==markup mode==. 
-  - `#` switches to code for *one expression*.
-- `[...]` is a ==content block== (markup code inside).
-- `{...}` is a ==code block==. 
-- Everything is stylized with ==set rules== (defults), and show ==rules== (transformations). 
-- 
+-<circle> A `.typ` file starts in ==markup mode==. 
+  -<chevron> `#` switches to code for *one expression*.
+-<circle> `[...]` is a ==content block== (markup code inside).
+-<circle> `{...}` is a ==code block==. 
+-<circle> Everything is stylized with ==set rules== (defults), and show ==rules== (transformations). 
+-<circle> Compile with `typst compile main.typ`. Live preview with `typst watch main.typ`.
+
+---
+
+## I. Markup
