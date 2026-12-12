@@ -288,3 +288,4 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 #show heading: set text(fill: rgb("#6d4c41"))
 #show link: set text(fill: blue)
 ```
+
