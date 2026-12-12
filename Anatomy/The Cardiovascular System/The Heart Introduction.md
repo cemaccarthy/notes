@@ -18,4 +18,5 @@ Every cell in your body needs two things in order to survive:
 
 The heart is the organ that keeps blood circulating throughout the body, so that:
  
-- oxygen that get's picked-up
+- oxygen that get's picked-up in the lungs gets delivered throughout the body
+- carbon dioxide get's picked-up from cells throughout the 
