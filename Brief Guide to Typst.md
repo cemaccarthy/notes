@@ -282,6 +282,7 @@ type(x)  repr(x)
 
 ## Layout
 
-| Function | Use |
+| ==<blue>Function== | ==<blue>Use== |
 ------------------
-| `align(centre)[...]` | `left right centre top bottom horizon`, 
+| `align(centre)[...]` | `left right centre top bottom horizon`, combine with `+` |
+|
