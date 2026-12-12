@@ -206,4 +206,12 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 **A:** ==<green>**Page Configuration**==
 
   1. ==<blue>Paper Size & Margins==
+
+```typst
+#set page(
+  paper: "us-letter",
+  margin: (x: 2.5cm, y: 3cm),
+)
+```
+
     -<chevron> 
