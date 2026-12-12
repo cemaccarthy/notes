@@ -9,4 +9,5 @@
 - A `.typ` file starts in ==markup mode==. 
   - `#` switches to code for *one expression*.
 - `[...]` is a ==content block== (markup code inside).
-  - 
+- `{...}` is a ==code block==. 
+- 
