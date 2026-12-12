@@ -305,7 +305,15 @@ type(x)  repr(x)
 
 ### ==<green>Shapes & Images==
 
+```typst
+#rect(width: 2cm, height: 1cm, fill: aqua, stroke: 1pt + red, radius: 3pt)
+#circle(radius: 1cm)  #ellipse(width: 3cm, height: 1cm)  #square(size: 1cm)
+#line(length: 100%, stroke: 0.5pt)
+#polygon((0pt, 0pt), (1cm, 0pt), (0.5cm, 1cm))
+#image("photo.jpg", width: 60%, fit: "cover")   // png jpg gif svg pdf* webp*
+```
 
+>
 
 ---
 
