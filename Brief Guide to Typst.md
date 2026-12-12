@@ -141,4 +141,8 @@
 }
 ```
 
-> 
+> `break`, `continue`, and `return` work as expected. Loops and blocks join their results, so a loop yields concatenated content or values.
+
+```typst
+
+```
