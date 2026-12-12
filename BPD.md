@@ -13,7 +13,7 @@ Do you go to extreme lengths, feel panicked, or act desperately to avoid being a
 
 **2. Unstable Relationships**
 Do your relationships tend to be intense and unstable, swinging drastically between idealizing someone (thinking they are perfect and will save you) and devaluing them (thinking they are terrible, cruel, or don't care about you)?
-[ ] 0 (No)
+[x] 0 (No)
 [ ] 1 (Yes)
 
 **3. Unstable Sense of Self**
