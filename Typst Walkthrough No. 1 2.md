@@ -177,4 +177,8 @@ Two plus two is #(2 + 2).
 
 **C:** ==<green>**Variables & User-Defined Functions**==
 
-  -<chevron> 
+  -<chevron> You can store values for later with let:
+
+```typst
+
+```
