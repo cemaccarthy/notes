@@ -23,4 +23,5 @@
 | `*bold*` | **Bold** |
 | `_emph_` | *italic* |
 | ``code`` | Raw inline |
-| ````py ... ```` | 
+| ````py ... ```` | Code block with highlighting |
+| 
