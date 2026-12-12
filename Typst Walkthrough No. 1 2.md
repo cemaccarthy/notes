@@ -282,3 +282,8 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 
 ### A. ==<green>Show-Set Rules==
 
+-<chevron> The simplest show rule pairs a selector with a set rule:
+
+```typst
+
+```
