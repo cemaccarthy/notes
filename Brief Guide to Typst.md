@@ -40,3 +40,6 @@
 | `\#`, `\*`, `\$`, `\_`, `\@`, `\\` | Escapes |
 | `u{1F600}` | Unicode escape |
 
+> ~Lists~ are **nested** by *indentation.*
+
+> ~~
