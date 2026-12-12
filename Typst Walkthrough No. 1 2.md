@@ -307,4 +307,5 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 )
 ```
 
+-<chevron> It's worth unpacking slowly, because this pattern unlocks almost everything.
 -<chevron> 
