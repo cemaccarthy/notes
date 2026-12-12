@@ -368,3 +368,32 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 
 > ~Anything~ that depends on d**ocument position** must be *inside context*.
 
+```typst
+#context counter(page).get().first()        // current page
+#context counter(page).final().first()      // total pages
+#set page(footer: context [
+  #h(1fr) #counter(page).display("1 / 1", both: true)
+])
+
+#counter(heading).step()
+#counter(figure.where(kind: image)).update(0)
+
+#let mycount = counter("ex")
+#mycount.step()  #context mycount.display()
+
+#let s = state("total", 0)
+#s.update(x => x + 5)
+#context s.get()           // value here
+#context s.final()         // value at end
+
+#context {
+  let hs = query(heading.where(level: 1))
+  for h in hs [#h.body (p. #h.location().page()) \ ]
+}
+
+#context here().position()   // location of this point
+#context text.size           // read current set-rule value
+```
+
+---
+
