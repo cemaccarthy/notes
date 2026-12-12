@@ -7,4 +7,5 @@
 ## Preliminaries
 
 - A `.typ` file starts in ==markup mode==. 
-  - ``
+  - `#` switches to code for *one expression*
+- 
