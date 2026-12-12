@@ -397,7 +397,7 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 
 ---
 
-## Data Loading
+## XI. Data Loading
 
 ```typst
 #let data = json("data.json")
@@ -412,7 +412,7 @@ Citation: @knuth1984 or #cite(<knuth1984>, form: "prose")
 
 ---
 
-## CLI
+## XII. CLI
 
 ```typst
 typst compile main.typ                 # -> main.pdf
@@ -428,4 +428,8 @@ typst init @preview/<template>         # start from a template
 typst query main.typ "<label>"         # extract metadata
 ```
 
-> 
+> HTML export exists behind `--features html` and is experimental.
+
+---
+
+# XIII. 
