@@ -293,3 +293,6 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 -<chevron> Why brown? The report is about bread, and a crusty-loaf brown ties the visual style to the subject. Small touches like this make a document feel designed rather than defaulted.
 -<chevron> You can narrow the selector, too. `heading.where(level: 1)` targets only top-level headings, leaving subsections alone.
 
+### B. ==<green>Function-Based Show Rules==
+
+-<chevron> 
