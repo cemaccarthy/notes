@@ -102,7 +102,7 @@
 # let one = (1,)              // 1-element array
 # let d = (x: 1, y: 2)        // dictionary
 # let empty = (:)             // empty dictionary
-# let l = 2cm                 // 
+# let l = 2cm                 // length: pt mm 
 # let r = 50%                 //
 # let fr = 1fr                //
 # let ang = 45deg             //
