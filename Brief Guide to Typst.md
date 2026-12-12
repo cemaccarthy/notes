@@ -38,4 +38,4 @@
 | `-?` | Soft hyphen |
 | `// line`, / `/* block */` | Comments |
 | `\#`, `\*`, `\$`, `\_`, `\@`, `\\` | Escapes |
-| ``
+| `u{1}`
