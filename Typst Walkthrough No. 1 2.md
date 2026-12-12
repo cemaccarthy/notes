@@ -245,7 +245,11 @@ A set rule says, *"from here on, whenever you use this function, use these argum
 2. ==<blue>~Font Size & Language~==
 
 ```typst
-
+#set text(
+  font: "New Computer Modern",
+  size: 11pt,
+  lang: "en",
+)
 ```
 
   -<chevron> 
