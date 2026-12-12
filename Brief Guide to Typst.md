@@ -65,4 +65,4 @@
 | `->`, `=>`, `<=`, `>=`, `!=`, `approx`, `in`, `subset.eq` | Relations ||
 | `arrow.r.long` | Symbol variants via `.modifier` |
 | `"text"` | Upright text |
-| ``
+| `bold(x)`, `upright(x)`, ``
