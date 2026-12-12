@@ -285,4 +285,4 @@ type(x)  repr(x)
 | ==<blue>Function== | ==<blue>Use== |
 ------------------
 | `align(centre)[...]` | `left right centre top bottom horizon`, combine with `+` |
-| `h1em`, 
+| `h1em`, ``
