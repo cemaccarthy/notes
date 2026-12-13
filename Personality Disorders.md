@@ -44,8 +44,8 @@
 
 - **Rating (0–3):** ==1.5==
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `I prefer to do less leisurely focused activities, and more so focus on studying for univseristy the best I can, despite my innability to `
-- **Example(s):**
+- **How it shows up for me:** `I prefer to do less leisurely focused activities, and more so focus on studying for univseristy the best I can, despite my innability to really do so due to my depression. When I was in univserity I didn't have a lot of leisurely activities, and I mostly focused on studying, and not even required material, but usually something I found interesting.`
+- **Example(s):** `When I choose to spend most of my time worrying about how I should be doing more stufying etc., or actually studying if I can. How I mostly chose to focus on school`
 - **Impact on my life:**
 
 ### 4. Overly conscientious or inflexible about morals, ethics or values
