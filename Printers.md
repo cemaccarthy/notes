@@ -39,8 +39,7 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 Ink tanks cost more upfront but print black pages for well under 1¢. Mono lasers run about 2–3¢ per page. Cartridge inkjets often cost 6¢ or more. Consumer Reports estimates tank owners can spend under $10 a year on bottled ink, versus $100 or more on cartridges. 
 
 | Example | Refill Price (CAD) | Cost Per Black Page | Cost per Colour Page |
-| **Canon PIXMA G3270** (ink tank) | $26 black bottle, $13 per colour |
-0.3¢
+| **Canon PIXMA G3270** (ink tank) | $26 black bottle, $19 per colour | 0.3¢
 0.5¢
 Brother MFC-L2820DW (mono laser)
 About $80 for TN830XL (3,000 pages)
