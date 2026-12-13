@@ -70,12 +70,12 @@ Write your score on the line after each statement. Go with your first honest rea
 24. If an acquaintance drifted away, I wouldn't much notice or mind. ==<blue>**5**==
 25. I don't feel lonely, even though I have few or no close friends. ==<blue>**5**==
 
-**Section E total (5–25):** ___
+**Section E total (5–25):** ==<green>**22**== / 25
 
 ## Section F: Reaction to praise and criticism
 
-26. Praise from others doesn't really affect how I feel. ___
-27. Criticism from others doesn't really bother me. ___
+26. Praise from others doesn't really affect how I feel. ==<blue>**4**==
+27. Criticism from others doesn't really bother me. ==<blue>****==
 28. I don't much care what other people think of me. ___
 29. Others' approval plays little role in my choices. ___
 30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ___
