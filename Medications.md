@@ -15,4 +15,4 @@
 | ==<blue>Medication== | ==<blue>Total Dose== | ==<blue>Therapeutic Class== | ==<blue>Pharmacological Class== | ==<blue>Mechanism== |
 -----------------------------------------------------------------------------------
 | **Escitalopram** | 20 mg | Anti-Depressant | Selective-Serotonin Reuptake Inhibitor (SSRI) | SERT Inhibition |
-| **Aripiprazole** | 4 mg | Anti-Psychotic | 
+| **Aripiprazole** | 4 mg | Anti-Psychotic | Atypical (Second Generation) Anti-Psychotic | D<sub>2</sub>, D<sub>3</sub> partial agonist, 5-HT<sub>1A</sub> agonist, 5-HT<sub>2A</sub> antagonist |
