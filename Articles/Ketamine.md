@@ -57,5 +57,5 @@ AEs are shown in Table 1. Fentanyl had the highest proportion of patients report
 
 ---
 
-## Disscussion
+## Discussion
 
