@@ -2,4 +2,5 @@
 
 ## I. Capitalization
 
-**bold**
+**Always capitalize:**
+
