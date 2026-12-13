@@ -108,17 +108,17 @@ All three laser printers are Brother models and share TN830-family toner (mono) 
 >==<blue>**Brother HL-L2405W**== — *cheapest laser*
 >The HL-L2405W sells for about $140 and prints up to 30 pages a minute (Staples). It ships with a 700-page starter toner. A TN830XL refill is rated for 3,000 pages, and the drum for 15,000 (Brother). It prints only, with no scanner, and double-sided pages must be flipped by hand.
 >The HL-L2460DW is the same printer with automatic duplex. RTINGS notes it also takes the TN830V cartridge, rated for 3,300 pages (RTINGS).
->-<circle> ==Good for:== text-only printing at the lowest possible price.
+>-<circle> ==<green>Good for:== text-only printing at the lowest possible price.
 >-<circle> ==Watch for:== a small number of owners report early failures, as with any budget printer.
 
 >==<blue>**Brother MFC-L2820DW**== — *best text all-in-one*
 >This mono all-in-one adds a scanner with a document feeder, fax, Ethernet and automatic duplex. RTINGS praised its sharp documents, speed, excellent scans and low upkeep (RTINGS). It prints up to 34 pages a minute. A TN830XL cartridge costs about $80 for 3,000 pages, or 2.6¢ a page. The MFC-L2820DWXL bundle adds extra toner for about $50 more (Digital Trends).
->-<circle> ==Good for:== a home office that prints and scans text and can live without colour.
+>-<circle> ==<green>Good for:== a home office that prints and scans text and can live without colour.
 >-<circle> ==Watch for:== it does not scan both sides of a page in one pass; poor for photos.
 
 >==<blue>**Brother HL-L3280CDW**== — *colour laser*
 >This compact colour laser prints up to 27 pages a minute in black or colour. Colour pages average about 10¢, and black drops to about 2¢ with the largest toner (Digital Trends). RTINGS found its documents very sharp but rated it poor for photos (RTINGS). It has no scanner. Digital Trends suggests the HL-L3295CDW for better long-term value.
->-<circle> ==Good for:== mostly black text with occasional colour charts or flyers.
+>-<circle> ==<green>Good for:== mostly black text with occasional colour charts or flyers.
 >-<circle> ==Skip if:== you print photos or need a scanner.
 
 ---
