@@ -78,4 +78,4 @@ Equations are not numbered by default. Turn numbering on with `#set math.equatio
 
 ---
 
-## IV. 
+## III.
