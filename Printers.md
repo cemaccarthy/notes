@@ -25,4 +25,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 
 | Type | How It Works | Best For | Main Weakness |
 --------------------------------------------------
-| **Cartridge Inkjet** | Small disposable ink cartridges with a chip | Very occasional printing |
+| **Cartridge Inkjet** | Small disposable ink cartridges with a chip | Very occasional printing | Highest cost per page; cartridges run out fast |
