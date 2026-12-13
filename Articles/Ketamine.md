@@ -106,4 +106,5 @@ The author(s) disclosed receipt of the following financial support for the resea
 12. Kadriu B, Ballard ED, Henter ID, et al. (2020) Neurobiological biomarkers of response to ketamine. Adv Pharmacology 89: 195–235.
 13. Kim J, Farchione T, Potter A, et al. (2019) Esketamine for treatment-resistant depression - first FDA-approved antidepressant in a new class. N Engl J Med 381: 1–4.
 14. Loo C, Glozier N, Barton D, et al. (2023) Efficacy and safety of a 4-week course of repeated subcutaneous ketamine injections for treatment- resistant depression (KADS study): randomised double-blind active-controlled trial. Br J Psychiatry 223: 533–541.
-15. 
+15. Loo CK, Gálvez V, O’Keefe E, et al. (2016) Placebo-controlled pilot trial testing dose titration and intravenous, intramuscular and subcutane- ous routes for ketamine in depression. Acta Psychiatr Scand 134: 48–56
+16. 
