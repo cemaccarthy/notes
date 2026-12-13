@@ -51,9 +51,9 @@
 ### 4. Overly conscientious or inflexible about morals, ethics or values
 *Beyond what my culture or religion would explain.*
 
-- **Rating (0–3):**
-- **Do I relate?** Yes / No / Unsure
-- **How it shows up for me:**
+- **Rating (0–3):** ==2==
+- **Do I relate?** ==<red>Yes== / No / Unsure
+- **How it shows up for me:** `I often feel like I judge others harshly for minor rule-breaking, and I feel like`
 - **Example(s):**
 - **Impact on my life:**
 
