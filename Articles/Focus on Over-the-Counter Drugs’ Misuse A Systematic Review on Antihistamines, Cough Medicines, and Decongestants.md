@@ -12,4 +12,4 @@ Over the past 20 years or so, the drug misuse scenario has seen the
 emergence of both prescription-only and over-the-counter (OTC) medications being
 reported as ingested for recreational purposes. OTC drugs such as antihistamines,
 cough/cold medications, and decongestants are reportedly the most popular in being
-diverted and misused. sjdhf 
+diverted and misused.
