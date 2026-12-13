@@ -75,12 +75,12 @@ Write your score on the line after each statement. Go with your first honest rea
 ## Section F: Reaction to praise and criticism
 
 26. Praise from others doesn't really affect how I feel. ==<blue>**4**==
-27. Criticism from others doesn't really bother me. ==<blue>****==
-28. I don't much care what other people think of me. ___
-29. Others' approval plays little role in my choices. ___
-30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ___
+27. Criticism from others doesn't really bother me. ==<blue>**3.5**==
+28. I don't much care what other people think of me. ==<blue>**4**==
+29. Others' approval plays little role in my choices. ==<blue>**5**==
+30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ==<blue>**4**==
 
-**Section F total (5–25):** ___
+**Section F total (5–25):** 
 
 ## Section G: Emotional expression
 
