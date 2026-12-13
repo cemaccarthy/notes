@@ -26,7 +26,7 @@
 
 - **Rating (0–3):** `3`
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `obsession behaviour revolving scheduling`
+- **How it shows up for me:** `obsession behaviour revolving scheduling (to the point that the actual point of the things scheduled gets lost), `
 - **Example(s):**
 - **Impact on my life:**
 
