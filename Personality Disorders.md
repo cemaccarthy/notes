@@ -12,3 +12,110 @@
 6. **Reluctant to delegate or work with others** ~unless they do things exactly their way~
 7. **Miserly with money toward themselves and others**, seeing it as ~something to hoard for future catastrophes~
 8. **Rigidity and stubbornness**
+
+---
+
+## OCPD Self-Reflection
+
+> For personal reflection.
+
+> **Rating key:** ==0: Not me==; ==1 = A little== · 2 = Somewhat · 3 = Very much
+
+---
+
+## 1. Preoccupation with details, rules, lists, order or schedules
+*So focused on details that the main point of the activity gets lost.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 2. Perfectionism that interferes with finishing tasks
+*Strict standards that get in the way of completing things.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 3. Excessive devotion to work and productivity
+*Work comes before leisure and friendships, when it isn't driven by financial need.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 4. Overly conscientious or inflexible about morals, ethics or values
+*Beyond what my culture or religion would explain.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 5. Unable to throw away worn-out or worthless things
+*Even ones with no sentimental value.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 6. Reluctant to delegate or work with others
+*Unless they do things exactly my way.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 7. Miserly with money toward myself and others
+*Money feels like something to hoard for future catastrophes.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## 8. Rigidity and stubbornness
+*Difficulty adapting or seeing other ways of doing things.*
+
+- **Rating (0–3):**
+- **Do I relate?** Yes / No / Unsure
+- **How it shows up for me:**
+- **Example(s):**
+- **Impact on my life:**
+
+---
+
+## Overall Reflection
+
+- **Criteria I strongly relate to:**
+- **Since when? (childhood / teens / adulthood):**
+- **Does it show up across many areas (work, home, relationships)?**
+- **Does it cause me distress or problems?**
+- **Do these traits feel "right" to me, or unwanted?**
+- **Questions to bring to a professional:**
