@@ -31,7 +31,7 @@
 | `+ item` | Numbered list |
 | `/ Term: definition` | Term list |
 | `<label>` | Attach label to preceding element |
-| `@ label` | Citation / reference |
+| `@label` | Citation / reference |
 | `www.website.com` | Autolink |
 | `#link("url")[text]` | Link with text |
 | `~` | Non-breaking space |
