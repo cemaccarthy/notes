@@ -90,11 +90,11 @@ Every value has a type. Typst is dynamically typed, so you never declare types, 
 -<chevron> Lengths always need units. Absolute units are `pt`, `mm`, `cm`, and `in`. `em` is relative to the current font size. A bare `1` is an integer, not a length, so `width: 1` is an error.
 -<chevron> Ratios (`50%`) are relative to the available space. Fractions (`1fr`) share out whatever space is left over after fixed-size items, in proportion: `1fr` and `2fr` split the leftover space one-third and two-thirds.
 -<chevron> Arrays and dictionaries both use parentheses. `(1, 2)` is an array, `(a: 1)` is a dictionary, and `(:)` is an empty dictionary. Because `(x)` is just a parenthesized `x`, a one-element array needs a trailing comma: `(x,)`.
--<chevron> none means "nothing" and renders as nothing. auto means "let Typst decide", and many parameters default to it.
+-<chevron> `none` means "nothing" and renders as nothing. `auto` means "let Typst decide", and many parameters default to it.
 
-Variables
+**Variables**
 
-let binds a name, and the name is visible until the end of the enclosing block. In markup you write #let. Inside a code block you write just let. Variables are mutable within their scope (x += 1). A function, however, cannot change a variable defined outside it. For document-wide mutable values, use state (Section X).
+-<chevron> let binds a name, and the name is visible until the end of the enclosing block. In markup you write #let. Inside a code block you write just let. Variables are mutable within their scope (x += 1). A function, however, cannot change a variable defined outside it. For document-wide mutable values, use state (Section X).
 
 Functions
 
