@@ -2,3 +2,4 @@
 
 ## I. What Makes a Good Printer?
 
+A good printer is one that simply does what you ask it to; it prints when it is needed, it
