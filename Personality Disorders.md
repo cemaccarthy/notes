@@ -19,11 +19,9 @@
 
 > For personal reflection.
 
-> **Rating key:** ==0: Not me==; ==1 = A little== · 2 = Somewhat · 3 = Very much
+> **Rating key:** ==**~0~**: Not me== | ==**~1~**: A little== | ==**~2~**: Somewhat== | ==**~3~**: Very much==
 
----
-
-## 1. Preoccupation with details, rules, lists, order or schedules
+### 1. Preoccupation with details, rules, lists, order or schedules
 *So focused on details that the main point of the activity gets lost.*
 
 - **Rating (0–3):**
@@ -32,9 +30,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 2. Perfectionism that interferes with finishing tasks
+### 2. Perfectionism that interferes with finishing tasks
 *Strict standards that get in the way of completing things.*
 
 - **Rating (0–3):**
@@ -43,9 +39,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 3. Excessive devotion to work and productivity
+### 3. Excessive devotion to work and productivity
 *Work comes before leisure and friendships, when it isn't driven by financial need.*
 
 - **Rating (0–3):**
