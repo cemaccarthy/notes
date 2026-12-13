@@ -88,7 +88,7 @@ Every value has a type. Typst is dynamically typed, so you never declare types, 
 
 -<chevron> `str` and `content` are different. `"hello"` is a string of characters. `[hello]` is formatted content that can contain emphasis, math, and so on. Many functions accept either. String methods such as `.split()` work only on strings, and you cannot generally turn content back into a string.
 -<chevron> Lengths always need units. Absolute units are `pt`, `mm`, `cm`, and `in`. `em` is relative to the current font size. A bare `1` is an integer, not a length, so `width: 1` is an error.
--<chevron> Ratios (50%) are relative to the available space. Fractions (1fr) share out whatever space is left over after fixed-size items, in proportion: 1fr and 2fr split the leftover space one-third and two-thirds.
+-<chevron> Ratios (`50%) are relative to the available space. Fractions (1fr) share out whatever space is left over after fixed-size items, in proportion: 1fr and 2fr split the leftover space one-third and two-thirds.
 -<chevron> Arrays and dictionaries both use parentheses. (1, 2) is an array, (a: 1) is a dictionary, and (:) is an empty dictionary. Because (x) is just a parenthesized x, a one-element array needs a trailing comma: (x,).
 -<chevron> none means "nothing" and renders as nothing. auto means "let Typst decide", and many parameters default to it.
 
