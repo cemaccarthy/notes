@@ -8,7 +8,7 @@
 
 ## How to answer
 
-Rate each statement based on how you **usually** are, across most of your adult life (not just recently or during a stressful period).
+Rate each statement based on how you ==**usually**== are, across most of your adult life (not just recently or during a stressful period).
 
 | Score | Meaning |
 |---|---|
