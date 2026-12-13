@@ -2,4 +2,4 @@
 
 ## I. What Makes a Good Printer?
 
-A good printer is one that simply does what you ask it to; it prints when it is needed, costs just cents per page, and will last for years. 
+A good printer is one that simply does what you ask it to; it prints when it is needed, costs just cents per page, and will last for years. Restricting the 
