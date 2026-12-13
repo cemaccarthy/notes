@@ -17,4 +17,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 -<dash> ==<blue>**Features you will use:**==
   -<chevron> Automatic double-sided (duplex) printing saves paper. An automatic document feeder (ADF) matters only if you scan or copy multi-page documents.
 -<dash> ==<blue>**Software:**==
-  -<chevron> It's best to look for a printer with a simple set-up process, reliable WiFi connectivity, and no forced-subscriptions
+  -<chevron> It's best to look for a printer with a simple set-up process, reliable WiFi connectivity, and no forced-subscriptions that are required to use the printer. 
