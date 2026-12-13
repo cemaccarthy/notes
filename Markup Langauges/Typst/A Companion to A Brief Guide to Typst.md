@@ -14,5 +14,5 @@ The key idea in Typst is that ==**a file switches between three modes**==. Most 
 
 Two kinds of brackets switch modes in the other direction:
 
--<square> `[ ... ]` is a content block. It switches into markup from code mode, and the result is a value of type content. This is how you pass formatted text to a function: #text(red)[warning].
-• { ... } is a code block. It runs statements and joins their results.
+-<square> `[ ... ]` is a content block. It switches into markup from code mode, and the result is a value of type content. This is how you pass formatted text to a function: `#text(red)[warning]`.
+`{ ... }` is a code block. It runs statements and joins their results.
