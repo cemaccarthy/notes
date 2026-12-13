@@ -102,8 +102,8 @@ You define a function with `let name(params) = body`. The body is a single expre
 
 • **Positional parameters come first:** Named parameters have defaults (`greeting: "Hello"`) and are passed by name.
 • **Trailing content blocks:** when a call is followed directly by `[...]`, that block becomes the last positional argument. This is why `#rect(inset: 4pt)[text]` works. Several blocks in a row each become an argument.
-• Anonymous functions use `x => expr` or `(a, b) => expr: They are what you pass to map, filter, and show rules.
-• Argument sinks (..args) collect any number of arguments. args.pos() returns the positional ones, and args.named() returns the named ones.
+• **Anonymous functions use** `x => expr` **or** `(a, b) => expr`**:** They are what you pass to map, filter, and show rules.
+• Argument sinks (`..args`) collect any number of arguments. args.pos() returns the positional ones, and args.named() returns the named ones.
 • .with() pre-fills arguments and returns a new function. It is mainly used with show rules and templates.
 
 Functions are pure. They cannot change anything outside themselves. They return a value, and that value is usually content to be placed in the document.
