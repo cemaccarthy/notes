@@ -42,7 +42,7 @@ Markup syntax is lightweight, and most of it is close to Markdown. The rules bel
 
 -<arrow> **Raw text:** Single backticks make inline code. Triple backticks with a language tag make a highlighted code block. Nothing inside raw text is interpreted, so it is also the safe way to show Typst syntax literally.
 
--<arrow> **Labels and references:** A label in angle brackets, such as `<intro>`, attaches to the element just before it. Writing `@intro` then makes a reference that Typst resolves to "Section 1", "Figure 2", and so on. The text depends on the kind of element. The same @ syntax produces a citation when the key matches a bibliography entry instead of a label. Note that there is no space after @. The guide's @ label entry should read @label.
+-<arrow> **Labels and references:** A label in angle brackets, such as `<intro>`, attaches to the element just before it. Writing `@intro` then makes a reference that Typst resolves to "Section 1", "Figure 2", and so on. The text depends on the kind of element. The same `@` syntax produces a citation when the key matches a bibliography entry instead of a label. Note that there is no space after `@`. The guide's `@` label entry should read @label.
 
 Typography. Typst converts -- and --- to en and em dashes, ... to an ellipsis, and straight quotes to smart quotes that follow the document language. ~ is a non-breaking space, for example in Fig.~3 or Dr.~Smith.
 
