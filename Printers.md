@@ -65,7 +65,7 @@ Ink tanks cost more upfront but print black pages for well under 1¢. Mono laser
 ==<green>**Epson EcoTank ET-2800 / ET-2980**== — *budget pick*
 This is the cheapest way to get tank-level ink costs, aimed at homes and students. It prints, scans and copies, but has no document feeder and no automatic double-sided printing (Castle Ink). The ET-2850 step-up adds automatic duplex and Ethernet.
 - Good for: light to moderate home printing on a tight budget.
-• Skip if: you print multi-page documents often or want speed.
+- Skip if: you print multi-page documents often or want speed.
 
 ==<green>**Epson EcoTank ET-4850**== — *best all-round tank*
 The ET-4850 brings office features to a home printer: a 30-sheet document feeder, automatic duplex, fax, Ethernet and a 250-sheet paper tray. The bottles in the box are rated for up to 14,000 black pages and 5,200 colour pages (TechRadar). It uses Epson 502 bottles; one black bottle is rated for roughly 7,500 pages.
