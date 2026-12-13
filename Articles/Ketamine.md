@@ -26,3 +26,4 @@ A range of biomarker studies have been published to elucidate the neurobiologica
 
 ## Materials and methods
 
+The protocol and consent forms for this study were approved by the Central Health and Disability Ethics Committee (19/CEN/21), and the study was registered with the Australian and New Zealand Clinical Trial Registry (ACTRN12619000311156). The protocol included recruitment of patients with TRD, PTSD, OCD and spi- der phobia in separate cohorts, to evaluate the effects of ketamine on EEG biomarkers linked to trait neuroticism (McNaughton and Glue, 2020); only the TRD cohort is reported in this paper. This
