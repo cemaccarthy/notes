@@ -54,7 +54,7 @@ Markup syntax is lightweight, and most of it is close to Markdown. The rules bel
 
 ### ==<blue>Inline vs. Display==
 
-Typst decides whether an equation is inline or display from spaces alone. If the content touches both dollar signs (`$x^2$`), the equation is inline. If there is a space or a newline after the opening $ and before the closing $, it is a display (block) equation, centered on its own line. You do not need a separate environment.
+Typst decides whether an equation is inline or display from spaces alone. If the content touches both dollar signs (`$x^2$`), the equation is inline. If there is a space or a newline after the opening `$` and before the closing $, it is a display (block) equation, centered on its own line. You do not need a separate environment.
 
 How math syntax is read
 
