@@ -38,7 +38,7 @@ Markup syntax is lightweight, and most of it is close to Markdown. The rules bel
 
 -<arrow> **Headings:** The number of `=` signs sets the heading level. The space after them is required. Headings are only numbered if you turn numbering on with `#set heading(numbering: ...)`. You need numbering on before you can reference a heading with `@`.
 
--<arrow> **Lists:** Lines that start with `-` make bullet lists, lines that start with `+` make numbered lists, and lines that start with `/ Term:` make term lists. To nest a list, indent its items further than the parent item. An item continues for as long as the following lines are indented to match it, so one item can hold several paragraphs. A numbered list counts up automatically. You can start it at a specific number by writing 5. explicitly.
+-<arrow> **Lists:** Lines that start with `-` make bullet lists, lines that start with `+` make numbered lists, and lines that start with `/ Term:` make term lists. To nest a list, indent its items further than the parent item. An item continues for as long as the following lines are indented to match it, so one item can hold several paragraphs. A numbered list counts up automatically. You can start it at a specific number by writing `5. explicitly.
 
 -<arrow> **Raw text:** Single backticks make inline code. Triple backticks with a language tag make a highlighted code block. Nothing inside raw text is interpreted, so it is also the safe way to show Typst syntax literally.
 
