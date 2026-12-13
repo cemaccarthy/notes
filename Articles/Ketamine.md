@@ -80,3 +80,4 @@ In conclusion, our data add to the literature confirming keta- mine’s activity
 
 ## Declaration of conflicting interests
 
+The author(s) declared the following potential conflicts of interest with respect to the research, authorship, and/or publication of this article: Drs Glue and Hughes-Medlicott have a contract with Douglas Pharmaceuticals to develop novel ketamine formulations. No other authors have disclosures.
