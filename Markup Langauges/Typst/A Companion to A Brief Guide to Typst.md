@@ -106,7 +106,7 @@ You define a function with `let name(params) = body`. The body is a single expre
 -<chevron> Argument sinks (`..args`) collect any number of arguments. `args.pos()` returns the positional ones, and `args.named()` returns the named ones.
 -<chevron> `with()` pre-fills arguments and returns a new function. It is mainly used with show rules and templates.
 
-Functions are pure. They cannot change anything outside themselves. They return a value, and that value is usually content to be placed in the document.
+> Functions are pure. They cannot change anything outside themselves. They return a value, and that value is usually content to be placed in the document.
 
 Control flow
 
