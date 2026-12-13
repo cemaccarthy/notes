@@ -97,34 +97,13 @@ The author(s) disclosed receipt of the following financial support for the resea
 3. Berman RM, Cappiello A, Anand A, et al. (2000) Antidepressant effects of ketamine in depressed patients. Biol Psychiatry 47: 351–354.
 4. Bjelland I, Dahl AA, Haug TT, et al. (2002) The validity of the hospital anxiety and depression scale: an updated literature review. J Psychosomatic Res 52: 69–77.
 5. Bremner JD, Krystal JH, Putnam F, et al. (1998) Measurement of dissociative states with the clinician administered dissociative states scale (CADSS). J Trauma Stress 11: 125–136.
-6. Chilukuri H, Reddy NP, Pathapati RM, et al. (2014) Acute antidepressant effects of intramuscular versus intravenous ketamine. Indian J
-Psychol Med 36: 71–76.
-Fava M, Freeman MP, Flynn M, et al. (2020) Double-blind, placebo-
-controlled, dose-ranging trial of intravenous ketamine as adjunctive
-therapy in treatment-resistant depression (TRD). Mol Psychiatry 25:
-1592–1603.
-Glue P, Russell B and Medlicott NJ (2021) Influence of formulation and
-route of administration on ketamine’s safety and tolerability: system-
-atic review. Eur J Clin Pharmacol 77: 671–676.
-Humphrey L, Arbuckle R, Moldwin R, et al. (2012) The bladder pain/
-interstitial cystitis symptom score: development, validation, and
-identification of a cut score. Eur Urol 61: 271–279.
-Irwin SA, Iglewicz A, Nelesen RA, et al. (2013) Daily oral ketamine for
-the treatment of depression and anxiety in patients receiving hos-
-pice care: a 28-day open-label proof-of-concept trial. J Pall Med 16:
-958–965.
-Jafarinia M, Afarideh M, Tafakhori A, et al. (2016) Efficacy and safety of
-oral ketamine versus diclofenac to alleviate mild to moderate depres-
-sion in chronic pain patients: a double-blind, randomized, controlled
-trial. J Aff Dis 204: 1–8.
-Johnston JN, Kadriu B, Kraus C, et al. (2023) Ketamine in neuropsychi-
-atric disorders: an update. Neuropsychopharmacology 20: 1–8.
-Kadriu B, Ballard ED, Henter ID, et al. (2020) Neurobiological biomark-
-ers of response to ketamine. Adv Pharmacology 89: 195–235.
-Kim J, Farchione T, Potter A, et al. (2019) Esketamine for treatment-
-resistant depression - first FDA-approved antidepressant in a new
-class. N Engl J Med 381: 1–4.
-Loo C, Glozier N, Barton D, et al. (2023) Efficacy and safety of a 4-week
-course of repeated subcutaneous ketamine injections for treatment-
-resistant depression (KADS study): randomised double-blind active-
-controlled trial. Br J Psychiatry 223: 533–541.
+6. Chilukuri H, Reddy NP, Pathapati RM, et al. (2014) Acute antidepressant effects of intramuscular versus intravenous ketamine. Indian J Psychol Med 36: 71–76.
+7. Fava M, Freeman MP, Flynn M, et al. (2020) Double-blind, placebo- controlled, dose-ranging trial of intravenous ketamine as adjunctive therapy in treatment-resistant depression (TRD). Mol Psychiatry 25: 1592–1603.
+8. Glue P, Russell B and Medlicott NJ (2021) Influence of formulation and route of administration on ketamine’s safety and tolerability: systematic review. Eur J Clin Pharmacol 77: 671–676. Humphrey L, Arbuckle R, Moldwin R, et al. (2012) The bladder pain/interstitial cystitis symptom score: development, validation, and identification of a cut score. Eur Urol 61: 271–279.
+9. Irwin SA, Iglewicz A, Nelesen RA, et al. (2013) Daily oral ketamine for the treatment of depression and anxiety in patients receiving hospice care: a 28-day open-label proof-of-concept trial. J Pall Med 16:958–965.
+10. Jafarinia M, Afarideh M, Tafakhori A, et al. (2016) Efficacy and safety of oral ketamine versus diclofenac to alleviate mild to moderate depression in chronic pain patients: a double-blind, randomized, controlled trial. J Aff Dis 204: 1–8.
+11. Johnston JN, Kadriu B, Kraus C, et al. (2023) Ketamine in neuropsychiatric disorders: an update. Neuropsychopharmacology 20: 1–8. 
+12. Kadriu B, Ballard ED, Henter ID, et al. (2020) Neurobiological biomarkers of response to ketamine. Adv Pharmacology 89: 195–235.
+13. Kim J, Farchione T, Potter A, et al. (2019) Esketamine for treatment-resistant depression - first FDA-approved antidepressant in a new class. N Engl J Med 381: 1–4.
+14. Loo C, Glozier N, Barton D, et al. (2023) Efficacy and safety of a 4-week course of repeated subcutaneous ketamine injections for treatment- resistant depression (KADS study): randomised double-blind active-controlled trial. Br J Psychiatry 223: 533–541.
+15. 
