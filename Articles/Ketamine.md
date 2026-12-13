@@ -18,3 +18,5 @@
 
 ## Introduction
 
+Berman’s seminal publication on the rapid-onset antidepressant activity of low-dose ketamine in treatment-resistant depression (TRD) identified a new therapeutic option for this patient group (Berman et al., 2000). Since that time, multiple research groups have confirmed racemic ketamine’s antidepressant and anxio- lytic activities (Johnston et al., 2023). A meta-analysis of 28 acute dosing ketamine studies in patients with TRD reported positive results for both treatment response and remission compared with control treatments (Bahji et al., 2022). In addition, a nasal spray formulation of esketamine was approved by the FDA for use in TRD in 2019 (Kim et al., 2019).
+
