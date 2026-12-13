@@ -64,3 +64,5 @@ The rapid-onset activity of ketamine on symptoms of anxiety and depression in pa
 >![IMG_1911](/assets/20261212-204324-a9ccb4.jpg)
 > Figure 2. Effect of fentanyl and ketamine doses on CADSS dissociation scores (a) and systolic and diastolic blood pressures (b) in patients with TRD. CADSS: Clinician-Administered Dissociative States Scale; TRD: treatment-resistant depression.
 
+> 
+![IMG_1912](/assets/20261212-204416-4330ac.jpg)
