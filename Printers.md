@@ -71,23 +71,23 @@ All seven of the following inkjet printers refill from bottles. They differ main
 >The ET-4850 brings office features to a home printer: a 30-sheet document feeder, automatic duplex, fax, Ethernet and a 250-sheet paper tray. The bottles in the box are rated for up to 14,000 black pages and 5,200 colour pages (TechRadar). It uses Epson 502 bottles; one black bottle is rated for roughly 7,500 pages.
 >IT Pro measured 15.3 pages per minute on text but only 2.8 sides per minute when printing double-sided (IT Pro). RTINGS found the feeder scans slowly (about 5 pages a minute) and only one side at a time. It also noted cheaper models perform about as well (RTINGS).
 >-<circle> ==Good for:== a home office that prints, scans and copies regularly.
->-<circle> ==<red>Watch for:== a high purchase price compared with cartridge printers; slow duplexing.
+>-<circle> ==Watch for:== a high purchase price compared with cartridge printers; slow duplexing.
 
 >==<green>**Canon PIXMA G3270**== — *best value*
 >Canon rates one set of bottles at up to 6,000 black and 7,700 colour pages (Canon). It uses pigment black ink for crisp text and dye colours for photos. Bottles are keyed so each fits only its own tank.
 >Digital Trends praised its borderless photos and minimal ink costs but found it slow at printing and scanning documents (Digital Trends). RTINGS was less impressed with its colour accuracy (RTINGS). It has no automatic duplex or document feeder.
 >-<circle> ==Good for:== low-volume home printing with occasional photos.
->-<circle> ==<red>Skip if:== you need double-sided printing or speed.
+>-<circle> ==Skip if:== you need double-sided printing or speed.
 
 >==<green>**Canon MAXIFY GX4020**== — *small office*
 >The GX4020 is a compact business tank with a document feeder and automatic duplex. Its pigment inks resist smudging, even under a highlighter (Castle Ink). TechRadar rates it among the best tanks for small offices that need reliability (TechRadar).
 >-<circle> ==Good for:== heavy document printing in colour.
->-<circle> ==<red>Watch for:== sold as the GX4050 or GX4060 in some regions.
+>-<circle> ==Watch for:== sold as the GX4050 or GX4060 in some regions.
 
 >==<green>**Brother MFC-T780DW**== — *best warranty*
 >Brother's tank model costs about $340 and includes automatic duplex, a document feeder and dedicated control-panel buttons. Tom's Guide found very low ink costs and solid performance (Tom's Guide). Retail bundles include up to three years of ink and a 3-year warranty (Best Buy).
 >-<circle> ==Good for:== buyers who want the longest coverage out of the box.
->-<circle> ==<red>Watch for:== some owners report fiddly setup.
+>-<circle> ==Watch for:== some owners report fiddly setup.
 
 >==<green>**HP Smart Tank 7602**== — *fast, with caveats*
 >The 7602 is a fast all-in-one with a document feeder. It lists at $449 but has sold for $349 on sale (Tom's Guide). Digital Trends called it fast and reliable, with large tanks that rarely need refilling (Digital Trends). Tom's Guide criticised its software and found some photo detail lost.
