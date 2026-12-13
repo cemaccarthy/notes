@@ -7,5 +7,5 @@
 4. **Overly conscientious**, **scrupulous** and **inflexible** about ~matters of morality~, ~ethics~, or ~values~, beyond what their culture or religion would explain
 5. **Unable to throw away worn-out or worthless things**, even ones ~with no sentimental value~
 6. **Reluctant to delegate or work with others** ~unless they do things exactly their way~
-7. Miserly with money toward themselves and others, seeing it as something to hoard for future catastrophes
-8. Rigidity and stubbornness
+7. **Miserly with money toward themselves and others**, seeing it as ~something to hoard for future catastrophes~
+8. **Rigidity and stubbornness**
