@@ -107,4 +107,14 @@ The author(s) disclosed receipt of the following financial support for the resea
 13. Kim J, Farchione T, Potter A, et al. (2019) Esketamine for treatment-resistant depression - first FDA-approved antidepressant in a new class. N Engl J Med 381: 1–4.
 14. Loo C, Glozier N, Barton D, et al. (2023) Efficacy and safety of a 4-week course of repeated subcutaneous ketamine injections for treatment- resistant depression (KADS study): randomised double-blind active-controlled trial. Br J Psychiatry 223: 533–541.
 15. Loo CK, Gálvez V, O’Keefe E, et al. (2016) Placebo-controlled pilot trial testing dose titration and intravenous, intramuscular and subcutane- ous routes for ketamine in depression. Acta Psychiatr Scand 134: 48–56
-16. 
+16. McNaughton N and Glue P (2020) Ketamine and neuroticism: a double-hit hypothesis of internalizing disorders. Personality Neurosci 3: e2. 
+17. Moitra VK, Patel MK, Darrah D, et al. (2016) Low-dose ketamine in chronic critical illness. J Intens Care Med 31: 216–220. Montgomery SA and Asberg M (1979) A new depression scale designed to be sensitive to change. Br J Psychiatry 134: 382–389. New Zealand Ministry of Health. New Zealand Immunisation Handbook 2020. https://www.health.govt.nz/publication/immunisation-hand- book-2020
+18. Shadli SM, Kawe T, Martin D, et al. (2018) Ketamine effects on EEG during therapy of treatment-resistant generalized anxiety and social anxiety. Int J Neuropsychopharmacology 21: 717–724.
+19. Sheehan DV, Lecrubier Y, Sheehan KH, et al. (1998) The mini-international neuropsychiatric interview (M.I.N.I.): the development and validation of a structured diagnostic psychiatric interview for DSM-IV and ICD-10. J Clin Psychiatry 59: 22–33.
+20. Strous JFM, Weeland CJ, van der Draai FA, et al. (2022) Brain changes associated with long-term ketamine abuse, a systematic review. Front Neuroanat 16: 795231.
+21. Voute M, Lambert C, Pereira B, et al. (2023) Assessment of initial depressive state and pain relief with ketamine in patients with chronic refractory pain. JAMA Netw Open 6: e2314406.
+22. Whittaker E, Dadabayev AR, Joshi SA, et al. (2021) Systematic review and meta-analysis of randomized controlled trials of ketamine in the treatment of refractory anxiety spectrum disorders. Ther Adv Psychopharmacology 11: 20451253211056743.
+23. Yavorsky C, Ballard E, Opler M, et al. (2023) Recommendations for selection and adaptation of rating scales for clinical studies of rapid-acting antidepressants. Front Psychiatry 14: 1135828. 
+24. Zarate CA Jr, Singh JB, Carlson PJ, et al. (2006) A randomized trial of an N-methyl-D-aspartate antagonist in treatment-resistant major depression. Arch Gen Psychiatry 63: 856–864.
+25. Zhou Y, Sun W, Zhang G, et al. (2021) Ketamine alleviates depressive symptoms in patients undergoing intracranial tumor resection: a randomized controlled trial. Anesth Analg 133: 1588–1597.
+26. Zigmond AS and Snaith RP (1983) The hospital anxiety and depressionscale. Acta Psychiatr Scand 67: 361–370.
