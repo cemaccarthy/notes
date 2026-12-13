@@ -9,4 +9,4 @@
 
 > **Unclear:** 
 > > - Refresh rate of the display
-> > - 
+> > - Price changes
