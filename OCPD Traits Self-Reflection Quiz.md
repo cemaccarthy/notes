@@ -24,37 +24,37 @@ Write your score on the line after each statement. Go with your first honest rea
 
 ## Section A: Details, order and rules
 
-1. I get so caught up in lists, schedules or details that I lose sight of the main point of a task.  ==<blue>4==
-2. I feel uneasy when things aren't done in the "right" order or according to the rules. ==<blue>5==
-3. I spend a lot of time organizing or planning things that others would consider good enough already. ==<blue>4==
-4. I re-read, re-check or redo things to make sure no detail was missed. ==<blue>3==
-5. When plans change unexpectedly, I find it hard to adjust. ==<blue>5==
+1. I get so caught up in lists, schedules or details that I lose sight of the main point of a task.  ==<blue>**4**==
+2. I feel uneasy when things aren't done in the "right" order or according to the rules. ==<blue>**5**==
+3. I spend a lot of time organizing or planning things that others would consider good enough already. ==<blue>**4**==
+4. I re-read, re-check or redo things to make sure no detail was missed. ==<blue>**3**==
+5. When plans change unexpectedly, I find it hard to adjust. ==<blue>**5**==
 
-**Section A total (5–25):** ==<green>21== / 25
+**Section A total (5–25):** ==<green>**21**== / **25**
 
 ## Section B: Perfectionism
 
-6. My standards are so high that I have trouble finishing projects. ==<blue>5==
-7. I miss deadlines because the work isn't yet as good as I think it should be. ==<blue>5==
-8. Small mistakes in my work bother me long after others have moved on. ==<blue>3==
-9. I find it hard to call a task "done." ==<blue>4==
+6. My standards are so high that I have trouble finishing projects. ==<blue>**5**==
+7. I miss deadlines because the work isn't yet as good as I think it should be. ==<blue>**5**==
+8. Small mistakes in my work bother me long after others have moved on. ==<blue>**3**==
+9. I find it hard to call a task "done." ==<blue>**4**==
 10. I'd rather not start something than do it less than perfectly. ==<blue>5==
 
-**Section B total (5–25):** ==<green>22== / 25
+**Section B total (5–25):** ==<green>**22**== / **25**
 
 ## Section C: Devotion to work and productivity
 
-11. I put work or productivity ahead of friends, leisure or rest, even when I don't need the money. ==<blue>4==
-12. I feel guilty or restless when I'm not being productive. ==<blue>5==
+11. I put work or productivity ahead of friends, leisure or rest, even when I don't need the money. ==<blue>**4**==
+12. I feel guilty or restless when I'm not being productive. ==<blue>**5**==
 13. When I do hobbies or take vacations, I turn them into structured tasks or goals. ==<blue>3==
-14. People close to me have said I work too much. ==<blue>2==
-15. I find it hard to relax unless I feel I've "earned" it. ==<blue>4==
+14. People close to me have said I work too much. ==<blue>**2**==
+15. I find it hard to relax unless I feel I've "earned" it. ==<blue>**4**==
 
-**Section C total (5–25):** ==<green>18== / 25
+**Section C total (5–25):** ==<green>**18**== / **25**
 
 ## Section D: Strict morals and values
 
-16. I hold myself and others to strict rules of right and wrong, even when circumstances suggest some flexibility. ==<blue>4==
+16. I hold myself and others to strict rules of right and wrong, even when circumstances suggest some flexibility. ==<blue>**4**==
 17. I find it hard to accept that a rule might reasonably be bent. ==<blue>3.5==
 18. It bothers me a lot when others don't follow rules or procedures exactly. ==<blue>5==
 19. I see most issues as clearly right or wrong, with little middle ground. ==<blue>4==
