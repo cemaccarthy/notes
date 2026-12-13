@@ -123,4 +123,4 @@ This compact colour laser prints up to 27 pages a minute in black or colour. Col
 ---
 
 ## VI. Recommendations
-If you need colour, get the Epson EcoTank ET-4850, or the Brother MFC-T780DW if you want the 3-year warranty. If you print mostly text, especially infrequently, get the Brother MFC-L2820DW. It has the lowest risk of clogs and the least upkeep.
+If you need colour, get the **Epson EcoTank ET-4850**, or the **Brother MFC-T780DW** if you want the 3-year warranty. If you print mostly text, especially infrequently, get the **Brother MFC-L2820DW**. It has the lowest risk of clogs and the least upkeep.
