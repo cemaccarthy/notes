@@ -6,5 +6,6 @@
 
 ## The Set-Up
 
-1. iPad Pro M6 (2027)
-2. 
+1. ==<blue>**iPad Pro M6 (2027)**==
+  - **Storage:** 256 GB
+  - ****
