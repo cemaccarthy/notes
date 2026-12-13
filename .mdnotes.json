@@ -139,7 +139,7 @@
   ],
   "Printers.md": [
    1797187943,
-   1797189779
+   1797189795
   ],
   "Testing Note.md": [
    1796281135,
@@ -182,6 +182,7 @@
   "ignore": {
    "Printers.md": [
     "adf",
+    "inkvestment",
     "supertank"
    ]
   }
