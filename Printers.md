@@ -11,4 +11,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 -<dash> **Durability and build:**
   -<arrow> Look for a solid paper path, a long warranty, and replaceable parts for high-wear components. 
 -<dash> **Tolerance for idle time:**
-  -<arrow> ****
+  -<arrow> Standard ink-jet printers can clog if left unused for weeks. 
