@@ -8,4 +8,4 @@
 | Propranolol | 20 mg × 2 (40 mg total) | Tablet | PO BID | 08:00/14:00 |
 | Dextroamphetamine ER | 30 mg | Extended-Release Capsule | PO QAM | 08:00 |
 | Dextroamphetamine IR | 20 mg | Instant-Release Tablet | PO QPM | 16:00 |
-|
+| Clonazepam | 1 mg | Tablet | PO PRN | N/A |
