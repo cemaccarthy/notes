@@ -13,3 +13,5 @@ The key idea in Typst is that ==**a file switches between three modes**==. Most 
 -<square> Math mode is for equations and lives between `$` signs.
 
 Two kinds of brackets switch modes in the other direction:
+
+-<square>
