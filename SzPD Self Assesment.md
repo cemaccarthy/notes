@@ -24,13 +24,13 @@ Write your score on the line after each statement. Go with your first honest rea
 
 ## Section A: Interest in close relationships
 
-1. I don't feel a real need or wish for close relationships. 
-2. Being part of a family or close group doesn't mean much to me. ___
-3. When people try to get close to me, I feel indifferent rather than pleased. ___
-4. I could go a long time without close contact with anyone and feel fine. ___
-5. Relationships feel more like an obligation than something I enjoy. ___
+1. I don't feel a real need or wish for close relationships. ==<blue>**4**==
+2. Being part of a family or close group doesn't mean much to me. ==<blue>**5**==
+3. When people try to get close to me, I feel indifferent rather than pleased. ==<blue>**3**==
+4. I could go a long time without close contact with anyone and feel fine. ==<blue>**5**==
+5. Relationships feel more like an obligation than something I enjoy. ==<blue>**4**==
 
-**Section A total (5–25):** ___
+**Section A total (5–25):** ==<green>**21**==
 
 ## Section B: Preference for solitude
 
