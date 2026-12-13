@@ -44,8 +44,8 @@ Markup syntax is lightweight, and most of it is close to Markdown. The rules bel
 
 -<arrow> **Labels and references:** A label in angle brackets, such as `<intro>`, attaches to the element just before it. Writing `@intro` then makes a reference that Typst resolves to "Section 1", "Figure 2", and so on. The text depends on the kind of element. The same `@` syntax produces a citation when the key matches a bibliography entry instead of a label.
 
--<arrow> **Typography:** Typst converts `--` and `---` to en and em dashes, `...` to an ellipsis, and straight quotes to smart quotes that follow the document language. `~` is a non-breaking space, for example in Fig.~3 or Dr.~Smith.
+-<arrow> **Typography:** Typst converts `--` and `---` to en and em dashes, `...` to an ellipsis, and straight quotes to smart quotes that follow the document language. `~` is a non-breaking space, for example in `Fig.~3` or `Dr.~Smith`.
 
-Escapes. Any character that has a meaning in markup (# * _ $ @ \ < [ ]) can be written literally by putting a backslash before it. A literal dollar sign in body text has to be escaped, because otherwise it opens math mode.
+Escapes Any character that has a meaning in markup (# * _ $ @ \ < [ ]) can be written literally by putting a backslash before it. A literal dollar sign in body text has to be escaped, because otherwise it opens math mode.
 
 Comments work as in C: // comments out the rest of the line, and /* */ comments out a span. They work in all three modes.
