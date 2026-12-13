@@ -86,3 +86,7 @@ The author(s) declared the following potential conflicts of interest with respec
 
 ## Funding
 
+The author(s) disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: The study was supported by a New Zealand Health Research Council grant 20-112.
+
+---
+
