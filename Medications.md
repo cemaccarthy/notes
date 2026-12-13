@@ -12,5 +12,7 @@
 | Clonazepam | 1 mg | Tablet | PO PRN | N/A |
 
 ## Current Medications
-| ==<blue>Medication== | ===<blue>Total Dose== | ==<blue>Therapeutic Class== | ==<blue>Pharmacological Class== | ==<blue>Mechanism== |
----------------------------
+| ==<blue>Medication== | ==<blue>Total Dose== | ==<blue>Therapeutic Class== | ==<blue>Pharmacological Class== | ==<blue>Mechanism== |
+-----------------------------------------------------------------------------------
+| **Escitalopram** | 20 mg | Anti-Depressant | Selective-Serotonin Reuptake Inhibitor (SSRI) | SERT Inhibition |
+| **Aripiprazole** | 4 mg | Anti-Psychotic | 
