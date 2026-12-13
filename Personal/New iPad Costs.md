@@ -6,3 +6,7 @@
 - **Display:** 11-inch OLED
   -<chevron> *A report claimed the display of the iPad Air will be the same as used for the iPad mini, with a single-stack design and a low-temperature polycrystalline silicon (LTPS) backplane.*
 - **SoC:** Apple M5 Silicon
+
+> **Unclear:** 
+> > - Refresh rate of the display
+> > - 
