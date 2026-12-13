@@ -110,7 +110,7 @@ You define a function with `let name(params) = body`. The body is a single expre
 
 ### ==<blue>Control flow==
 
-`if/else if/else`, `for`, and `while` work as you would expect. The Typst-specific part is that they are expressions and they join their results. A for loop whose body produces content yields all of that content placed together, so a loop can generate a list of items or a set of table cells directly. In the same way, a code block yields every value its statements produce, joined together (content is concatenated, and none disappears). If a block produces values you did not intend to output, assign them to a variable instead.
+`if/else if/else`, `for`, and `while` work as you would expect. The Typst-specific part is that they are **expressions and they join their results**. `A` for loop whose body produces content yields all of that content placed together, so a loop can generate a list of items or a set of table cells directly. In the same way, a code block yields every value its statements produce, joined together (content is concatenated, and none disappears). If a block produces values you did not intend to output, assign them to a variable instead.
 
 for can loop over arrays, the characters of a string, or the key–value pairs of a dictionary. You can destructure in the loop header: for (k, v) in dict.
 
