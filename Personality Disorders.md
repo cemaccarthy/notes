@@ -48,9 +48,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 4. Overly conscientious or inflexible about morals, ethics or values
+### 4. Overly conscientious or inflexible about morals, ethics or values
 *Beyond what my culture or religion would explain.*
 
 - **Rating (0–3):**
@@ -59,9 +57,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 5. Unable to throw away worn-out or worthless things
+### 5. Unable to throw away worn-out or worthless things
 *Even ones with no sentimental value.*
 
 - **Rating (0–3):**
@@ -70,9 +66,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 6. Reluctant to delegate or work with others
+### 6. Reluctant to delegate or work with others
 *Unless they do things exactly my way.*
 
 - **Rating (0–3):**
@@ -81,9 +75,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 7. Miserly with money toward myself and others
+### 7. Miserly with money toward myself and others
 *Money feels like something to hoard for future catastrophes.*
 
 - **Rating (0–3):**
@@ -92,9 +84,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## 8. Rigidity and stubbornness
+### 8. Rigidity and stubbornness
 *Difficulty adapting or seeing other ways of doing things.*
 
 - **Rating (0–3):**
@@ -103,9 +93,7 @@
 - **Example(s):**
 - **Impact on my life:**
 
----
-
-## Overall Reflection
+### Overall Reflection
 
 - **Criteria I strongly relate to:**
 - **Since when? (childhood / teens / adulthood):**
