@@ -6,4 +6,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 
 **Qualities That Make Up a Good Printer**
 
-- 
+- **Low r**
