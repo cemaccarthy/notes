@@ -72,6 +72,6 @@ Math mode is designed to look like the formula itself, but a few rules matter:
 
 Inside a display equation, `\` ends a line and & marks an alignment point. Alignment points alternate between right-aligned and left-aligned columns. A single `&` placed just before each `=` lines the equals signs up, as in the guide's `f(x)` example.
 
-Numbering and referencing
+**Numbering and referencing**
 
-Equations are not numbered by default. Turn numbering on with #set math.equation(numbering: "(1)"), attach a label after the closing $, and reference it with @. A multi-line equation gets one number for the whole block.
+Equations are not numbered by default. Turn numbering on with `#set math.equation(numbering: "(1)")`, attach a label after the closing `$`, and reference it with `@`. A multi-line equation gets one number for the whole block.
