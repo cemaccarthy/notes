@@ -4,4 +4,7 @@
 -------------------------------------------------------------------------
 | Escitalopram | 20 mg | Tablet | PO QAM | 08:00 |
 | Aripiprazole | 4 mg | Tablet | PO QAM | 08:00 |
-| Pregabalin | 150 mg × 2 (300 mg total) | Capsule | PO BID | 08:00/20:00
+| Pregabalin | 150 mg × 2 (300 mg total) | Capsule | PO BID | 08:00/20:00 |
+| Propranolol | 20 mg × 2 (40 mg total) | Tablet | PO BID | 08:00/14:00 |
+| Dextroamphetamine ER | 30 mg | Extended-Release Capsule | PO QAM | 08:00 |
+| Dextroamphetamine IR | 20 mg | Instant-Release Tablet
