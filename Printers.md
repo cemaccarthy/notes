@@ -23,4 +23,6 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 
 ## II. Types of Printers
 
-| Type | How It Works | Best For | 
+| Type | How It Works | Best For | Main Weakness |
+--------------------------------------------------
+|
