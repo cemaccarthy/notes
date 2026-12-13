@@ -36,7 +36,7 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 
 ## III. Costs
 
-Ink tanks cost more upfront but print black pages for well under 1¢. Mono lasers run about 3-5¢ per page. Cartridge inkjets often cost 9¢ or more. Consumer Reports estimates tank owners can spend under $10 a year on bottled ink, versus $100 or more on cartridges. 
+Ink tanks cost more upfront but print black pages for well under 1¢. Mono lasers run about 3-5¢ per page. Cartridge inkjets often cost 9¢ or more. Consumer Reports estimates tank owners can spend under $15 a year on bottled ink, versus $100 or more on cartridges. 
 
 | Example                                         | Refill Price (CA | Cost Per Black Page | Cost per Colour Page |
 -------------------------------------------------------------------------------------------------------------------
