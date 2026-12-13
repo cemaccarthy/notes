@@ -10,4 +10,4 @@
   - **Storage:** 256 GB
   - **Display Size:** 11-inch
   - **Price (estimate):** ==$1,700 CAD== *(before tax)*
-  - 
+2. ==<blue>==
