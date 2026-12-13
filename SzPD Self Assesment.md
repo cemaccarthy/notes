@@ -30,7 +30,7 @@ Write your score on the line after each statement. Go with your first honest rea
 4. I could go a long time without close contact with anyone and feel fine. ==<blue>**5**==
 5. Relationships feel more like an obligation than something I enjoy. ==<blue>**4**==
 
-**Section A total (5–25):** ==<green>**21**==
+**Section A total (5–25):** ==<green>**21**== / 25
 
 ## Section B: Preference for solitude
 
@@ -40,7 +40,7 @@ Write your score on the line after each statement. Go with your first honest rea
 9. My free time is spent mostly by myself. ==<blue>**4**==
 10. Being around people, even ones I know well, feels unnecessary to me. ==<blue>**5**==
 
-**Section B total (5–25):** ___
+**Section B total (5–25):** ==<green>**22.5**== / 25
 
 ## Section C: Interest in sexual or romantic intimacy
 
@@ -48,17 +48,17 @@ Write your score on the line after each statement. Go with your first honest rea
 12. Romantic relationships don't appeal to me. ==<blue>**2.5**==
 13. I don't understand why others put so much effort into dating or partnership. ==<blue>**2**==
 14. Physical closeness with others (hugging, touching) means little to me. ==<blue>**4**==
-15. Being single doesn't bother me and isn't something I'd want to change. ==<blue>****==
+15. Being single doesn't bother me and isn't something I'd want to change. ==<blue>**3.5**==
 
-**Section C total (5–25):** ___
+**Section C total (5–25):**  ==<green>**14**== / 25
 
 ## Section D: Enjoyment of activities
 
-16. Few activities, if any, give me real pleasure. ___
-17. Things others find exciting or fun usually leave me feeling flat. ___
-18. I rarely look forward to anything with real anticipation. ___
-19. Sensory pleasures (food, music, nature) don't affect me much. ___
-20. This lack of pleasure has been true for most of my life, not just recently. ___
+16. Few activities, if any, give me real pleasure. ==<blue>**4**==
+17. Things others find exciting or fun usually leave me feeling flat. ==<blue>**5**==
+18. I rarely look forward to anything with real anticipation.  ==<blue>**4**==
+19. Sensory pleasures (food, music, nature) don't affect me much. ==<blue>**2**==
+20. This lack of pleasure has been true for most of my life, not just recently. ==<blue>**4**==
 
 **Section D total (5–25):** ___
 
