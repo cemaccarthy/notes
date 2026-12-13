@@ -60,7 +60,7 @@ Ink tanks cost more upfront but print black pages for well under 1¢. Mono laser
 
 ## IV. Inkjet Printers In-Depth
 
-All seven refill from bottles. They differ mainly in features, speed and photo quality.
+> All seven of refill from bottles. They differ mainly in features, speed and photo quality.
 Epson EcoTank ET-2800 / ET-2980 — budget pick
 This is the cheapest way to get tank-level ink costs, aimed at homes and students. It prints, scans and copies, but has no document feeder and no automatic double-sided printing (Castle Ink). The ET-2850 step-up adds automatic duplex and Ethernet.
 • Good for: light to moderate home printing on a tight budget.
