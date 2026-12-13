@@ -53,7 +53,7 @@
 
 - **Rating (0–3):** ==2==
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `I often feel like I judge others harshly for minor rule-breaking, and I feel like`
+- **How it shows up for me:** `I often feel like I judge others harshly for minor rule-breaking, and I feel like sometimes`
 - **Example(s):**
 - **Impact on my life:**
 
