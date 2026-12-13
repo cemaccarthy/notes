@@ -61,3 +61,6 @@ AEs are shown in Table 1. Fentanyl had the highest proportion of patients report
 
 The rapid-onset activity of ketamine on symptoms of anxiety and depression in patients with TRD has been reported from multiple research groups (Bahji et al., 2022; Johnston et al., 2023), so the positive mood responses in this paper are unsurprising. The novel aspects of this study include the route of ketamine administration (intramuscular injection), the dose–response data and the use of a patient-scored rating scale, the HADS. As expected, we have con- firmed ketamine’s antidepressant and anxiolytic activity in patients with TRD. IM ketamine dosing was effective, with an acceptable tolerability profile. Changes in mood ratings after ketamine dosing showed no or small differences in mood responses between doses of 0.5 and 1 mg/kg, except possibly for more durable antidepressant effects for the higher dose. The HADS scale appears to be a suitable tool to assess the anxiolytic and antidepressant effects of ketamine in patients with TRD.
 
+>![IMG_1911](/assets/20261212-204324-a9ccb4.jpg)
+> Figure 2. Effect of fentanyl and ketamine doses on CADSS dissociation scores (a) and systolic and diastolic blood pressures (b) in patients with TRD. CADSS: Clinician-Administered Dissociative States Scale; TRD: treatment-resistant depression.
+
