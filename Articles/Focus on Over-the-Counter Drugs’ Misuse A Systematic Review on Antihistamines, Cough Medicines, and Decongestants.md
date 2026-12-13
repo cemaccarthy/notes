@@ -2,4 +2,4 @@
 `Fabrizio Schifano, Stefania Chiappini, Andrea Miuli, Alessio Mosca Maria Chiara Santovito, John M.Corkery, Amira Guirguis, Mauro Pettorruso, Massimo Di Giannantonio, and Giovanni Martinotti`
 | Edited by | Reviewed by | Special Correspondences | Recieved | Accepted | Published |
 ---------------------------------------------------------------------------------------
-| Nicolas Simon, 
+| Nicolas Simon | Nicolas Franchitto, 
