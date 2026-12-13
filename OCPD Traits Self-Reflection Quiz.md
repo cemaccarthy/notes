@@ -46,7 +46,7 @@ Write your score on the line after each statement. Go with your first honest rea
 
 11. I put work or productivity ahead of friends, leisure or rest, even when I don't need the money. ==<blue>**4**==
 12. I feel guilty or restless when I'm not being productive. ==<blue>**5**==
-13. When I do hobbies or take vacations, I turn them into structured tasks or goals. ==<blue>3==
+13. When I do hobbies or take vacations, I turn them into structured tasks or goals. ==<blue>**3**==
 14. People close to me have said I work too much. ==<blue>**2**==
 15. I find it hard to relax unless I feel I've "earned" it. ==<blue>**4**==
 
@@ -55,62 +55,62 @@ Write your score on the line after each statement. Go with your first honest rea
 ## Section D: Strict morals and values
 
 16. I hold myself and others to strict rules of right and wrong, even when circumstances suggest some flexibility. ==<blue>**4**==
-17. I find it hard to accept that a rule might reasonably be bent. ==<blue>3.5==
-18. It bothers me a lot when others don't follow rules or procedures exactly. ==<blue>5==
-19. I see most issues as clearly right or wrong, with little middle ground. ==<blue>4==
-20. I'm very hard on myself when I fall short of my own principles. ==<blue>3==
+17. I find it hard to accept that a rule might reasonably be bent. ==<blue>**3.5**==
+18. It bothers me a lot when others don't follow rules or procedures exactly. ==<blue>**5**==
+19. I see most issues as clearly right or wrong, with little middle ground. ==<blue>**4**==
+20. I'm very hard on myself when I fall short of my own principles. ==<blue>**3**==
 
-**Section D total (5–25):** ==<green>19.5== / 25
+**Section D total (5–25):** ==<green>**19.5**== / **25**
 
 ## Section E: Difficulty discarding things
 
 21. I keep worn-out or worthless items even when they have no sentimental value. ==<blue>2==
-22. I hold on to things "in case they're needed someday." ==<blue>3==
-23. Throwing things away makes me uncomfortable. ==<blue>2==
-24. My home has items I've kept for years without ever using them. ==<blue>3==
-25. Others have commented on how much I keep. ==<blue>2==
+22. I hold on to things "in case they're needed someday." ==<blue>**3**==
+23. Throwing things away makes me uncomfortable. ==<blue>**2**==
+24. My home has items I've kept for years without ever using them. ==<blue>**3**==
+25. Others have commented on how much I keep. ==<blue>**2**==
 
-**Section E total (5–25):** ==<green>12== / 25
+**Section E total (5–25):** ==<green>**12**== / 25
 
 ## Section F: Reluctance to delegate
 
-26. I prefer to do tasks myself because others won't do them the right way. ==<blue>5==
-27. When others help me, I give detailed instructions on exactly how to do it. ==<blue>5==
-28. I redo work others have done because it wasn't done my way. ==<blue>5==
-29. I find teamwork hard unless things are done my way. ==<blue>5==
-30. I get frustrated when people suggest a different method from mine. ==<blue>5==
+26. I prefer to do tasks myself because others won't do them the right way. ==<blue>**5**==
+27. When others help me, I give detailed instructions on exactly how to do it. ==<blue>**5**==
+28. I redo work others have done because it wasn't done my way. ==<blue>**5**==
+29. I find teamwork hard unless things are done my way. ==<blue>**5**==
+30. I get frustrated when people suggest a different method from mine. ==<blue>**5**==
 
-**Section F total (5–25):** ==<green>25== / 25
+**Section F total (5–25):** ==<green>**25**== / 25
 
 ## Section G: Attitude toward spending
 
-31. I'm very reluctant to spend money on myself or others, even when I can easily afford it. ==<blue>4==
-32. I save money to guard against future disasters, well beyond what's practical. ==<blue>4==
-33. Others have called me stingy or overly frugal. ==<blue>2==
-34. Spending money on something just for enjoyment feels wasteful. ==<blue>4==
-35. I keep close track of small expenses and feel uneasy when money goes out. ==<blue>2==
+31. I'm very reluctant to spend money on myself or others, even when I can easily afford it. ==<blue>**4**==
+32. I save money to guard against future disasters, well beyond what's practical. ==<blue>**4**==
+33. Others have called me stingy or overly frugal. ==<blue>**2**==
+34. Spending money on something just for enjoyment feels wasteful. ==<blue>**4**==
+35. I keep close track of small expenses and feel uneasy when money goes out. ==<blue>**2**==
 
-**Section G total (5–25):** ==<green>16== / 25
+**Section G total (5–25):** ==<green>**16**== / 25
 
 ## Section H: Rigidity and stubbornness
 
-36. Once I've decided how something should be done, it's hard for me to change my mind. ==<blue>4==
-37. People describe me as stubborn or inflexible. ==<blue>4==
-38. I have trouble considering other people's viewpoints when they differ from mine. ==<blue>2==
-39. I'm uncomfortable expressing affection or emotions openly. ==<blue>5==
-40. I need to feel in control of the situations around me. ==<blue>5==
+36. Once I've decided how something should be done, it's hard for me to change my mind. ==<blue>**4**==
+37. People describe me as stubborn or inflexible. ==<blue>**4**==
+38. I have trouble considering other people's viewpoints when they differ from mine. ==<blue>**2**==
+39. I'm uncomfortable expressing affection or emotions openly. ==<blue>**5**==
+40. I need to feel in control of the situations around me. ==<blue>**5**==
 
-**Section H total (5–25):** ==<green>20== / 25
+**Section H total (5–25):** ==<green>**20**== / 25
 
 ## Section I: Impact and history
 
-41. These patterns cause tension in my close relationships. ==<blue>4==
-42. These patterns affect my work performance or how I get along with coworkers. ==<blue>5==
-43. These patterns cause me stress or distress. ==<blue>5==
-44. These patterns have been present since my teens or early adulthood. ==<blue>5==
-45. These patterns show up across many areas of my life, not just one. ==<blue>5==
+41. These patterns cause tension in my close relationships. ==<blue>**4**==
+42. These patterns affect my work performance or how I get along with coworkers. ==<blue>**5**==
+43. These patterns cause me stress or distress. ==<blue>**5**==
+44. These patterns have been present since my teens or early adulthood. ==<blue>**5**==
+45. These patterns show up across many areas of my life, not just one. ==<blue>**5**==
 
-**Section I total (5–25):** ==<green>24== / 25
+**Section I total (5–25):** ==<green>**24**== / 25
 
 ---
 
@@ -122,7 +122,7 @@ Add all nine section totals.
 
 | Section | A   | B   | C   | D    | E   | F   | G   | H   | I   | **Total**    |
 |---------|-----|-----|-----|------|-----|-----|-----|-----|-----|--------------|
-| Score   | 21  | 22  | 18  | 19.5 | 12  | 25  | 16  | 20  | 25  |  ==178.5==  |
+| Score   | 21  | 22  | 18  | 19.5 | 12  | 25  | 16  | 20  | 25  |  ==**178.5**==  |
 
 | Total (45–225) | What it may suggest |
 |---|---|
@@ -135,7 +135,7 @@ Add all nine section totals.
 
 Sections A–H loosely match the eight traits clinicians look at for OCPD. A clinical diagnosis requires at least four of them to be present in a lasting, pervasive way.
 
-Count how many of **Sections A–H** scored **18 or higher**:  ==<blue>7== / 8
+Count how many of **Sections A–H** scored **18 or higher**:  ==<blue>**7**== / 8
 
 ### 3. Impact (Section I)
 
