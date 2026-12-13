@@ -17,4 +17,4 @@
 | **Escitalopram** | 20 mg | Anti-Depressant | Selective-Serotonin Reuptake Inhibitor (SSRI) | SERT Inhibition |
 | **Aripiprazole** | 4 mg | Anti-Psychotic | Atypical (Second Generation) Anti-Psychotic | D<sub>2</sub>, D<sub>3</sub> partial agonist, 5-HT<sub>1A</sub> agonist, 5-HT<sub>2A</sub> antagonist |
 | **Pregabalin** | 300 mg | Anxiolytic | Gabapentinoid | α<sub>2</sub>δ channel ligand |
-| **Propranolol** | 40 mg | Anxiolytic | β-Blocker | 
+| **Propranolol** | 40 mg | Anxiolytic | β-Blocker | β<sub>1</sub>, β<sub>2</sub> antagonist |
