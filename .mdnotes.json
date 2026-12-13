@@ -12,20 +12,21 @@
   "Borderline Personality Disorder.md": -16,
   "Bri 2.md": -12,
   "Bri.md": -11,
+  "Chord Functions Study Guide.md": -23,
   "D2 Test.md": -9,
-  "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": -1,
+  "Harmonic Function 2.md": -22,
   "Harmonic Function.md": -14,
   "Markup Langauges/Typst/A Companion to A Brief Guide to Typst.md": -28,
   "Markup Langauges/Typst/Brief Guide to Typst.md": -24,
-  "Music Theory/Chord Functions Study Guide.md": -23,
-  "Music Theory/Harmonic Function.md": -22,
   "PTSD Trauma Response Article.md": -3,
+  "Personal/New iPad Costs.md": -29,
   "Personality Disorders Flashcards.md": -17,
   "Personality Disorders.md": -27,
   "Testing Note.md": -10,
   "Typst Walkthrough No. 1 2.md": -26,
   "Typst Walkthrough No. 1.md": -25,
   "chord-functions-for-beginners.md": -13,
+  "dialectical-behavioural-therapy-what-skills.md": -1,
   "nomnoml-syntax-guide.md": -2
  },
  "times": {
@@ -65,13 +66,17 @@
    1796282024,
    1796282694
   ],
+  "Chord Functions Study Guide.md": [
+   1797094988,
+   1797094988
+  ],
   "D2 Test.md": [
    1796055552,
    1796055673
   ],
-  "Dialectical Behavioural Therpay/dialectical-behavioural-therapy-what-skills.md": [
-   1795915319,
-   1795915319
+  "Harmonic Function 2.md": [
+   1797094948,
+   1797095490
   ],
   "Harmonic Function.md": [
    1796433869,
@@ -85,17 +90,13 @@
    1797104217,
    1797123468
   ],
-  "Music Theory/Chord Functions Study Guide.md": [
-   1797094988,
-   1797094988
-  ],
-  "Music Theory/Harmonic Function.md": [
-   1797094948,
-   1797095490
-  ],
   "PTSD Trauma Response Article.md": [
    1795915903,
    1795919692
+  ],
+  "Personal/New iPad Costs.md": [
+   1797125603,
+   1797125646
   ],
   "Personality Disorders Flashcards.md": [
    1796599730,
@@ -120,6 +121,10 @@
   "chord-functions-for-beginners.md": [
    1796433754,
    1796433754
+  ],
+  "dialectical-behavioural-therapy-what-skills.md": [
+   1795915319,
+   1795915319
   ],
   "nomnoml-syntax-guide.md": [
    1795915472,
