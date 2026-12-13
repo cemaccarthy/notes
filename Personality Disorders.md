@@ -24,9 +24,9 @@
 ### 1. Preoccupation with details, rules, lists, order or schedules
 *So focused on details that the main point of the activity gets lost.*
 
-- **Rating (0–3):**
-- **Do I relate?** Yes / No / Unsure
-- **How it shows up for me:**
+- **Rating (0–3):** `3`
+- **Do I relate?** ==<red>Yes== / No / Unsure
+- **How it shows up for me:** `obsession behaviour revolving scheduling`
 - **Example(s):**
 - **Impact on my life:**
 
