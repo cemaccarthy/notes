@@ -78,16 +78,16 @@ Write your score on the line after each statement. Go with your first honest rea
 27. Criticism from others doesn't really bother me. ==<blue>**[3.5]**==
 28. I don't much care what other people think of me. ==<blue>**[4]**==
 29. Others' approval plays little role in my choices. ==<blue>**[5]**==
-30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ==<blue>**4**==
+30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ==<blue>**[4]**==
 
-**Section F total (5–25):** ==<green>**20**== / 25
+**Section F total (5–25):** ==<green>**[20]**== / 25
 
 ## Section G: Emotional expression
 
-31. Others describe me as cold, distant or hard to read. ___
-32. I rarely show strong emotions, even in situations where others do. ___
-33. I don't usually return smiles, nods or other social cues in the expected way. ___
-34. I rarely feel strong anger or joy. ___
+31. Others describe me as cold, distant or hard to read. ==<blue>**4**==
+32. I rarely show strong emotions, even in situations where others do. ==<blue>**3.5**==
+33. I don't usually return smiles, nods or other social cues in the expected way. ==<blue>**5**==
+34. I rarely feel strong anger or joy. ==<blue>****==
 35. People have told me I seem detached or uninvolved. ___
 
 **Section G total (5–25):** ___
