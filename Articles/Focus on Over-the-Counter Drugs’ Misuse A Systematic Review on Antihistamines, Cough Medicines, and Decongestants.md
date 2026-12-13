@@ -1,2 +1,2 @@
 Focus on Over-the-Counter Drugs’ Misuse: A Systematic Review on Antihistamines, Cough Medicines, and Decongestants
-Fabrizio Schifano, Stefania Chiappini, Andrea Miuli, Alessio Mosca Maria Chiara Santovito, John M.Corkery, Amira Guirguis, Mauro Pettorruso, Massimo DiGiannantonio, and Giovanni Martinotti
+Fabrizio Schifano, Stefania Chiappini, Andrea Miuli, Alessio Mosca Maria Chiara Santovito, John M.Corkery, Amira Guirguis, Mauro Pettorruso, Massimo Di Giannantonio, and Giovanni Martinotti
