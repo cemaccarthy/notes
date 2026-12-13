@@ -42,4 +42,4 @@ Ink tanks cost more upfront but print black pages for well under 1¢. Mono laser
 | **Canon PIXMA G3270** (ink tank) | $26 black bottle, $19 per colour | 0.4¢ | 0.7¢ |
 | **Brother MFC-L2820DW** (mono laser) | About $116 for TN830XL (3,000 pages) | 3.7¢ | N/A |
 | **Brother HL-L3280CDW** (colour laser) | Largest toners | About 3¢ | About 14¢ |
-| **Canon TS9120** (cartridge inkjet, for contrast) | High-yield cartridges | 6.4¢ | 17.2¢ |
+| **Canon TS9120** (cartridge inkjet, for contrast) | High-yield cartridges | 7.8¢ | 17.2¢ |
