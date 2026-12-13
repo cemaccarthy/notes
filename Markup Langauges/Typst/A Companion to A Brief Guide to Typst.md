@@ -63,7 +63,7 @@ Math mode is designed to look like the formula itself, but a few rules matter:
 -<chevron> Single letters are variables. Multi-letter words are names. `x` is a variable. `pi`, `alpha`, and `sum` are symbols. A word Typst does not recognize, such as `ab`, is an error, because Typst looks it up as a name and finds nothing. Write `a b`(with a space) to multiply two variables.
 -<chevron> Parentheses group. In `x^(2n)` and `(a+b)/c`, the parentheses delimit the argument and are removed when rendered. If you want visible parentheses, nest a second pair: `((a+b))/c`.
 -<chevron> `/` makes a fraction. It applies to the nearest operand on each side, so group with parentheses when the operand is more than one symbol.
--<chevron> Functions use call syntax without a `#`: `sqrt(x)`, `vec(1, 2)`, `mat(...)`. Inside math function calls, commas separate arguments and semicolons separate rows (in `mat and cases).
+-<chevron> Functions use call syntax without a `#`: `sqrt(x)`, `vec(1, 2)`, `mat(...)`. Inside math function calls, commas separate arguments and semicolons separate rows (in `mat` and `cases`).
 -<chevron> Quoted strings are upright text. Use them for words inside equations: "if", "otherwise", "max". For an operator that should behave like lim (limits placed underneath), define it with op(..., limits: #true).
 -<chevron> Symbol modifiers use dots. arrow is a base symbol, arrow.r points right, and arrow.r.long is longer. This scheme covers hundreds of symbols, so you rarely need to look up an obscure name.
 -<chevron> # gets you back to code. Write #x to insert the value of a Typst variable, or call any regular function.
