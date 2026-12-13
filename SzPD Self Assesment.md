@@ -60,24 +60,24 @@ Write your score on the line after each statement. Go with your first honest rea
 19. Sensory pleasures (food, music, nature) don't affect me much. ==<blue>**[2]**==
 20. This lack of pleasure has been true for most of my life, not just recently. ==<blue>**[3.5]**==
 
-**Section D total (5–25):** ==<green>**18.5**== / 25
+**Section D total (5–25):** ==<green>**[18.5]**== / 25
 
 ## Section E: Close friends and confidants
 
-21. I have no close friends or confidants outside my immediate family. ==<blue>**4**==
+21. I have no close friends or confidants outside my immediate family. ==<blue>**[4]**==
 22. There is nobody I would share my private thoughts or feelings with. ==<blue>**3**==
-23. I don't make an effort to keep up friendships. ==<blue>**5**==
-24. If an acquaintance drifted away, I wouldn't much notice or mind. ==<blue>**5**==
-25. I don't feel lonely, even though I have few or no close friends. ==<blue>**5**==
+23. I don't make an effort to keep up friendships. ==<blue>**[5]**==
+24. If an acquaintance drifted away, I wouldn't much notice or mind. ==<blue>**[5]**==
+25. I don't feel lonely, even though I have few or no close friends. ==<blue>**[5]**==
 
-**Section E total (5–25):** ==<green>**22**== / 25
+**Section E total (5–25):** ==<green>**[22]**== / 25
 
 ## Section F: Reaction to praise and criticism
 
-26. Praise from others doesn't really affect how I feel. ==<blue>**4**==
-27. Criticism from others doesn't really bother me. ==<blue>**3.5**==
-28. I don't much care what other people think of me. ==<blue>**4**==
-29. Others' approval plays little role in my choices. ==<blue>**5**==
+26. Praise from others doesn't really affect how I feel. ==<blue>**[4]**==
+27. Criticism from others doesn't really bother me. ==<blue>**[3.5]**==
+28. I don't much care what other people think of me. ==<blue>**[4]**==
+29. Others' approval plays little role in my choices. ==<blue>**[5]**==
 30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ==<blue>**4**==
 
 **Section F total (5–25):** ==<green>**20**== / 25
