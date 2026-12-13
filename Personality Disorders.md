@@ -35,8 +35,8 @@
 
 - **Rating (0–3):** `3`
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `my musical projects always get left unfinished and I start something new because I feel I can;t a`
-- **Example(s):**
+- **How it shows up for me:** `my musical projects always get left unfinished and I start something new because I feel I can't add to them, everytime I'm set out to do something I rarely complete it because it has to be done my way. `
+- **Example(s):** `my music, personal projects, actually scheduling and being on time (I wa)`
 - **Impact on my life:**
 
 ### 3. Excessive devotion to work and productivity
