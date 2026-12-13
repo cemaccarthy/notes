@@ -46,3 +46,9 @@ Ink tanks cost more upfront but print black pages for well under 1¢. Mono laser
 | **Canon TS9120** (cartridge inkjet, for contrast) | High-yield cartridges                | 7.8¢     | 24.8¢     |
 
 At 100 black pages a month (1,200 a year), that works out to roughly $6 a year on an ink tank, $45 on a mono laser and $111 on a cartridge inkjet.
+
+**~Other costs to budget for:~**
+
+-<dash> Maintenance box (ink tanks). It collects waste ink from cleaning cycles. Many newer Epson models let you swap it yourself. Older ones may report a full ink pad after years of use (Castle Ink).
+• Drum unit (lasers). Brother's DR830 drum is rated for about 15,000 pages, so most homes replace it rarely, if ever (Brother).
+• Wasted ink from cleaning. An inkjet that sits idle uses ink to clear clogs. Printing a page a week avoids most of this.
