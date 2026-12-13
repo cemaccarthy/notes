@@ -12,5 +12,7 @@
 
 ## Potential Changes
 
-1. Aripiprazole: ==4 mg -> 5 mg==
-2. Pregabalin: 300 mg ->
+> 1. Aripiprazole: ==4 mg -> 5 mg==
+> 2. Pregabalin: ==300 mg -> 450 mg==
+> 3. Dextroamphetamine ER: ==30 mg -> 40 mg==
+> > - 30 mg -> 40 mg requires cutting atomoxetine 50 mg from the regimen
