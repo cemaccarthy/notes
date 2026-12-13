@@ -84,13 +84,13 @@ Write your score on the line after each statement. Go with your first honest rea
 
 ## Section G: Emotional expression
 
-31. Others describe me as cold, distant or hard to read. ==<blue>**4**==
-32. I rarely show strong emotions, even in situations where others do. ==<blue>**3.5**==
-33. I don't usually return smiles, nods or other social cues in the expected way. ==<blue>**5**==
-34. I rarely feel strong anger or joy. ==<blue>****==
-35. People have told me I seem detached or uninvolved. ___
+31. Others describe me as cold, distant or hard to read. ==<blue>**[4]**==
+32. I rarely show strong emotions, even in situations where others do. ==<blue>**[3.5]**==
+33. I don't usually return smiles, nods or other social cues in the expected way. ==<blue>**[5]**==
+34. I rarely feel strong anger or joy. ==<blue>**[3.5]**==
+35. People have told me I seem detached or uninvolved. ==<blue>**[4]**==
 
-**Section G total (5–25):** ___
+**Section G total (5–25):** ==<blue>****==
 
 ## Section H: Inner world and detachment
 
