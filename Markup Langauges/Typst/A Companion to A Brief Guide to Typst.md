@@ -60,7 +60,7 @@ Typst decides whether an equation is inline or display from spaces alone. If the
 
 Math mode is designed to look like the formula itself, but a few rules matter:
 
-• Single letters are variables. Multi-letter words are names. x is a variable. pi, alpha, and sum are symbols. A word Typst does not recognize, such as ab, is an error, because Typst looks it up as a name and finds nothing. Write a b (with a space) to multiply two variables.
+Single letters are variables. Multi-letter words are names. x is a variable. pi, alpha, and sum are symbols. A word Typst does not recognize, such as ab, is an error, because Typst looks it up as a name and finds nothing. Write a b (with a space) to multiply two variables.
 • Parentheses group. In x^(2n) and (a+b)/c, the parentheses delimit the argument and are removed when rendered. If you want visible parentheses, nest a second pair: ((a+b))/c.
 • / makes a fraction. It applies to the nearest operand on each side, so group with parentheses when the operand is more than one symbol.
 • Functions use call syntax without a #: sqrt(x), vec(1, 2), mat(...). Inside math function calls, commas separate arguments and semicolons separate rows (in mat and cases).
