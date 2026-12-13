@@ -9,3 +9,8 @@
 | Dextroamphetamine ER | 30 mg | Extended-Release Capsule | PO QAM | 08:00 |
 | Dextroamphetamine IR | 20 mg | Instant-Release Tablet | PO QPM | 16:00 |
 | Clonazepam | 1 mg | Tablet | PO PRN | N/A |
+
+## Potential Changes
+
+1. Aripiprazole: ==4 mg -> 5 mg==
+2. Pregabalin: 300 mg ->
