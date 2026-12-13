@@ -10,3 +10,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
   -<arrow> Over the life of a printer, the total cost of all the ink or toner will almost certainly outweigh the cost of the printer when it was purchased brand new. This means the cost-per-page to operate the printer should be considered more when deciding which printer to purchase, rather than the sticker price. 
 - **Durability and build:**
   -<arrow> Look for a solid paper path, a long warranty, and replaceable parts for high-wear components. 
+-<square>
