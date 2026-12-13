@@ -35,7 +35,7 @@
 
 - **Rating (0–3):** `3`
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `my musical prog`
+- **How it shows up for me:** `my musical projects always get left unfinished and I start something new because I feel I can;t a`
 - **Example(s):**
 - **Impact on my life:**
 
