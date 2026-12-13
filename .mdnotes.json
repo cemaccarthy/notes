@@ -3,6 +3,7 @@
  "version": 1,
  "pinned": [],
  "order": {
+  "A Guide to English Orthography.md": -40,
   "Anatomy/The Cardiovascular System/How the Heart Works.md": -20,
   "Anatomy/The Cardiovascular System/The Heart Introduction.md": -19,
   "App Ideas/What to do in Pickup.md": -6.5,
@@ -37,6 +38,10 @@
   "nomnoml-syntax-guide.md": -2
  },
  "times": {
+  "A Guide to English Orthography.md": [
+   1797194317,
+   1797194319
+  ],
   "Anatomy/The Cardiovascular System/How the Heart Works.md": [
    1797075794,
    1797075794
