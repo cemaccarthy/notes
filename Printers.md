@@ -26,6 +26,7 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 | Type | How It Works | Best For | Main Weakness |
 --------------------------------------------------
 | **Cartridge Inkjet** | Small disposable ink cartridges with a chip | Very occasional printing | Highest cost per page; cartridges run out fast |
-| **Ink tank** (supertank) | Large built-in tanks refilled from bottles | Colour documents and photos at low cost |Higher upfront price; can clog if idle |
-| Mono laser | Black toner powder fused to paper by heat | Text documents, any print frequency | Black and white only
-| Colour laser | Four toner cartridges | Colour documents and charts | Pricier to buy and refill; weak at photos |
+| **Ink Tank** (Supertank) | Large built-in tanks refilled from bottles | Colour documents and photos at low cost |Higher upfront price; can clog if idle |
+| **Mono Laser** | Black toner powder fused to paper by heat | Text documents, any print frequency | Black and white only
+| **Colour laser** | Four toner cartridges | Colour documents and charts | Pricier to buy and refill; weak at photos |
+
