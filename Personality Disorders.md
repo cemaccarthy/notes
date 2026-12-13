@@ -45,8 +45,8 @@
 - **Rating (0–3):** ==1.5==
 - **Do I relate?** ==<red>Yes== / No / Unsure
 - **How it shows up for me:** `I prefer to do less leisurely focused activities, and more so focus on studying for univseristy the best I can, despite my innability to really do so due to my depression. When I was in univserity I didn't have a lot of leisurely activities, and I mostly focused on studying, and not even required material, but usually something I found interesting.`
-- **Example(s):** `When I choose to spend most of my time worrying about how I should be doing more stufying etc., or actually studying if I can. How I mostly chose to focus on school`
-- **Impact on my life:**
+- **Example(s):** `When I choose to spend most of my time worrying about how I should be doing more stufying etc., or actually studying if I can. How I mostly chose to focus on school work in university, rather than on the social aspects of university (although this may be in part due to my SAD).`
+- **Impact on my life:** `I find it very hard to due a truely relaxing activty for leisure, other than listening to music. Because of my depression, this can make my life feel like it's moving nowhere and that makes my depression worse. `
 
 ### 4. Overly conscientious or inflexible about morals, ethics or values
 *Beyond what my culture or religion would explain.*
