@@ -14,4 +14,4 @@
   - **Price (estimate):** ==$400 CAD== *(before tax)*
 3. ==<Blue>**Apple Pencil Pro**==
   - **Price (estimate):** ==$170 CAD== *(before tax)*
-4. ==<blue>****==
+4. ==<blue>**Smart Folio Case for iPad Pro **==
