@@ -6,10 +6,10 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 
 **~Qualities to Look for in a Good Printer~**
 
--<dash> **Low running cost per page:**
+-<dash> ==<blue>**Low running cost per page:**==
   -<chevron> Over the life of a printer, the total cost of all the ink or toner will almost certainly outweigh the cost of the printer when it was purchased brand new. This means the cost-per-page to operate the printer should be considered more when deciding which printer to purchase, rather than the sticker price. 
--<dash> **Durability and build:**
+-<dash> ==<blue>**Durability and build:**==
   -<chevron> Look for a solid paper path, a long warranty, and replaceable parts for high-wear components. 
--<dash> **Tolerance for idle time:**
+-<dash> ==<blue>**Tolerance for idle time:**==
   -<chevron> Ink-jet printers could clog if left unused for weeks. Laser printers use a toner powder, and never dries out. 
--<dash> ****
+-<dash> ==<blue>**Open supplies:**==
