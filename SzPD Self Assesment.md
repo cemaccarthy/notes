@@ -58,7 +58,7 @@ Write your score on the line after each statement. Go with your first honest rea
 17. Things others find exciting or fun usually leave me feeling flat. ==<blue>**[5]**==
 18. I rarely look forward to anything with real anticipation.  ==<blue>**[4]**==
 19. Sensory pleasures (food, music, nature) don't affect me much. ==<blue>**[2]**==
-20. This lack of pleasure has been true for most of my life, not just recently. ==<blue>**3.5**==
+20. This lack of pleasure has been true for most of my life, not just recently. ==<blue>**[3.5]**==
 
 **Section D total (5–25):** ==<green>**18.5**== / 25
 
