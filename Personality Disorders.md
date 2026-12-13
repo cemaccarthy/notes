@@ -26,7 +26,7 @@
 
 - **Rating (0–3):** `3`
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `obsession behaviour revolving scheduling (to the point that the actual point of the things scheduled gets lost), `
+- **How it shows up for me:** `obsession behaviour revolving scheduling (to the point that the actual point of the things scheduled gets lost), order (I like things to be in a very particular order, they have to be my way). Creative work often gets left `
 - **Example(s):**
 - **Impact on my life:**
 
