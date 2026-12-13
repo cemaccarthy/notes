@@ -24,7 +24,7 @@
 ### 1. Preoccupation with details, rules, lists, order or schedules
 *So focused on details that the main point of the activity gets lost.*
 
-- **Rating (0–3):** `3`
+- **Rating (0–3):** ==<purple>3==
 - **Do I relate?** ==<red>Yes== / No / Unsure
 - **How it shows up for me:** `obsession behaviour revolving scheduling (to the point that the actual point of the things scheduled gets lost), order (I like things to be in a very particular order, they have to be my way). Creative work always gets left unfinished because I am never happy with the way it's progressing, or I feel I can't add on to it anymore because nothing can match what I've already done.`
 - **Example(s):** `My music (always get's left unfinished), my studies (get's delayed because I want a "perfect start", or I have to study in a "perfect" manner)`. 
@@ -33,11 +33,11 @@
 ### 2. Perfectionism that interferes with finishing tasks
 *Strict standards that get in the way of completing things.*
 
-- **Rating (0–3):** `3`
+- **Rating (0–3):** ==<purple>3==
 - **Do I relate?** ==<red>Yes== / No / Unsure
 - **How it shows up for me:** `my musical projects always get left unfinished and I start something new because I feel I can't add to them, everytime I'm set out to do something I rarely complete it because it has to be done my way. `
 - **Example(s):** `my music, personal projects, actually scheduling and being on time (I make scheuling a big part of my life and treat it as such a big thing, so no real scheduling gets done), tasks required for me to function (for example, taking forever to register with income assistance because I had to have to intake go how I thought it should go, so any real attempt didn't feel adaequet or like I was "doing it properly").`
-- **Impact on my life:** `I am unable to keep up with important tasks because of my obsessive nature of trying to always do them perfectly so nothing ends up getting done.`
+- **Impact on my life:** `I am unable to keep up with important tasks because of my obsessive nature of trying to always do them perfectly so nothing ends up getting done. None of my personal project / projects for university applications every get completed, leaving me with several uncomplete works.`
 
 ### 3. Excessive devotion to work and productivity
 *Work comes before leisure and friendships, when it isn't driven by financial need.*
