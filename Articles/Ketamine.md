@@ -53,3 +53,7 @@ Post hoc statistical power estimates from the ANOVA were 77.7% for treatment, 10
 
 Blood pressure changes after dosing are shown in Figure 2(a). There were negligible changes after fentanyl, 15 min after ketamine dosing, mean change in systolic blood pressure was 11 and 17 mmHg for the ketamine 0.5 and 1.0 mg/kg dose groups, respectively, and 7 and 14 mmHg for diastolic blood pressure. Blood pressure values trended downwards by 60 min. All patients reported dissociative symptoms after ketamine dosing, starting approximately 3–5 min after each intramuscular (IM) injection, with peak intensity around 15–30 min, and then slowly decreasing. CADSS scores were highest after the 1.0 mg/kg dose of ketamine (Figure 2(b)) with the peak at 30 min post-dose. There were smaller increases after ketamine 0.5 mg/kg and negligible dissociative effects with fentanyl.
 
+AEs are shown in Table 1. Fentanyl had the highest proportion of patients reporting no AEs and had numerically the greatest number reporting drowsiness. After ketamine dosing, patients reported statistically significantly higher rates of blurred vision, light headedness, numb lips and nausea of mild–moderate intensity. The duration of side effects was less than 2 h in all patients. Because of pre-dosing with ondansetron, it is possible that rates of nausea and vomiting were reduced. Mean BPIC scores taken pre-dose were 2.8, 4.0 and 2.7 for the fentanyl, ketamine 0.5 mg/kg and ketamine 1 mg/kg dose groups, respectively. No patients experienced a serious AE.
+
+---
+
