@@ -1,6 +1,9 @@
 # Obsessive-Compulsive Personality Disorder
 
 ## ==<blue>Diagnostic Criteria==
+
+> It starts by early adulthood, shows up across many situations, and requires at least 4 of these 8:
+
 1. So preoccupied with ~details~, ~rules~, ~lists~, ~order~, ~organization or schedules~ that **the main point of the activity is lost**
 2. **Perfectionism that gets in the way of finishing tasks**, for example ~being unable to complete a project because it doesn't meet their own overly strict standards~
 3. **Excessive devotion to work and productivity**, at ~the expense of leisure and friendships~, when it isn't driven by financial need
