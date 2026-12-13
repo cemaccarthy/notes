@@ -30,7 +30,7 @@ Write your score on the line after each statement. Go with your first honest rea
 4. I re-read, re-check or redo things to make sure no detail was missed. ==<blue>**3**==
 5. When plans change unexpectedly, I find it hard to adjust. ==<blue>**5**==
 
-**Section A total (5–25):** ==<green>**21**== / **25**
+**Section A total (5–25):** ==<green>**21**== / 25
 
 ## Section B: Perfectionism
 
@@ -38,9 +38,9 @@ Write your score on the line after each statement. Go with your first honest rea
 7. I miss deadlines because the work isn't yet as good as I think it should be. ==<blue>**5**==
 8. Small mistakes in my work bother me long after others have moved on. ==<blue>**3**==
 9. I find it hard to call a task "done." ==<blue>**4**==
-10. I'd rather not start something than do it less than perfectly. ==<blue>5==
+10. I'd rather not start something than do it less than perfectly. ==<blue>**5**==
 
-**Section B total (5–25):** ==<green>**22**== / **25**
+**Section B total (5–25):** ==<green>**22**== / 25
 
 ## Section C: Devotion to work and productivity
 
@@ -50,7 +50,7 @@ Write your score on the line after each statement. Go with your first honest rea
 14. People close to me have said I work too much. ==<blue>**2**==
 15. I find it hard to relax unless I feel I've "earned" it. ==<blue>**4**==
 
-**Section C total (5–25):** ==<green>**18**== / **25**
+**Section C total (5–25):** ==<green>**18**== / 25
 
 ## Section D: Strict morals and values
 
@@ -60,11 +60,11 @@ Write your score on the line after each statement. Go with your first honest rea
 19. I see most issues as clearly right or wrong, with little middle ground. ==<blue>**4**==
 20. I'm very hard on myself when I fall short of my own principles. ==<blue>**3**==
 
-**Section D total (5–25):** ==<green>**19.5**== / **25**
+**Section D total (5–25):** ==<green>**19.5**== / 25
 
 ## Section E: Difficulty discarding things
 
-21. I keep worn-out or worthless items even when they have no sentimental value. ==<blue>2==
+21. I keep worn-out or worthless items even when they have no sentimental value. ==<blue>**2**==
 22. I hold on to things "in case they're needed someday." ==<blue>**3**==
 23. Throwing things away makes me uncomfortable. ==<blue>**2**==
 24. My home has items I've kept for years without ever using them. ==<blue>**3**==
