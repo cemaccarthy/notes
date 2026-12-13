@@ -19,9 +19,10 @@ A Companion to "A Brief Guide to the Typset *~Typst~*"
 
 > The modes nest freely. Markup can contain `#` code, code can contain `[markup]`, and that markup can contain `$math$`. If something does not render as you expected, find the innermost bracket around it to see which mode applies.
 
-**Styling is done with two kinds of rule, explained in Sections IV and V:**
+**==Styling== is done with two kinds of rule, explained in Sections IV and V:**
 
--<square> set rules change an element's default parameters;
--<square> show rules replace or transform how an element is drawn.
+-<square> ==**set rules**== change an element's default parameters;
+-<square> ==**show rules**== replace or transform how an element is drawn.
 
 **The design goal is that the content of the document stays clean markup, and all the styling sits at the top or in a template.**
+
