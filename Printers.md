@@ -126,32 +126,12 @@ All three laser printers are Brother models and share TN830-family toner (mono) 
 ## VI. Recommendations
 If you need colour, get the **Epson EcoTank ET-4850**, or the **Brother MFC-T780DW** if you want the 3-year warranty. If you print mostly text, especially infrequently, get the **Brother MFC-L2820DW**. It has the lowest risk of clogs and the least upkeep.
 
-Printer | Type | Colour | Auto Duplex | Document Feeder
-Best for
-Epson ET-2800 / ET-2980
-Ink tank
-Yes
-No
-No
-Tight budget
-Epson ET-4850
-Ink tank
-Yes
-Yes
-Yes (30 sheets)
-All-round home office
-Canon PIXMA G3270
-Ink tank
-Yes
-No
-No
-Value, occasional photos
-Canon MAXIFY GX4020
-Ink tank
-Yes
-Yes
-Yes
-Heavy colour documents
+| Printer | Type | Colour | Auto Duplex | Document Feeder | Best For |
+----------------------------------------------------------------------
+| **Epson ET-2800** / **ET-2980** | Ink tank | Yes | No | No | Tight budget |
+| **Epson ET-4850** | Ink tank |Yes | Yes | Yes (30 sheets) | All-round home office |
+| **Canon PIXMA G3270** | Ink tank | Yes | No | No | Value, occasional photos |
+| **Canon MAXIFY GX4020** | Ink tank | Yes | Yes |Yes |Heavy colour documents
 Brother MFC-T780DW
 Ink tank
 Yes
