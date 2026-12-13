@@ -12,4 +12,5 @@
   - **Price (estimate):** ==$1,700 CAD== *(before tax)*
 2. ==<blue>**Magic Keyboard for iPad Pro 11-Inch**==
   - **Price (estimate):** ==$400 Cad== *(before tax)*
-  - 
+3. ==<Blue>**Apple Pencil Pro**==
+  - **Price (estimate):** ====
