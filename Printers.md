@@ -31,3 +31,8 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 | **Colour laser** | Four toner cartridges | Colour documents and charts | Pricier to buy and refill; weak at photos |
 
 > ==Each brand names its ink-tank line differently:== Epson EcoTank, Canon MegaTank, HP Smart Tank and Brother INKvestment Tank. The newer Brother MFC-T models use bottles. Older Brother INKvestment models (the MFC-J series) still use high-capacity cartridges instead.
+
+---
+
+## III. Costs
+
