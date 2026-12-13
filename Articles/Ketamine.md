@@ -32,12 +32,5 @@ Study treatments included single doses of racemic ketamine 0.5 mg/kg, 1.0 mg/kg 
 
 We assessed cognition using orientation questions and Trail Making tests because changes in cognition (memory impairment and executive functioning) have been reported when ketamine is used recreationally at high doses (Strous et al., 2022). Before patients were discharged from the research clinic, 2 h after dosing, we assessed their level of orientation, and recorded blood pressure and heart rate to check these were ⩽120% of baseline, that they were able to walk unassisted, were feeling physically well and not significantly sedated or distressed. If we had any concerns, we kept them in the clinic and reassessed them. Blinded safety data were reviewed during the study by an independent Data Safety Monitoring Board.
 
-The two HADS subscales were the primary outcome measures. We used data from Zarate (2006) to calculate sample size (with 20 subjects, mean difference ketamine vs placebo = 46.4%, SD 20.3, alpha = 0.05, statistical power 100%). Post hoc statisti-
-cal power estimates were also obtained from the analysis of vari-
-ance (ANOVA) outputs. Summary statistics were calculated and
-reported for demographics, vital signs and rating scale data.
-Categorical variables were reported using counts and percent-
-ages. Repeated measures ANOVA was used to assess the effect of
-drug treatment on HADS depression and anxiety subscale scores.
-The frequency of AEs by treatment arm was analysed by chi-
-square tests.
+The two HADS subscales were the primary outcome measures. We used data from Zarate (2006) to calculate sample size (with 20 subjects, mean difference ketamine vs placebo = 46.4%, SD 20.3, alpha = 0.05, statistical power 100%). Post hoc statistical power estimates were also obtained from the analysis of variance (ANOVA) outputs. Summary statistics were calculated and reported for demographics, vital signs and rating scale data. Categorical variables were reported using counts and percentages. Repeated measures ANOVA was used to assess the effect of drug treatment on HADS depression and anxiety subscale scores. The frequency of AEs by treatment arm was analysed by chisquare tests.
+
