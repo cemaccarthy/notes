@@ -42,9 +42,9 @@
 ### 3. Excessive devotion to work and productivity
 *Work comes before leisure and friendships, when it isn't driven by financial need.*
 
-- **Rating (0–3):**
-- **Do I relate?** Yes / No / Unsure
-- **How it shows up for me:**
+- **Rating (0–3):** ==1.5==
+- **Do I relate?** ==<red>Yes== / No / Unsure
+- **How it shows up for me:** `I prefer to do less leisurely focused activities, and more so focus on studying for univseristy the best I can, despite my innability to `
 - **Example(s):**
 - **Impact on my life:**
 
