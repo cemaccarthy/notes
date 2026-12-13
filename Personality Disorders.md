@@ -35,7 +35,7 @@
 
 - **Rating (0–3):** `3`
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:**
+- **How it shows up for me:** `my musical prog`
 - **Example(s):**
 - **Impact on my life:**
 
