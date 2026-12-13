@@ -45,7 +45,7 @@ Ink tanks cost more upfront but print black pages for well under 1¢. Mono laser
 | **Brother HL-L3280CDW** (colour laser)            | Largest toners                       | About 3¢ | About 14¢ |
 | **Canon TS9120** (cartridge inkjet, for contrast) | High-yield cartridges                | 7.8¢     | 24.8¢     |
 
-> At 100 black pages a month (1,200 a year), that works out to roughly ==$6 a year on an ink tank==, ==$45 on a mono laser and $111 on a cartridge inkjet.
+> At 100 black pages a month (1,200 a year), that works out to roughly ==$6 a year on an ink tank==, ==$45 on a mono laser== and ==$111 on a cartridge inkjet==.
 
 **~Other costs to budget for:~**
 
