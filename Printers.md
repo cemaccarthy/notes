@@ -25,4 +25,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 
 | Type | How It Works | Best For | Main Weakness |
 --------------------------------------------------
-| **Cartridge Inkjet** |
+| **Cartridge Inkjet** | 
