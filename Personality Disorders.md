@@ -26,9 +26,9 @@
 
 - **Rating (0–3):** `3`
 - **Do I relate?** ==<red>Yes== / No / Unsure
-- **How it shows up for me:** `obsession behaviour revolving scheduling (to the point that the actual point of the things scheduled gets lost), order (I like things to be in a very particular order, they have to be my way). Creative work always gets left unfinished because I am never happy with the way it`
-- **Example(s):**
-- **Impact on my life:**
+- **How it shows up for me:** `obsession behaviour revolving scheduling (to the point that the actual point of the things scheduled gets lost), order (I like things to be in a very particular order, they have to be my way). Creative work always gets left unfinished because I am never happy with the way it's progressing, or I feel I can't add on to it anymore because nothing can match what I've already done.`
+- **Example(s):** `My music (always get's left unfinished), my studies (get's delayed because I want a "perfect start", or I have to study in a "perfect" manner)`. 
+- **Impact on my life:** `I very rarely am able to`
 
 ### 2. Perfectionism that interferes with finishing tasks
 *Strict standards that get in the way of completing things.*
