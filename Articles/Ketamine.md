@@ -34,6 +34,8 @@ We assessed cognition using orientation questions and Trail Making tests because
 
 The two HADS subscales were the primary outcome measures. We used data from Zarate (2006) to calculate sample size (with 20 subjects, mean difference ketamine vs placebo = 46.4%, SD 20.3, alpha = 0.05, statistical power 100%). Post hoc statistical power estimates were also obtained from the analysis of variance (ANOVA) outputs. Summary statistics were calculated and reported for demographics, vital signs and rating scale data. Categorical variables were reported using counts and percentages. Repeated measures ANOVA was used to assess the effect of drug treatment on HADS depression and anxiety subscale scores. The frequency of AEs by treatment arm was analysed by chisquare tests.
 
+---
+
 ## Results
 
 We screened 50 patients and enrolled 29 in the study. Of the 29 patients enrolled, 25 completed the study. One patient was withdrawn because of a COVID-19 infection, one patient had untreated hypertension and was withdrawn on safety grounds, and two patients were withdrawn as they no longer met entry criteria. The patients who entered the study comprised 12 females and 13 males. The mean age of patients was 32 years (range 19–54 years). All subjects met DSM-5 criteria for major depressive disorder, which was treatment resistant. The mean (SD) number of failed antidepressants prior to enrolment was 3.5 (1.6), and 6/25 subjects had failed various augmentation strategies. The mean (SD) duration of the current depressive episode was 10.2 (9.6) years (range 1–37 years). No patient had trialled electrocon- vulsive therapy during their current depressive episode. There was significant co-morbidity, with 11 patients having generalized anxiety disorder, 8 with social anxiety disorder, 11 with PTSD, 3 with agoraphobia and 1 with obsessive-compulsive disorder.
@@ -44,3 +46,7 @@ Mean (SD) pre-dose MADRS scores were 23.0 (7.3), 24.3 (7.6) and 22.0 (6.5) for t
 > Figure 1. Effect of fentanyl and ketamine doses on the mean (SEM) HADS-depression: (a) and HADS-anxiety scores and (b) in patients with TRD. HADS: Hospital Anxiety and Depression Scale; TRD: treatment-resistant depression.
 
 Post hoc statistical power estimates from the ANOVA were 77.7% for treatment, 100% for time and 81.4% for the treatment by-time interaction. The reduction in HADS-anxiety scores was also greater for both ketamine doses compared with the fentanyl treatment arm, with similar response profiles for both ketamine dose arms (Figure 1(b)). Repeated measures ANOVA showed statistically significant effects of time (F(5,120) = 41.7, p < 0.001), treatment (F(2,48) = 10.1, p < 0.001) and a treatment by time interaction (F(10,239) = 2.1, p = 0.024). Post hoc statistical power estimates from the ANOVA were 96.7% for treatment, 100% for time and 57.8% for the treatment by time interaction. Overall, 14/25 patients (56%) were responders (⩾50% reduction at 24 h compared with baseline) for either ketamine dose for the HADS-depression scale, and 18/25 (72%) were responders for the HADS-anxiety scale. After fentanyl, only 1/25 (HADS- depression) and 3/25 (HADS-anxiety) were responders.
+
+---
+
+## Safety and tolerbility 
