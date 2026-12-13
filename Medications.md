@@ -1,5 +1,7 @@
 # Current Medications (December 2026)
 
-| Medication | Dose | Delivery Type | Instructions | Time Taken |
------------------------------------------------------------------
-| Escitalopram | 20 mg | Tablet | PO
+| Medication | Dose | Delivery Type | Instructions | Time Taken (24:00) |
+-------------------------------------------------------------------------
+| Escitalopram | 20 mg | Tablet | PO QAM | 08:00 |
+| Aripiprazole | 4 mg | Tablet | PO QAM | 08:00 |
+| Pregabalin | 150 mg × 2 (300 mg total) | Capsule | PO BID | 08:00/20:00
