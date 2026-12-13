@@ -30,7 +30,7 @@ Write your score on the line after each statement. Go with your first honest rea
 4. I re-read, re-check or redo things to make sure no detail was missed. ==<blue>3==
 5. When plans change unexpectedly, I find it hard to adjust. ==<blue>5==
 
-**Section A total (5–25):** ==🟢21== / 25
+**Section A total (5–25):** ==<green>21== / 25
 
 ## Section B: Perfectionism
 
@@ -40,7 +40,7 @@ Write your score on the line after each statement. Go with your first honest rea
 9. I find it hard to call a task "done." ==<blue>4==
 10. I'd rather not start something than do it less than perfectly. ==<blue>5==
 
-**Section B total (5–25):** ==🟢22== / 25
+**Section B total (5–25):** ==<green>22== / 25
 
 ## Section C: Devotion to work and productivity
 
@@ -50,7 +50,7 @@ Write your score on the line after each statement. Go with your first honest rea
 14. People close to me have said I work too much. ==<blue>2==
 15. I find it hard to relax unless I feel I've "earned" it. ==<blue>4==
 
-**Section C total (5–25):** ==🟢18== / 25
+**Section C total (5–25):** ==<green>18== / 25
 
 ## Section D: Strict morals and values
 
@@ -60,7 +60,7 @@ Write your score on the line after each statement. Go with your first honest rea
 19. I see most issues as clearly right or wrong, with little middle ground. ==<blue>4==
 20. I'm very hard on myself when I fall short of my own principles. ==<blue>3==
 
-**Section D total (5–25):** ==🟢19.5== / 25
+**Section D total (5–25):** ==<green>19.5== / 25
 
 ## Section E: Difficulty discarding things
 
@@ -70,7 +70,7 @@ Write your score on the line after each statement. Go with your first honest rea
 24. My home has items I've kept for years without ever using them. ==<blue>3==
 25. Others have commented on how much I keep. ==<blue>2==
 
-**Section E total (5–25):** ==🟢12== / 25
+**Section E total (5–25):** ==<green>12== / 25
 
 ## Section F: Reluctance to delegate
 
@@ -80,7 +80,7 @@ Write your score on the line after each statement. Go with your first honest rea
 29. I find teamwork hard unless things are done my way. ==<blue>5==
 30. I get frustrated when people suggest a different method from mine. ==<blue>5==
 
-**Section F total (5–25):** ==🟢25== / 25
+**Section F total (5–25):** ==<green>25== / 25
 
 ## Section G: Attitude toward spending
 
@@ -90,7 +90,7 @@ Write your score on the line after each statement. Go with your first honest rea
 34. Spending money on something just for enjoyment feels wasteful. ==<blue>4==
 35. I keep close track of small expenses and feel uneasy when money goes out. ==<blue>2==
 
-**Section G total (5–25):** ==🟢16== / 25
+**Section G total (5–25):** ==<green>16== / 25
 
 ## Section H: Rigidity and stubbornness
 
@@ -100,17 +100,17 @@ Write your score on the line after each statement. Go with your first honest rea
 39. I'm uncomfortable expressing affection or emotions openly. ==<blue>5==
 40. I need to feel in control of the situations around me. ==<blue>5==
 
-**Section H total (5–25):** ==🟢20== / 25
+**Section H total (5–25):** ==<green>20== / 25
 
 ## Section I: Impact and history
 
 41. These patterns cause tension in my close relationships. ==<blue>4==
 42. These patterns affect my work performance or how I get along with coworkers. ==<blue>5==
 43. These patterns cause me stress or distress. ==<blue>5==
-44. These patterns have been present since my teens or early adulthood. ==🔵5==
-45. These patterns show up across many areas of my life, not just one. ==🔵5==
+44. These patterns have been present since my teens or early adulthood. ==<blue>5==
+45. These patterns show up across many areas of my life, not just one. ==<blue>5==
 
-**Section I total (5–25):** ==🟢24== / 25
+**Section I total (5–25):** ==<green>24== / 25
 
 ---
 
@@ -122,7 +122,7 @@ Add all nine section totals.
 
 | Section | A   | B   | C   | D    | E   | F   | G   | H   | I   | **Total**    |
 |---------|-----|-----|-----|------|-----|-----|-----|-----|-----|--------------|
-| Score   | 21  | 22  | 18  | 19.5 | 12  | 25  | 16  | 20  | 25  |  ==🟡178.5==  |
+| Score   | 21  | 22  | 18  | 19.5 | 12  | 25  | 16  | 20  | 25  |  ==178.5==  |
 
 | Total (45–225) | What it may suggest |
 |---|---|
@@ -135,9 +135,8 @@ Add all nine section totals.
 
 Sections A–H loosely match the eight traits clinicians look at for OCPD. A clinical diagnosis requires at least four of them to be present in a lasting, pervasive way.
 
-Count how many of **Sections A–H** scored **18 or higher**:  ==🔵7== / 8
+Count how many of **Sections A–H** scored **18 or higher**:  ==<blue>7== / 8
 
 ### 3. Impact (Section I)
 
 Personality traits only become a disorder when they are long-standing and cause real problems or distress. A **Section I score of 18 or higher** suggests the patterns are significantly affecting your life.
-
