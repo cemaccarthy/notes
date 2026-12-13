@@ -11,9 +11,6 @@
 | Dextroamphetamine IR | 20 mg | Instant-Release Tablet | PO QPM | 16:00 |
 | Clonazepam | 1 mg | Tablet | PO PRN | N/A |
 
-## Potential Changes
-
-> 1. Aripiprazole: ==4 mg -> 5 mg==
-> 2. Pregabalin: ==300 mg -> 450 mg==
-> 3. Dextroamphetamine ER: ==30 mg -> 40 mg==
-> > - 30 mg -> 40 mg requires **cutting atomoxetine 50 mg** from the regimen
+## Current Medications
+| ==<blue>Medication== | ===<blue>Total Dose== | ==<blue>Therapeutic Class== | ==<blue>Pharmacological Class== | ==<blue>Mechanism== |
+---------------------------
