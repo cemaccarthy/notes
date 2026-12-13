@@ -26,3 +26,6 @@ A Companion to "A Brief Guide to the Typset *~Typst~*"
 
 > The design goal is that the content of the document stays clean markup, and all the styling sits at the top or in a template.
 
+---
+
+## I. 
