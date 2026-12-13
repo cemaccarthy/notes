@@ -36,13 +36,13 @@ Markup syntax is lightweight, and most of it is close to Markdown. The rules bel
 
 -<arrow> **Emphasis:** `*bold*` and `_italic_` are shortcuts for `#strong[...]` and `#emph[...]`. They cannot start or end in the middle of a word. For partial-word emphasis, call the function: `un#emph[believ]able`.
 
--<arrow> **Headings:** The number of `=` signs sets the heading level. The space after them is required. Headings are only numbered if you turn numbering on with `#set heading(numbering: ...)`. You need numbering on before you can reference a heading with @.
+-<arrow> **Headings:** The number of `=` signs sets the heading level. The space after them is required. Headings are only numbered if you turn numbering on with `#set heading(numbering: ...)`. You need numbering on before you can reference a heading with `@`.
 
-Lists. Lines that start with - make bullet lists, lines that start with + make numbered lists, and lines that start with / Term: make term lists. To nest a list, indent its items further than the parent item. An item continues for as long as the following lines are indented to match it, so one item can hold several paragraphs. A numbered list counts up automatically. You can start it at a specific number by writing 5. explicitly.
+-<arrow> **Lists:** Lines that start with `-` make bullet lists, lines that start with `+` make numbered lists, and lines that start with `/ Term:` make term lists. To nest a list, indent its items further than the parent item. An item continues for as long as the following lines are indented to match it, so one item can hold several paragraphs. A numbered list counts up automatically. You can start it at a specific number by writing 5. explicitly.
 
-Raw text. Single backticks make inline code. Triple backticks with a language tag make a highlighted code block. Nothing inside raw text is interpreted, so it is also the safe way to show Typst syntax literally.
+-<arrow> **Raw text:** Single backticks make inline code. Triple backticks with a language tag make a highlighted code block. Nothing inside raw text is interpreted, so it is also the safe way to show Typst syntax literally.
 
-Labels and references. A label in angle brackets, such as <intro>, attaches to the element just before it. Writing @intro then makes a reference that Typst resolves to "Section 1", "Figure 2", and so on. The text depends on the kind of element. The same @ syntax produces a citation when the key matches a bibliography entry instead of a label. Note that there is no space after @. The guide's @ label entry should read @label.
+-<arrow> **Labels and references:** A label in angle brackets, such as `<intro>`, attaches to the element just before it. Writing `@intro` then makes a reference that Typst resolves to "Section 1", "Figure 2", and so on. The text depends on the kind of element. The same @ syntax produces a citation when the key matches a bibliography entry instead of a label. Note that there is no space after @. The guide's @ label entry should read @label.
 
 Typography. Typst converts -- and --- to en and em dashes, ... to an ellipsis, and straight quotes to smart quotes that follow the document language. ~ is a non-breaking space, for example in Fig.~3 or Dr.~Smith.
 
