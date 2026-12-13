@@ -6,4 +6,5 @@ A Companion to "A Brief Guide to the Typset *~Typst~*"
 
 ## Preliminaries
 
-The key idea in Typst is that a file switches between three modes. Most confusion comes from not knowing which mode you are in.
+The key idea in Typst is that ==**a file switches between three modes**==. Most confusion comes from not knowing which mode you are in.
+
