@@ -78,4 +78,60 @@ Equations are not numbered by default. Turn numbering on with `#set math.equatio
 
 ---
 
-## III. 
+## III. Scripting
+
+Typst has a full scripting language built in. You do not need it for simple documents, but it is what makes templates, generated tables, and reusable components possible.
+
+### ==<blue>Values & Types==
+
+Every value has a type. Typst is dynamically typed, so you never declare types, but they still matter:
+
+• str and content are different. "hello" is a string of characters. [hello] is formatted content that can contain emphasis, math, and so on. Many functions accept either. String methods such as .split() work only on strings, and you cannot generally turn content back into a string.
+• Lengths always need units. Absolute units are pt, mm, cm, and in. Note that the guide's im should be in. em is relative to the current font size. A bare 1 is an integer, not a length, so width: 1 is an error.
+• Ratios (50%) are relative to the available space. Fractions (1fr) share out whatever space is left over after fixed-size items, in proportion: 1fr and 2fr split the leftover space one-third and two-thirds.
+• Arrays and dictionaries both use parentheses. (1, 2) is an array, (a: 1) is a dictionary, and (:) is an empty dictionary. Because (x) is just a parenthesized x, a one-element array needs a trailing comma: (x,).
+• none means "nothing" and renders as nothing. auto means "let Typst decide", and many parameters default to it.
+
+Variables
+
+let binds a name, and the name is visible until the end of the enclosing block. In markup you write #let. Inside a code block you write just let. Variables are mutable within their scope (x += 1). A function, however, cannot change a variable defined outside it. For document-wide mutable values, use state (Section X).
+
+Functions
+
+You define a function with let name(params) = body. The body is a single expression, often a content block or a code block.
+
+• Positional parameters come first. Named parameters have defaults (greeting: "Hello") and are passed by name.
+• Trailing content blocks: when a call is followed directly by [...], that block becomes the last positional argument. This is why #rect(inset: 4pt)[text] works. Several blocks in a row each become an argument.
+• Anonymous functions use x => expr or (a, b) => expr. They are what you pass to map, filter, and show rules.
+• Argument sinks (..args) collect any number of arguments. args.pos() returns the positional ones, and args.named() returns the named ones.
+• .with() pre-fills arguments and returns a new function. It is mainly used with show rules and templates.
+
+Functions are pure. They cannot change anything outside themselves. They return a value, and that value is usually content to be placed in the document.
+
+Control flow
+
+if/else if/else, for, and while work as you would expect. The Typst-specific part is that they are expressions and they join their results. A for loop whose body produces content yields all of that content placed together, so a loop can generate a list of items or a set of table cells directly. In the same way, a code block yields every value its statements produce, joined together (content is concatenated, and none disappears). If a block produces values you did not intend to output, assign them to a variable instead.
+
+for can loop over arrays, the characters of a string, or the key–value pairs of a dictionary. You can destructure in the loop header: for (k, v) in dict.
+
+Operators
+
+Arithmetic, comparison, and logic look as you would expect. Typst uses the words and, or, and not, not && or !. in tests membership in arrays, dictionaries, and strings. + concatenates strings, arrays, and content. * repeats a string or array by an integer.
+
+Destructuring and spreading
+
+A let can unpack an array or a dictionary on its left side. .. in a pattern skips the middle ((first, .., last)) or collects the rest ((first, ..rest)). The same .. used in a function call spreads an array or dictionary into separate arguments. This is how you pass a computed list of cells to table.
+
+Methods and the standard library
+
+Values have methods called with a dot (arr.map(...), str.split(",")). Arrays and strings are immutable. Most methods return a new value, but push, insert, and remove change the variable in place. Maths functions live in the calc module (calc.max, calc.round, and so on). Use type(x) and repr(x) for debugging when a value does not look as you expect.
+
+Embedding code in markup
+
+In markup, # reaches as far as one "simple" expression: a name, a field access, a method call, or a function call with its brackets. Anything containing operators needs parentheses: write #(a + b), not #a + b (the second one inserts a followed by the text "+ b"). If you need a statement to end before ordinary text that follows it, finish it with ;.
+
+Modules
+
+• #import "file.typ": name brings in specific definitions. : * brings in everything. as alias keeps them in a namespace.
+• #include "file.typ" evaluates the file and inserts its rendered content at that point. Use it to split chapters into separate files.
+• Packages from Typst Universe are imported as @preview/name:version. Typst downloads them on first use and caches them. Always give an exact version, for reproducibility.
