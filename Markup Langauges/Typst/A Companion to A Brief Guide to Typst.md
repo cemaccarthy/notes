@@ -17,11 +17,11 @@ A Companion to "A Brief Guide to the Typset *~Typst~*"
 -<square> `[ ... ]` is a ==**content block**==. It switches into markup from code mode, and the result is a value of type content. This is how you pass formatted text to a function: `#text(red)[warning]`.
 -<square> `{ ... }` is a ==**code block**==. It runs statements and joins their results.
 
-The modes nest freely. Markup can contain # code, code can contain [markup], and that markup can contain $math$. If something does not render as you expected, find the innermost bracket around it to see which mode applies.
+> The modes nest freely. Markup can contain `#` code, code can contain [markup], and that markup can contain $math$. If something does not render as you expected, find the innermost bracket around it to see which mode applies.
 
-Styling is done with two kinds of rule, explained in Sections IV and V:
+**Styling is done with two kinds of rule, explained in Sections IV and V:**
 
-• set rules change an element's default parameters;
-• show rules replace or transform how an element is drawn.
+-<square> set rules change an element's default parameters;
+-<square> show rules replace or transform how an element is drawn.
 
-The design goal is that the content of the document stays clean markup, and all the styling sits at the top or in a template.
+**The design goal is that the content of the document stays clean markup, and all the styling sits at the top or in a template.**
