@@ -15,4 +15,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 -<dash> ==<blue>**Open supplies:**==
   -<chevron> Some printers use firmware to block third-party ink-cartridges or toners. Some manufacturers are more open to third-party printer accessories such as ink-cartridges or toners, while others firmly disallow the use of open supplies.
 -<dash> ==<blue>**Features you will use:**==
-  -
+  -<chevron> 
