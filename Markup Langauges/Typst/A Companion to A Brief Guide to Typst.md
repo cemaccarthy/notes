@@ -8,3 +8,6 @@ A Companion to "A Brief Guide to the Typset *~Typst~*"
 
 The key idea in Typst is that ==**a file switches between three modes**==. Most confusion comes from not knowing which mode you are in.
 
+-<square> Markup mode is the default. Text is just text, and light syntax such as ``*bold*` or `=` Heading formats it. A `.typ` file starts in this mode.
+-<square> Code mode is for logic. It starts with `#`, which tells Typst that the next expression is code. After that one expression ends (a function call, a variable, a field access), Typst goes back to markup. Inside a { ... } block, you stay in code mode for the whole block and do not need any more #.
+-<square> Math mode is for equations and lives between $ signs.
