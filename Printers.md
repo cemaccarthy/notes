@@ -7,4 +7,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 **~Qualities That Make Up a Good Printer~**
 
 - **Low running cost per page:**
-  -<arrow> 
+  -<arrow> Over the life of a printer, the total cost of all the ink or toner will almost certainly outweigh the cost of the printer when it was purchased brand new. 
