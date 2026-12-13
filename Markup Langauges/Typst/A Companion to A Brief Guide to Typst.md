@@ -50,3 +50,28 @@ Markup syntax is lightweight, and most of it is close to Markdown. The rules bel
 
 -<arrow> **Comments work as in C:** `//` comments out the rest of the line, and `/* */` comments out a span. They work in all three modes.
 
+## II. Math
+
+Inline versus display
+
+Typst decides whether an equation is inline or display from spaces alone. If the content touches both dollar signs ($x^2$), the equation is inline. If there is a space or a newline after the opening $ and before the closing $, it is a display (block) equation, centered on its own line. You do not need a separate environment.
+
+How math syntax is read
+
+Math mode is designed to look like the formula itself, but a few rules matter:
+
+• Single letters are variables. Multi-letter words are names. x is a variable. pi, alpha, and sum are symbols. A word Typst does not recognize, such as ab, is an error, because Typst looks it up as a name and finds nothing. Write a b (with a space) to multiply two variables.
+• Parentheses group. In x^(2n) and (a+b)/c, the parentheses delimit the argument and are removed when rendered. If you want visible parentheses, nest a second pair: ((a+b))/c.
+• / makes a fraction. It applies to the nearest operand on each side, so group with parentheses when the operand is more than one symbol.
+• Functions use call syntax without a #: sqrt(x), vec(1, 2), mat(...). Inside math function calls, commas separate arguments and semicolons separate rows (in mat and cases).
+• Quoted strings are upright text. Use them for words inside equations: "if", "otherwise", "max". For an operator that should behave like lim (limits placed underneath), define it with op(..., limits: #true).
+• Symbol modifiers use dots. arrow is a base symbol, arrow.r points right, and arrow.r.long is longer. This scheme covers hundreds of symbols, so you rarely need to look up an obscure name.
+• # gets you back to code. Write #x to insert the value of a Typst variable, or call any regular function.
+
+Multi-line equations
+
+Inside a display equation, \ ends a line and & marks an alignment point. Alignment points alternate between right-aligned and left-aligned columns. A single & placed just before each = lines the equals signs up, as in the guide's f(x) example.
+
+Numbering and referencing
+
+Equations are not numbered by default. Turn numbering on with #set math.equation(numbering: "(1)"), attach a label after the closing $, and reference it with @. A multi-line equation gets one number for the whole block.
