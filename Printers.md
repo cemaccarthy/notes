@@ -138,3 +138,10 @@ If you need colour, get the **Epson EcoTank ET-4850**, or the **Brother MFC-T780
 | **Brother HL-L2405W**           | Mono laser   | No     | No          | No              | Cheapest text printing      |
 | **Brother MFC-L2820DW**         | Mono laser   | No     | Yes         | Yes             | Text, scanning, low upkeep  |
 | **Brother HL-L3280CDW**         | Colour laser | Yes    | Yes         | No              | Text with occasional colour |
+
+---
+
+> ==purple**Tips for making any printer last:**
+> > • With an ink tank, print at least a page a week and top up before a tank runs dry.
+> > • Check refill prices in Canadian stores before buying; US prices are shown in this document.
+> > • Avoid installing firmware updates on HP printers if you plan to use third-party supplies.
