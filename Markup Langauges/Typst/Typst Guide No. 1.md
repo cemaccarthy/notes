@@ -2,3 +2,4 @@
 
 ## Structure of a `.typ` Document
 
+A typst document has the extension `.ty[]`
