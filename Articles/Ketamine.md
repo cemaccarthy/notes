@@ -66,3 +66,4 @@ The rapid-onset activity of ketamine on symptoms of anxiety and depression in pa
 
 >![IMG_1912](/assets/20261212-204416-4330ac.jpg)
 
+Although most published data on the use of ketamine in patients with TRD is via intravenous (IV) administration, IM dosing of ketamine was safe and well tolerated in the present study. Most published data using IM dosing has been from case reports or small case series (Andrade, 2017). Some advantages of IM administration compared with an IV infusion are the reduced staff time and equipment required compared with an IV infusion. The bioavailability of IM racemic ketamine appears to be very close to values after IV administration (92–93%; Glue et al., 2021). Although oral dosing of ketamine may eventually be the preferred route of administration, IM dosing may be a useful alternative route to consider.
