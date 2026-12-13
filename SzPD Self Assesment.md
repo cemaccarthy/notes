@@ -24,9 +24,9 @@ Write your score on the line after each statement. Go with your first honest rea
 
 ## Section A: Interest in close relationships
 
-1. I don't feel a real need or wish for close relationships. ==<blue>**4**==
-2. Being part of a family or close group doesn't mean much to me. ==<blue>**5**==
-3. When people try to get close to me, I feel indifferent rather than pleased. ==<blue>**3**==
+1. I don't feel a real need or wish for close relationships. ==<blue>** [4] **==
+2. Being part of a family or close group doesn't mean much to me. ==<blue>**[5]**==
+3. When people try to get close to me, I feel indifferent rather than pleased. ==<blue>**[3]**==
 4. I could go a long time without close contact with anyone and feel fine. ==<blue>**5**==
 5. Relationships feel more like an obligation than something I enjoy. ==<blue>**4**==
 
@@ -80,7 +80,7 @@ Write your score on the line after each statement. Go with your first honest rea
 29. Others' approval plays little role in my choices. ==<blue>**5**==
 30. I'm often unsure what reaction people expect from me when they compliment or criticize me. ==<blue>**4**==
 
-**Section F total (5–25):** 
+**Section F total (5–25):** ==<green>**20**== / 25
 
 ## Section G: Emotional expression
 
