@@ -34,21 +34,21 @@ Write your score on the line after each statement. Go with your first honest rea
 
 ## Section B: Preference for solitude
 
-6. Given the choice, I almost always pick activities I can do alone. ___
-7. I prefer jobs or roles that involve little interaction with others. ___
-8. I turn down social invitations because I'd simply rather be alone, not because I'm nervous. ___
-9. My free time is spent mostly by myself. ___
-10. Being around people, even ones I know well, feels unnecessary to me. ___
+6. Given the choice, I almost always pick activities I can do alone.  ==<blue>**4.5**==
+7. I prefer jobs or roles that involve little interaction with others.  ==<blue>**5**==
+8. I turn down social invitations because I'd simply rather be alone, not because I'm nervous. ==<blue>**4**==
+9. My free time is spent mostly by myself. ==<blue>**4**==
+10. Being around people, even ones I know well, feels unnecessary to me. ==<blue>**5**==
 
 **Section B total (5–25):** ___
 
 ## Section C: Interest in sexual or romantic intimacy
 
-11. I have little or no interest in sexual experiences with another person. ___
-12. Romantic relationships don't appeal to me. ___
-13. I don't understand why others put so much effort into dating or partnership. ___
-14. Physical closeness with others (hugging, touching) means little to me. ___
-15. Being single doesn't bother me and isn't something I'd want to change. ___
+11. I have little or no interest in sexual experiences with another person. ==<blue>**2**==
+12. Romantic relationships don't appeal to me. ==<blue>**2.5**==
+13. I don't understand why others put so much effort into dating or partnership. ==<blue>**2**==
+14. Physical closeness with others (hugging, touching) means little to me. ==<blue>**4**==
+15. Being single doesn't bother me and isn't something I'd want to change. ==<blue>****==
 
 **Section C total (5–25):** ___
 
