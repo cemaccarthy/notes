@@ -1,1 +1,2 @@
-# Best Printers: A Comparison 
+# A Guide for Choosing the Right Printer
+
