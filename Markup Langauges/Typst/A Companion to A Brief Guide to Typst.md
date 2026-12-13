@@ -92,13 +92,13 @@ Every value has a type. Typst is dynamically typed, so you never declare types, 
 -<chevron> Arrays and dictionaries both use parentheses. `(1, 2)` is an array, `(a: 1)` is a dictionary, and `(:)` is an empty dictionary. Because `(x)` is just a parenthesized `x`, a one-element array needs a trailing comma: `(x,)`.
 -<chevron> `none` means "nothing" and renders as nothing. `auto` means "let Typst decide", and many parameters default to it.
 
-**Variables**
+### ==<blue>Variables==
 
 -<chevron> `let` binds a name, and the name is visible until the end of the enclosing block. In markup you write `#let`. Inside a code block you write just `let`. Variables are mutable within their scope (`x += 1`). A function, however, cannot change a variable defined outside it. For document-wide mutable values, use state (Section X).
 
-Functions
+### ==<blue>Functions==
 
-You define a function with let name(params) = body. The body is a single expression, often a content block or a code block.
+You define a function with `let name(params) = body`. The body is a single expression, often a content block or a code block.
 
 • Positional parameters come first. Named parameters have defaults (greeting: "Hello") and are passed by name.
 • Trailing content blocks: when a call is followed directly by [...], that block becomes the last positional argument. This is why #rect(inset: 4pt)[text] works. Several blocks in a row each become an argument.
