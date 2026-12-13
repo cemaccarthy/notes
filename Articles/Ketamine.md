@@ -3,3 +3,8 @@
 > Journal of Psychopharmacology
 > 2024, Vol. 38(2) 162­ –167
 >© The Author(s) 2024
+
+---
+
+## Abstract
+
