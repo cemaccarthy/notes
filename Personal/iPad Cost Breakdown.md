@@ -10,4 +10,6 @@
   - **Storage:** 256 GB
   - **Display Size:** 11-inch
   - **Price (estimate):** ==$1,700 CAD== *(before tax)*
-2. ==<blue>==
+2. ==<blue>**Magic Keyboard for iPad Pro 11-Inch**==
+  - **Price (estimate):** ==$400 Cad== *(before tax)*
+  - 
