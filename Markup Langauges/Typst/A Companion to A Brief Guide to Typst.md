@@ -94,7 +94,7 @@ Every value has a type. Typst is dynamically typed, so you never declare types, 
 
 **Variables**
 
--<chevron> let binds a name, and the name is visible until the end of the enclosing block. In markup you write #let. Inside a code block you write just let. Variables are mutable within their scope (x += 1). A function, however, cannot change a variable defined outside it. For document-wide mutable values, use state (Section X).
+-<chevron> `let` binds a name, and the name is visible until the end of the enclosing block. In markup you write #let. Inside a code block you write just let. Variables are mutable within their scope (x += 1). A function, however, cannot change a variable defined outside it. For document-wide mutable values, use state (Section X).
 
 Functions
 
