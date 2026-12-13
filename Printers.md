@@ -126,20 +126,15 @@ All three laser printers are Brother models and share TN830-family toner (mono) 
 ## VI. Recommendations
 If you need colour, get the **Epson EcoTank ET-4850**, or the **Brother MFC-T780DW** if you want the 3-year warranty. If you print mostly text, especially infrequently, get the **Brother MFC-L2820DW**. It has the lowest risk of clogs and the least upkeep.
 
-| Printer | Type | Colour | Auto Duplex | Document Feeder | Best For |
+| Printer                         | Type              | Colour | Auto Duplex | Document Feeder | Best For |
 ----------------------------------------------------------------------
-| **Epson ET-2800** / **ET-2980** | Ink tank | Yes | No | No | Tight budget |
-| **Epson ET-4850** | Ink tank |Yes | Yes | Yes (30 sheets) | All-round home office |
-| **Canon PIXMA G3270** | Ink tank | Yes | No | No | Value, occasional photos |
-| **Canon MAXIFY GX4020** | Ink tank | Yes | Yes |Yes |Heavy colour documents |
-| **Brother MFC-T780DW** | Ink tank | Yes | Yes | Yes | Long warranty |
-| **HP Smart Tank 7602** | Ink tank | Yes | Yes | Yes | HP app users |
-| **Epson ET-8550** | Ink tank (6 inks) | Yes | Yes | No | Photos and crafts |
-| **Brother HL-L2405W** | Mono laser | No | No (HL-L2460DW: yes) | No | Cheapest text printing |
-| **Brother MFC-L2820DW** | Mono laser | No | Yes | Yes | Text, scanning, low upkeep
-| **Brother HL-L3280CDW** |
-Colour laser
-Yes
-Yes
-No
-Text with occasional colour
+| **Epson ET-2800** / **ET-2980** | Ink tank          | Yes    | No | No | Tight budget |
+| **Epson ET-4850**               | Ink tank          | Yes    | Yes | Yes (30 sheets) | All-round home office |
+| **Canon PIXMA G3270**           | Ink tank          | Yes    | No | No | Value, occasional photos |
+| **Canon MAXIFY GX4020**         | Ink tank          | Yes | Yes |Yes |Heavy colour documents |
+| **Brother MFC-T780DW**          | Ink tank          | Yes | Yes | Yes | Long warranty |
+| **HP Smart Tank 7602**          | Ink tank          | Yes | Yes | Yes | HP app users |
+| **Epson ET-8550**               | Ink tank  | Yes | Yes | No | Photos and crafts |
+| **Brother HL-L2405W**           | Mono laser        | No  | No (HL-L2460DW: yes) | No | Cheapest text printing |
+| **Brother MFC-L2820DW**         | Mono laser        | No  | Yes | Yes | Text, scanning, low upkeep |
+| **Brother HL-L3280CDW**         | Colour laser      |Yes  | Yes |No | Text with occasional colour |
