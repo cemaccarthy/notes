@@ -4,3 +4,6 @@
 
 A good printer is one that simply does what you ask it to; it prints when it is needed, costs just cents per page, and will last for years. Restricting the range leaves us with the options of an ink-tank printer for coloured texts, and a laser printer for monochromatic texts. 
 
+**Qualities That Make Up a Good Printer**
+
+- 
