@@ -141,7 +141,7 @@ If you need colour, get the **Epson EcoTank ET-4850**, or the **Brother MFC-T780
 
 ---
 
-> ==purple**Tips for making any printer last:**
-> > • With an ink tank, print at least a page a week and top up before a tank runs dry.
-> > • Check refill prices in Canadian stores before buying; US prices are shown in this document.
-> > • Avoid installing firmware updates on HP printers if you plan to use third-party supplies.
+> ==<purple>**Tips for making any printer last:**==
+> > -<chevron> With an ink tank, print at least a page a week and top up before a tank runs dry.
+> > -<chevron> Check refill prices in Canadian stores before buying; US prices are shown in this document.
+> > -<chevron> Avoid installing firmware updates on HP printers if you plan to use third-party supplies.
