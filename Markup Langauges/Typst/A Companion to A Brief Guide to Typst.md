@@ -68,9 +68,9 @@ Math mode is designed to look like the formula itself, but a few rules matter:
 -<chevron> Symbol modifiers use dots. `arrow` is a base symbol, `arrow.r` points right, and `arrow.r.long` is longer. This scheme covers hundreds of symbols, so you rarely need to look up an obscure name.
 -<chevron> `#` gets you back to code. Write `#x `to insert the value of a Typst variable, or call any regular function.
 
-Multi-line equations
+**Multi-line equations**
 
-Inside a display equation, \ ends a line and & marks an alignment point. Alignment points alternate between right-aligned and left-aligned columns. A single & placed just before each = lines the equals signs up, as in the guide's f(x) example.
+Inside a display equation, `\` ends a line and & marks an alignment point. Alignment points alternate between right-aligned and left-aligned columns. A single `&` placed just before each `=` lines the equals signs up, as in the guide's `f(x)` example.
 
 Numbering and referencing
 
