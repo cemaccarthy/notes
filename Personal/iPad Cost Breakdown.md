@@ -8,4 +8,5 @@
 
 1. ==<blue>**iPad Pro M6 (2027)**==
   - **Storage:** 256 GB
+  - **Display Size:** 11-inch
   - ****
