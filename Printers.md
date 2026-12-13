@@ -13,4 +13,4 @@ A good printer is one that simply does what you ask it to; it prints when it is 
 -<dash> ==<blue>**Tolerance for idle time:**==
   -<chevron> Ink-jet printers could clog if left unused for weeks. Laser printers use a toner powder, and never dries out. 
 -<dash> ==<blue>**Open supplies:**==
-  -<chevron> 
+  -<chevron> Some printers use firmware to block third-party ink-cartridges or toners
