@@ -3,8 +3,10 @@
 > **Updated:** December 13<sup>th</sup>, 2026
 
 **Conditions Diagnosed:**
--<square> ==<blue>Psychiatric==
-  1. Major-Depressive Disorder (MDD)
-  2. Generalized Anxiety Disorder (GAD)
-  3. Social Anxiety Disorder (SAD)
-  4. 
+-<dash> ==<blue>Psychiatric==
+  -<chevron> Major-Depressive Disorder (MDD)
+  -<chevron> Generalized Anxiety Disorder (GAD)
+  -<chevron> Social Anxiety Disorder (SAD)
+  -<chevron> Attention-Deficit/Hyperactivity Disorder (ADHD)
+-<dash> ==<blue>Non-Psychiatric==
+  -<chevron> Androgenic 
