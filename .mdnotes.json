@@ -24,6 +24,7 @@
   "Markup Langauges/Typst/Syntax Trees in Typst A Guide.md": -34,
   "Markup Langauges/Typst/Typst Guide No. 1.md": -35,
   "Medications.md": -33,
+  "My Medications.md": -42,
   "OCPD Traits Self-Reflection Quiz.md": -38,
   "PTSD Trauma Response Article.md": -3,
   "Personal/Personality Disorders.md": -27,
@@ -31,7 +32,6 @@
   "Personality Disorders Flashcards.md": -17,
   "Printers.md": -39,
   "SzPD Self Assesment.md": -41,
-  "Test.md": -42,
   "Testing Note.md": -10,
   "Typst Walkthrough No. 1 2.md": -26,
   "Typst Walkthrough No. 1.md": -25,
@@ -124,6 +124,10 @@
    1797142753,
    1797158591
   ],
+  "My Medications.md": [
+   1797208171,
+   1797208254
+  ],
   "OCPD Traits Self-Reflection Quiz.md": [
    1797186097,
    1797195800
@@ -151,10 +155,6 @@
   "SzPD Self Assesment.md": [
    1797195883,
    1797200292
-  ],
-  "Test.md": [
-   1797206384,
-   1797206415
   ],
   "Testing Note.md": [
    1796281135,
