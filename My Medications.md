@@ -9,4 +9,4 @@
   -<chevron> Social Anxiety Disorder (SAD)
   -<chevron> Attention-Deficit/Hyperactivity Disorder (ADHD)
 -<dash> ==<blue>Non-Psychiatric==
-  -<chevron> Androgenic Allopecia (Male Pattern Baldness) 
+  -<chevron> Androgenic Alopecia (Male Pattern Baldness) 
