@@ -55,7 +55,7 @@
   ],
   "App Ideas/Controlled Substance Inc Ideas.md": [
    1797240493,
-   1797240529
+   1797240542
   ],
   "App Ideas/What to do in Pickup.md": [
    1796037153,
@@ -200,6 +200,9 @@
  "spelling": {
   "showAll": true,
   "ignore": {
+   "App Ideas/Controlled Substance Inc Ideas.md": [
+    "cetirizine"
+   ],
    "Printers.md": [
     "adf",
     "inkvestment",
