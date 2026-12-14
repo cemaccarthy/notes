@@ -16,4 +16,6 @@
 
 ## II. Overview of Current Medication Regimen
 
-|
+| Med | Dose | Total Dose per day | Route | Time(s) | Indication |
+------------------------------------------------------------------
+| ****
