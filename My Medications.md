@@ -4,11 +4,10 @@
 
 ## I. Psychiatric Conditions Diagnosed:
 
--<dash> ==<blue>Psychiatric==
-  -<chevron> Major-Depressive Disorder (MDD)
-  -<chevron> Generalized Anxiety Disorder (GAD)
-  -<chevron> Social Anxiety Disorder (SAD)
-  -<chevron> Attention-Deficit/Hyperactivity Disorder (ADHD)
+-<chevron> Major-Depressive Disorder (MDD)
+-<chevron> Generalized Anxiety Disorder (GAD)
+-<chevron> Social Anxiety Disorder (SAD)
+-<chevron> Attention-Deficit/Hyperactivity Disorder (ADHD)
 
 
 ---
@@ -24,3 +23,6 @@
 | **Propranolol** | 40 mg (20 mg × 2) | PO | 08:00/14:00 | GAD |
 | **Dextroamphetamine Extended-Release** | 30 mg | PO | 08:00 | ADHD |
 | **Dextroamphetamine Instant-Release** | 20 mg | PO | 16:00 | ADHD |
+| **Clonazepam** | 1 mg | PO | PRN | GAD |
+| **Finasteride** | 1.25 mg | PO | 08:00 | Hair Loss |
+| **Tretinoin** |
