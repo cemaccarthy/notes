@@ -2,7 +2,7 @@
 
 > **Updated:** December 13<sup>th</sup>, 2026
 
-## Conditions Diagnosed:
+## I. Conditions Diagnosed:
 
 -<dash> ==<blue>Psychiatric==
   -<chevron> Major-Depressive Disorder (MDD)
@@ -12,4 +12,8 @@
 -<dash> ==<blue>Non-Psychiatric==
   -<chevron> Androgenic Alopecia (Male Pattern Baldness) 
 
+---
 
+## II. Overview of Current Medication Regimen
+
+|
