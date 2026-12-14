@@ -2,7 +2,8 @@
 
 > **Updated:** December 13<sup>th</sup>, 2026
 
-**Conditions Diagnosed:**
+## Conditions Diagnosed:
+
 -<dash> ==<blue>Psychiatric==
   -<chevron> Major-Depressive Disorder (MDD)
   -<chevron> Generalized Anxiety Disorder (GAD)
