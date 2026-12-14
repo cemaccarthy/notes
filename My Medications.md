@@ -25,4 +25,7 @@
 | **Dextroamphetamine Instant-Release** | 20 mg | PO | 16:00 | ADHD |
 | **Clonazepam** | 1 mg | PO | PRN | GAD |
 | **Finasteride** | 1.25 mg | PO | 08:00 | Hair Loss |
-| **Tretinoin** | N/A
+| **Tretinoin** | 0.05% cream | Topical | 22:00 | Skin Health |
+
+---
+
