@@ -20,4 +20,6 @@
 ------------------------------------------------------------------
 | **Escitalopram** | 20 mg | PO | 08:00 | MDD, GAD, SAD |
 | **Aripiprazole** | 4 mg | PO | 08:00 | MDD (adjunct) |
-| **Atomoxetine** | 50 mg | PO | 08:00 | MDD (adj)
+| **Atomoxetine** | 50 mg | PO | 08:00 | MDD (adjunct) |
+| **Pregabalin** | 300 mg (150 mg × 2) | PO | 8:00/20:00 | GAD |
+| **Propranolol** | 40 mg (20 mg × 2) | PO | 08:00/14:00 | GAD |
