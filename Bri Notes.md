@@ -46,6 +46,6 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
   #place(top + left, dx: 9.75cm, dy: -0.27cm,
     text(11pt, weight: "bold")[G])
 
-  #ring(2.05cm, 0.605cm)
+  #ring(2.085cm, 0.605cm)
 ]
 ```
