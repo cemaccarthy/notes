@@ -204,4 +204,5 @@ A `coordinate` is a position on the canvas on which the picture is drawn. They t
 
 1. `x: number`: the number of units in the `x` direction.
 2. `y: number`: the number of units in the `y` direction.
-3. `z: number`: 
+3. `z: number`: The number of units in the `z` direction.
+
