@@ -14,4 +14,4 @@ I. ~Types of Non-Harmonic Tones~
 
 The majority of non-harmonic tones are found in music containing scalar passages or other step-wise movement. The non-harmonic tones may be diatonic, chromatic, or some combination of the two.
 
-Non-harmonic tones can be divided into two groups: *passing tones*, and **
+Non-harmonic tones can be divided into two groups: *passing tones*, and *neigh*
