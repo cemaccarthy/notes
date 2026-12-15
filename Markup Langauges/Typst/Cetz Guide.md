@@ -194,4 +194,4 @@ You can also specify styling for each type of element. ==Note that dictionary va
 })
 ```
 
-### ==<blue>Coödinate Systems==
+### ==<blue>Cordinate Systems==
