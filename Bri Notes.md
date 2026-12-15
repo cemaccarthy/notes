@@ -6,4 +6,4 @@
 
 ## Structure of This Document
 
--<circle> I. 
+I. Types of Non-Harmonic Tones
