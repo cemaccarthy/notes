@@ -2,3 +2,6 @@
 
 > **Non-harmonic tones** are essential for ~good melodic design~, and for ~maintaining balance between consonance & dissonance~. 
 
+---
+
+## Contents 
