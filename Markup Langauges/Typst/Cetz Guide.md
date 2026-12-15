@@ -227,6 +227,13 @@ The implicit form can be given as an array of two or three numbers, as in `(x, y
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
-  ...
+  line((0,0), (x: 1))
+  line((0,0), (y: 1))
+  line((0,0), (z: 1))
+
+  // Implicit form
+  line((2, 0), (3, 0))
+  line((2, 0), (2, 1, 0))
+  line((2, 0), (2, 0, 1))
 })
 ```
