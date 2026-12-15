@@ -18,3 +18,4 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 
 ==<blue>~**Passing Tones**~==
 
+A passing tone connects two different 
