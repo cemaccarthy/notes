@@ -193,3 +193,4 @@ You can also specify styling for each type of element. ==Note that dictionary va
   rect((4, 0), (5, 1), stroke: (thickness: 1pt))
 })
 ```
+
