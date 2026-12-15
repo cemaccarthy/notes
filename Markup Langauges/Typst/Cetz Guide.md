@@ -177,10 +177,19 @@ You can also specify styling for each type of element. ==Note that dictionary va
 })
 ```
 
-```cetz
+```typst
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
-  ...
+    set-style(
+    // Global fill and stroke
+    fill: green,
+    stroke: (thickness: 5pt),
+    // Stroke and fill for only rectangles
+    rect: (stroke: (dash: "dashed"), fill: blue),
+  )
+  rect((0,0), (1,1))
+  circle((2.5, 0.5))
+  rect((4, 0), (5, 1), stroke: (thickness: 1pt))
 })
 ```
