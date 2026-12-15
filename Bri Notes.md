@@ -35,9 +35,9 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
       (notes: "g4:e - d4 r:q r:h"),
     ),
   )
-  #place(top + left, dx: 1.2cm, dy: -0.1cm,
+  #place(top + left, dx: 1.25cm, dy: -0.25cm,
     text(11pt, weight: "bold")[Am])
-  #place(top + left, dx: 7cm, dy: -0.4cm,
+  #place(top + left, dx: 5.9cm, dy: -0.25cm,
     text(11pt, weight: "bold")[F])
 ]
 ```
