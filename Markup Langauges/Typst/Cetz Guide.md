@@ -78,6 +78,20 @@ You can style draw elements by passing the relevant named arguments to their dra
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
+  // Draws a red circle with a blue border
+  circle((0, 0), fill: red, stroke: blue)
 
+  // Draws a green line
+  line((0, 0), (1, 1), stroke: green)
 })
 ```
+
+```typst
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  circle((0, 0), fill: red, stroke: blue)
+  line((0, 0), (1, 1), stroke: green)
+})
+```
+
