@@ -30,7 +30,8 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
     time: "4/4",
     bars: (
       (notes: "a4:e - b4 - c5 - d5 e5 - d5 - c5 - b4"),
-      (notes: "a4:q. g4:e"),
+      (notes: "a4:q. g4:e f4 - g4 - a4 - f4"),
+      (notes: ""),
     ),
   )
   #place(top + left, dx: 1.8cm, dy: -0.4cm,
