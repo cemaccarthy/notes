@@ -37,3 +37,5 @@
 ### ==<blue>Custom Types==
 
 Many CeTZ functions ~expect data in certain formats~ which we will call ==types==. *Note that these are actually made up of Typst primitives.*
+
+-<square> `coordinate`: any
