@@ -12,3 +12,4 @@ I. ~Types of Non-Harmonic Tones~
 
 ## Types of Non-Harmonic Tones
 
+The majority of non-harmonic tones
