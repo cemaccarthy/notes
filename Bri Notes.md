@@ -25,6 +25,10 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 ```typst
 #import "@preview/typed-scores:0.7.0": *
 
+#let ring(x, y, r: 0.18cm) = place(top + left,
+  dx: x - r, dy: y - r,
+  circle(radius: r, stroke: 0.8pt + red))
+
 #box[
   #score(
     scale: 0.6,
