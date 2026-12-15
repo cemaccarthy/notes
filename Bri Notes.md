@@ -32,7 +32,7 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
   bars: (
     (notes: "a4:e - b4 - c5 - d5 e5 - d5  -c5 - b4"),
     (notes: "a4:q. g4:e f - g - a - f"),
-    (notes: "g4:e - d4 "),
+    (notes: "g4:e - d4 r:q r:h"),
   ),
 )
 ```
