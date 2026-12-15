@@ -158,4 +158,4 @@ When using a dictionary for a style, it is important to note that they update ea
 })
 ```
 
-You can also specify styling for each type of element. Note that dictionary values will still update with its global value, the full hierarchy is function > element type > global. When the value of a style is auto, it will become exactly its parent style.
+You can also specify styling for each type of element. ==Note that dictionary values will still update with its global value==, the full hierarchy is `function > element type > global`. When the value of a style is `auto`, it will become exactly its parent style.
