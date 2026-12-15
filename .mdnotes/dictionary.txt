@@ -2,6 +2,7 @@ ADHD
 Alopecia
 Aripiprazole
 Atomoxetine
+Cetz
 Clonazepam
 Dextroamphetamine
 Escitalopram
@@ -12,3 +13,4 @@ MDD
 Pregabalin
 PRN
 Tretinoin
+Typst
