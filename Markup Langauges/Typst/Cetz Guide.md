@@ -95,3 +95,4 @@ You can style draw elements by passing the relevant named arguments to their dra
 })
 ```
 
+Instead of having to specify the same styling for each time you want to draw an element, you can use the set-style function to change the style for all elements after it, like a Typst set rule. You can still pass styling to a draw function to override what has been set with set-style. You can also use the fill and stroke functions as a shorthand to set the fill and stroke respectively.
