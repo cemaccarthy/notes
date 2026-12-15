@@ -45,5 +45,7 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
     text(11pt, weight: "bold")[D7])
   #place(top + left, dx: 9.75cm, dy: -0.27cm,
     text(11pt, weight: "bold")[G])
+
+  #ring(1.45cm, 0.75cm)
 ]
 ```
