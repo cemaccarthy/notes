@@ -24,5 +24,5 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 
 ```typst
 #import "@preview/scoryst:0.2.0": score, pages, convert, music-blocks
-#score("X:1")
+#score("X:1\m")
 ```
