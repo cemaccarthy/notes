@@ -6,4 +6,9 @@
 
 ## Structure of This Document
 
-I. Types of Non-Harmonic Tones
+I. ~Types of Non-Harmonic Tones~
+
+---
+
+## Types of Non-Harmonic Tones
+
