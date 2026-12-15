@@ -181,8 +181,7 @@ You can also specify styling for each type of element. ==Note that dictionary va
 #cetz.canvas({
   set-style(
     fill: green,
-    stroke: (thickness: 5pt),
-    rect: (stroke: (dash: "dashed"), fill: blue),
+    stroke: (thickness: 5pt),d     rect: (stroke: (dash: "dashed"), fill: blue),
   )
   rect((0,0), (1,1))
   circle((2.5, 0.5))
