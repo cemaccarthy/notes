@@ -6,4 +6,5 @@
 
 - **Zonnic Nicotine Pouches**
   -<circle> one container of Zonnic nicotine pouches costs roughly ~$18.00 Cad~
-    -<disk> each container contains 25 nicotine pouches
+    -<disc> each container contains 25 nicotine pouches
+    -<disc> 
