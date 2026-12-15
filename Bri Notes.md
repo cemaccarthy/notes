@@ -16,4 +16,5 @@ The majority of non-harmonic tones are found in music containing scalar passages
 
 Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbour tones*. 
 
-====
+==<blue>~**Passing Tones**~==
+
