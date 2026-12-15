@@ -26,7 +26,7 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 #import "@preview/typed-scores:0.7.0": *
 
 #score(
-  scale: 1.5,
+  scale: 5,
   clef: "treble",
   key: "G",
   time: "4/4",
