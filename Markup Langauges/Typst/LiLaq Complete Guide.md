@@ -78,4 +78,6 @@ n the second plot we use that instead of an array we can also pass in a function
 
 > ==**Note:**== A legend automatically appears when the plots are labeled. Only labeled plots are listed. You can find out more in the legend tutorial on how to configure and customize legends.
 
-### =
+### ==<blue>Style Cycles==
+
+You may have noticed that in the previous example, our two plots had different colors, without explicitly specifying so. The default plot styles are defined in so-called cycles that reduce redundancy and enhance consistency between diagrams.
