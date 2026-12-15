@@ -74,3 +74,10 @@ You can style draw elements by passing the relevant named arguments to their dra
   -<chevron> `fill-rule` *with* `string`
   -<chevron> default = `non-zero`
 
+```cetz
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+
+})
+```
