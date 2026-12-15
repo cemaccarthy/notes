@@ -152,7 +152,7 @@ When using a dictionary for a style, it is important to note that they update ea
 
   line((0,0), (1,0))
 
-  line((0,0), (1,1), stroke: (paint: 
+  line((0,0), (1,1), stroke: (paint: blue))
 
   line((0,0), (0,1), stroke: yellow)
 })
