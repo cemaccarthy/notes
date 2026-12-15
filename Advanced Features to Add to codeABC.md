@@ -4,4 +4,5 @@
   -<dash> *one voice per midi track*
   -<dash> *full tempo and meter change*
 2. Dynamics as controller data, not just how hard the notes are hit
-3. 
+3. Included part extraction when exporting as a PDF
+  -<dash> *italic*
