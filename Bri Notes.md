@@ -25,4 +25,13 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 ```typst
 #import "@preview/typed-scores:0.7.0": *
 
+#score(
+  clef: "treble",
+  key: "G",
+  time: "4/4",
+  bars: (
+    (notes: "g4:q a b c5"),
+    (notes: "d5:h b4:h"),
+  ),
+)
 ```
