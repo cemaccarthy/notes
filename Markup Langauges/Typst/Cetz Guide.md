@@ -202,4 +202,5 @@ A `coordinate` is a position on the canvas on which the picture is drawn. They t
 
 **XYZ:** defines a point `x` units right, `y` units upward and `z` units away.
 
-1. `x: number`: The number of units in the x direction.
+1. `x: number`: the number of units in the `x` direction.
+2. 
