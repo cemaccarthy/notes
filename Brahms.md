@@ -1,2 +1,2 @@
-# Johannes Brahms (Composer)
+# Johannes Brahms: A Quick Biography
 
