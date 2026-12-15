@@ -200,4 +200,4 @@ A `coordinate` is a position on the canvas on which the picture is drawn. They t
 
 ==By default 1 coordinate unit is `1cm`==, this can be changed by setting the length parameter of canvas.
 
-**X**
+**XYZ**
