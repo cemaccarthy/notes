@@ -35,3 +35,5 @@ In order to create our first visualization, we use diagram. A `diagram` can take
   lq.plot((0, 1, 2, 3, 4), (3, 5, 4, 2, 3))
 )
 ```
+
+Pretty easy. Let's add second plot, a title, and axis labels to our diagram!
