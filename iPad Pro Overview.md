@@ -2,7 +2,7 @@
 
 ## I. Overview
 
-The current iPad Pro is the M5 model Apple released in October 2025, and it is still the newest one as of December 2026. It comes in 11-inch and 13-inch sizes, starts at $1,199 and $1,499 after a $200 price rise in June 2026, and no refresh is expected until spring 2027 (MacRumors).
+The current iPad Pro is the M5 model Apple released in October 2025, and it is still the newest one as of December 2026. It comes in 11-inch and 13-inch sizes, starts at $1,199 and $1,499 after a $200 price rise in June 2026, and no refresh is expected until spring 2027 *(MacRumors)*.
 
 On the outside it is the same as the 2024 M4 model: a tandem OLED "Ultra Retina XDR" screen and an aluminum body only 5.1 mm thick on the 13-inch, Apple's thinnest device ever. The changes are inside: the M5 chip, more RAM on base models (12 GB, up from 8 GB), Apple's own N1 wireless chip with Wi-Fi 7, the C1X modem on cellular models, and faster charging.
 
