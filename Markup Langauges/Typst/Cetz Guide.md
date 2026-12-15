@@ -41,3 +41,4 @@ Many CeTZ functions ~expect data in certain formats~ which we will call ==types=
 -<square> `coordinate`: a position on the canvas specified by any coordinate system.
 -<square> `number`: any of `float`, `int`, `or length`. 
 -<square> `style`: represents options passed to draw functions that affect how elements are drawn. They are normally taken in the form of named arguments to the draw functions or sometimes can be a dictionary for a single argument.
+
