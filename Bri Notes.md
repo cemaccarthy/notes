@@ -27,14 +27,14 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 
 #[
   #set text(size: 14pt)
-#score(
-  clef: "treble",
-  key: "G",
-  time: "4/4",
-  bars: (
-    (notes: "a4:e - b4 - c5 - d5 e5 - d5  -c5 - b4", harmony: "Am:w"),
-    (notes: "a4:q. g4:e f - g - a - f"),
-    (notes: "g4:e - d4 r:q r:h"),
-  ),
-)
+  #score(
+    clef: "treble",
+    key: "G",
+    time: "4/4",
+    bars: (
+      (notes: "a4:e - b4 - c5 - d5 e5 - d5  -c5 - b4", harmony: "Am:w"),
+      (notes: "a4:q. g4:e f - g - a - f"),
+      (notes: "g4:e - d4 r:q r:h"),
+    ),
+  )
 ```
