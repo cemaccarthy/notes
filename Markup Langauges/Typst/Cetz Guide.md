@@ -18,6 +18,16 @@
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
-  
+  circle((0, 0))
+  line((0, 0), (2, 1))
+})
+```
+
+```typst
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  circle((0, 0))
+  line((0, 0), (2, 1))
 })
 ```
