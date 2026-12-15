@@ -130,6 +130,30 @@ When using a dictionary for a style, it is important to note that they update ea
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
-  
+  // Sets the stroke to red with a thickness of 5pt
+  set-style(stroke: (paint: red, thickness: 5pt))
+
+  // Draws a line with the global stroke
+  line((0,0), (1,0))
+
+  // Draws a blue line with a thickness of 5pt because dictionaries update the style
+  line((0,0), (1,1), stroke: (paint: blue))
+
+  // Draws a yellow line with a thickness of 1pt because other values override the style
+  line((0,0), (0,1), stroke: yellow)
+})
+```
+
+```typst
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  set-style(stroke: (paint: red, thickness: 5pt))
+
+  line((0,0), (1,0))
+
+  line((0,0), (1,1), stroke: (paint: 
+
+  line((0,0), (0,1), stroke: yellow)
 })
 ```
