@@ -25,10 +25,12 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 ```typst
 #import "@preview/scorify:0.3.0": melody
 
-#melody(
-  title: "Scale",
-  key: "C",
-  time: "4/4",
-  music: "c4 d e f | g a b c'",
-)
+#box[
+  #score(
+    time: "4/4",
+    bars: ((notes: "a4:q c5 e5 c5"),),
+  )
+  #place(top + left, dx: 1.8cm, dy: -0.4cm,
+    text(16pt, weight: "bold")[Am])
+]
 ```
