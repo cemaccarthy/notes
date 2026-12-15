@@ -36,4 +36,46 @@ In order to create our first visualization, we use diagram. A `diagram` can take
 )
 ```
 
-Pretty easy. Let's add second plot, a title, and axis labels to our diagram!
+Pretty easy. Let's add second plot, a title, and axis labels to our diagram.
+
+```lilaq
+#import "@preview/lilaq:0.6.0" as lq
+
+#let xs = (0, 1, 2, 3, 4)
+
+#lq.diagram(
+  title: [Precious data],
+  xlabel: $x$, 
+  ylabel: $y$,
+
+  lq.plot(xs, (3, 5, 4, 2, 3), mark: "s", label: [A]),
+  lq.plot(
+    xs, x => 2*calc.cos(x) + 3, 
+    mark: "o", label: [B]
+  )
+)
+```
+
+```typst
+#import "@preview/lilaq:0.6.0" as lq
+
+#let xs = (0, 1, 2, 3, 4)
+
+#lq.diagram(
+  title: [Precious data],
+  xlabel: $x$, 
+  ylabel: $y$,
+
+  lq.plot(xs, (3, 5, 4, 2, 3), mark: "s", label: [A]),
+  lq.plot(
+    xs, x => 2*calc.cos(x) + 3, 
+    mark: "o", label: [B]
+  )
+)
+```
+
+n the second plot we use that instead of an array we can also pass in a function for plot.y to be evaluated for each *x*-value. We could have also generated the *y*-coordinates ourselves: `xs.map(x => 2*calc.cos(x) + 3)`.
+
+> ==**Note:**== A legend automatically appears when the plots are labeled. Only labeled plots are listed. You can find out more in the legend tutorial on how to configure and customize legends.
+
+### =
