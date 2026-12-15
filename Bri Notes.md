@@ -18,4 +18,4 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 
 ==<blue>~**Passing Tones**~==
 
-A passing tone connects two different chord tones through step-wise movement, in one direction. 
+-<cirA passing tone connects two different chord tones through step-wise movement, in one direction. 
