@@ -28,9 +28,14 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 #box[
   #score(
     time: "4/4",
-    bars: ((notes: "a4:e - b4 - c5 - d5 e5 - d5 - c5 - b4"),),
+    bars: (
+      (notes: "a4:e - b4 - c5 - d5 e5 - d5 - c5 - b4"),
+      (notes: ""),
+    ),
   )
   #place(top + left, dx: 1.8cm, dy: -0.4cm,
     text(16pt, weight: "bold")[Am])
+  #place(top + left, dx: 7cm, dy: -0.4cm,
+    text(16pt, weight: "bold")[F])
 ]
 ```
