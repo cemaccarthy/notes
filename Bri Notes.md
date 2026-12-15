@@ -20,4 +20,7 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 
 -<circle> A passing tone connects two different chord tones through step-wise movement, in one direction. 
   -<square> These two chord tones may belong to the same chord or to different chords. 
--<circle> A passing tone is usually accented, and typically falls on a weak 
+-<circle> A passing tone is usually accented, and typically falls on a weak beat, or an up-beat. 
+
+```typst
+```
