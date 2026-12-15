@@ -60,3 +60,5 @@ The `canvas` function is what handles all of the logic and processing in order t
 
 The canvas does not have typical `width` and `height` parameters. Instead its size will grow and shrink to fit the drawn graphic. ==By default 1 coordinate unit is 1cm==, this can be changed by setting the length parameter.
 
+### ==<blue>Styling==
+
