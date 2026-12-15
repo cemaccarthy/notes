@@ -38,6 +38,6 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
   #place(top + left, dx: 1.25cm, dy: -0.25cm,
     text(11pt, weight: "bold")[Am])
   #place(top + left, dx: 5.9cm, dy: -0.25cm,
-    text(11pt, weight: "bold")[F])
+    text(11pt, weight: "bold")[D7])
 ]
 ```
