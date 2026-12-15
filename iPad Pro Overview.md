@@ -16,3 +16,13 @@ On the outside it is the same as the 2024 M4 model: a tandem OLED "Ultra Retina 
 
 ---
 
+What it's like to use
+Day to day, the M5 iPad Pro feels light, instant and quiet: nothing you do in normal use makes it hesitate. The 11-inch weighs 444 g, about the same as a hardcover book, so it is easy to hold in one hand for reading or sketching. The 13-inch (579 g) is better on a desk or lap, especially with a keyboard.
+\The screen is the star. The tandem OLED panel stacks two OLED layers, so it reaches 1,000 nits for normal content and 1,600 nits for HDR, with true blacks and a 2,000,000:1 contrast ratio. ProMotion runs from 10 Hz to 120 Hz, which makes scrolling and Pencil strokes look smooth. Movies and HDR photos look better here than on almost any laptop. On 1 TB and 2 TB models you can pay extra for nano-texture glass, which cuts glare near windows or outdoors.
+iPadOS 26 finally feels like a work computer. The 2025 software update added free-floating, resizable windows, a Mac-style menu bar, a smarter Files app and background tasks for long exports. With the Magic Keyboard attached, many reviewers said it can stand in for a laptop for writing, email and light editing, which was not true a few years ago (Tom's Guide, ITPro).
+Pencil and keyboard change what it is. With Apple Pencil Pro it becomes a sketchbook: squeeze for a tool palette, roll the barrel to rotate a brush, and feel a light haptic tap when you snap shapes. With the Magic Keyboard it becomes a compact laptop with a glass trackpad and a function row. Take both off and it is a slim screen for the couch.
+Small things you notice:
+• Face ID and the front camera sit on the long edge, so video calls look natural in landscape.
+• Four speakers sound full for a tablet, though PhoneArena felt older models sounded slightly better.
+• One Thunderbolt port drives a 6K external monitor and fast SSDs.
+• There is no headphone jack, and a charger is no longer included in many countries.
