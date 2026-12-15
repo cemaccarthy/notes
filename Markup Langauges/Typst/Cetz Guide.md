@@ -46,4 +46,8 @@ Many CeTZ functions ~expect data in certain formats~ which we will call ==types=
 
 ### ==<blue>The Canvas==
 
-The `canvas` function is what handles all of the logic and processing in order to produce drawings. It's usually called with a code block `{...}` as argument. The content of the curly braces is the body of the canvas. Import all the draw functions you need at the top of the body:
+The `canvas` function is what handles all of the logic and processing in order to produce drawings. It's usually called with a code block `{...}` as argument. The content of the curly braces is the body of the canvas. ==Import all the draw functions you need at the top of the body==:
+
+```cetz
+
+```
