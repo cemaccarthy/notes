@@ -34,8 +34,8 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
     scale: 0.6,
     time: "4/4",
     bars: (
-      (notes: "a4:e - b4 - c5 - d5 e5 - d5 - c5 - b4"),
-
+      (notes: "a4:e - b4 - c5 - d5 e5 - d5 - c5 - b4"
+       lyrics: "Walk -- ing down the road _ _ _"),
       (notes: "a4:q. g4:e f4 - g4 - a4 - f4"),
       (notes: "g4:e - d4 r:q r:h"),
     ),
