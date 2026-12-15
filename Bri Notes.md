@@ -23,5 +23,12 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 -<circle> A passing tone is usually accented, and typically falls on a weak beat, or an up-beat. 
 
 ```typst
+#import "@preview/scorify:0.3.0": melody
 
+#melody(
+  title: "Scale",
+  key: "C",
+  time: "4/4",
+  music: "c4 d e f | g a b c'",
+)
 ```
