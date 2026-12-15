@@ -19,4 +19,4 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 ==<blue>~**Passing Tones**~==
 
 -<circle> A passing tone connects two different chord tones through step-wise movement, in one direction. 
-  -<chevron> These two chord tones maybe
+  -<chevron> These two chord tones may belong to the same
