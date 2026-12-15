@@ -2,4 +2,4 @@
 
 ## I. Getting Started
 
-**The minimal starting point for any Cetz document**
+**The minimal starting point for any Cetz document:**
