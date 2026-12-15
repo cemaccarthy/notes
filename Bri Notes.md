@@ -26,5 +26,9 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 #import "@preview/scoryst:0.2.0": score, pages, convert, music-blocks
 
 
-#score("X:1\nM:4/4\nK:C\nCDEF|GABc|")
+#score(
+  "X:1\nT:Little Tune\nM:3/4\nL:1/8\nK:G\nGABc d2|e2 d2 B2|c2 B2 A2|G6|",
+  width: 100%,
+  options: (page-width: 1500, adjust-page-height: true),
+)
 ```
