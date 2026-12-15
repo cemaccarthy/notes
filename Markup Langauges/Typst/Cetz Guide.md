@@ -206,3 +206,5 @@ A `coordinate` is a position on the canvas on which the picture is drawn. They t
 2. `y: number`: the number of units in the `y` direction.
 3. `z: number`: The number of units in the `z` direction.
 
+The implicit form can be given as an array of two or three numbers, as in `(x, y)` or `(x, y, z)`.
+
