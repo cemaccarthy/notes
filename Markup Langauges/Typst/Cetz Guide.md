@@ -125,3 +125,11 @@ Instead of having to specify the same styling for each time you want to draw an 
 ```
 
 When using a dictionary for a style, it is important to note that they update each other instead of overriding the entire option like a non-dictionary value would. For example, if the stroke is set to `(paint: red, thickness: 5pt)` and you pass `(paint: blue)`, the stroke would become `(paint: blue, thickness: 5pt)`.
+
+```cetz
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  
+})
+```
