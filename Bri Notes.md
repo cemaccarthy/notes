@@ -23,21 +23,5 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 -<circle> A passing tone is usually accented, and typically falls on a weak beat, or an up-beat. 
 
 ```typst
-#import "@preview/typed-scores:0.7.0": *
 
-#box[
-  #score(
-    scale: 0.5,
-    clef: "treble",
-    key: "G",
-    time: "4/4",
-    bars: (
-      (notes: "a4:e - b4 - c5 - d5 e5 - d5  -c5 - b4"),
-      (notes: "a4:q. g4:e f - g - a - f"),
-      (notes: "g4:e - d4 r:q r:h"),
-    ),
-  )
-  #place(top + left, dx: 1.8cm, dy: -0.4cm,
-    text(10pt, weight: "bold")[Am])
-]
 ```
