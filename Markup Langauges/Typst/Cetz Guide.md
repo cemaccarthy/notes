@@ -101,6 +101,25 @@ Instead of having to specify the same styling for each time you want to draw an 
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
+  // Draws an empty square with a black border
+  rect((-1, -1), (1, 1))
 
+  // Sets the global style to have a fill of red and a stroke of blue
+  set-style(stroke: blue, fill: red)
+  circle((0,0))
+
+  // Draws a green line despite the global stroke being blue
+  line((), (1,1), stroke: green)
+})
+```
+
+```typst
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  rect((-1, -1), (1, 1))
+  set-style(stroke: blue, fill: red)
+  circle((0,0))
+  line((), (1,1), stroke: green)
 })
 ```
