@@ -208,3 +208,18 @@ A `coordinate` is a position on the canvas on which the picture is drawn. They t
 
 The implicit form can be given as an array of two or three numbers, as in `(x, y)` or `(x, y, z)`.
 
+```cetz
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  
+})
+```
+
+```typst
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  ...
+})
+```
