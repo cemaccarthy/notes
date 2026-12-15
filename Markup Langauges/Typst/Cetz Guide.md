@@ -71,4 +71,5 @@ You can style draw elements by passing the relevant named arguments to their dra
   -<chevron> `stroke` *with* `none`, *or* `auto`, or `length`, *or* `colour`, *or* `dictionary`, *or* `stroke`
   -<chevron> default
 3. **How to Fill Self-Intersecting Paths. Can be "non-zero" or "even-odd":**
+  -<chevron> `fill-rule` *with* `string`
   -<chevron> 
