@@ -68,4 +68,5 @@ You can style draw elements by passing the relevant named arguments to their dra
   -<chevron> `fill: color` or `fill: none`
   -<chevron> default = `none`
 2. **How to Stroke the Border or The Path of the Draw Element:**
-  -<chevron> `stroke` *with* ``
+  -<chevron> `stroke` *with* `none`, *or* `auto`, or `length`, *or* `colour`, *or* `dictionary`, *or* `stroke`
+  -<chevron> default
