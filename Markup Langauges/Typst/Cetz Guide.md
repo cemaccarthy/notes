@@ -56,8 +56,8 @@ The `canvas` function is what handles all of the logic and processing in order t
 })
 ```
 
-You can now call the draw functions within the body and they'll produce graphics. Typst will evaluate the code block and pass the result to the `canvas` function for rendering.
+> You can now call the draw functions within the body and they'll produce graphics. Typst will evaluate the code block and pass the result to the `canvas` function for rendering.
 
-The canvas does not have typical width and height parameters. Instead its size will grow and shrink to fit the drawn graphic.
+The canvas does not have typical `width` and `height` parameters. Instead its size will grow and shrink to fit the drawn graphic.
 
 By default 1 coordinate unit is 1cm, this can be changed by setting the length parameter.
