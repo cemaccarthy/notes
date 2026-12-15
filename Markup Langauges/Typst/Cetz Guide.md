@@ -62,6 +62,7 @@ The canvas does not have typical `width` and `height` parameters. Instead its si
 
 ### ==<blue>Styling==
 
-You can style draw elements by passing the relevant named arguments to their draw functions. All elements that draw something have `stroke` and `fill` styling unless said otherwise.
+You can style draw elements by passing the relevant named arguments to their draw functions. All elements that draw something have **~stroke~** and **~fill~** styling unless said otherwise.
 
 1. **How to Fill the Drawn Element**
+  -<chevron> 
