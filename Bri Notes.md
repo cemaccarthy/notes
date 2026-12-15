@@ -4,4 +4,6 @@
 
 ---
 
-## Contents 
+## Structure of This Document
+
+-<circle> I. 
