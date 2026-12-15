@@ -44,3 +44,5 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
     text(13pt, weight: "bold")[G])
 ]
 ```
+
+> `[X]` placed below a note
