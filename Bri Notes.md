@@ -27,7 +27,7 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 
 #box[
   #score(
-    scale: 0.6,
+    scale: 0,
     time: "4/4",
     bars: (
       (notes: "a4:e - b4 - c5 - d5 e5 - d5 - c5 - b4",
