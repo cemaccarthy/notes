@@ -196,7 +196,7 @@ You can also specify styling for each type of element. ==Note that dictionary va
 
 ### ==<blue>Coördinate Systems==
 
-A coordinate is a position on the canvas on which the picture is drawn. They take the form of dictionaries and the following subsections define the key-value pairs for each system. Some systems have a more implicit form as an array of values and CeTZ attempts to infer the system based on the element types.
+A `coordinate` is a position on the canvas on which the picture is drawn. They take the form of dictionaries and the following subsections define the key-value pairs for each system. Some systems have a more implicit form as an array of values and CeTZ attempts to infer the system based on the element types.
 
 By default 1 coordinate unit is 1cm, this can be changed by setting the length parameter of canvas.
 
