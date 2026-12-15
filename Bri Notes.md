@@ -12,4 +12,4 @@ I. ~Types of Non-Harmonic Tones~
 
 ## Types of Non-Harmonic Tones
 
-The majority of non-harmonic tones are found in music wit scalar passages or in other st
+The majority of non-harmonic tones are found in music with scalar passages or in other st
