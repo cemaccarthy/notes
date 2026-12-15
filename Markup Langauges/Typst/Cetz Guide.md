@@ -69,7 +69,8 @@ You can style draw elements by passing the relevant named arguments to their dra
   -<chevron> default = `none`
 2. **How to Stroke the Border or The Path of the Draw Element:**
   -<chevron> `stroke` *with* `none`, *or* `auto`, or `length`, *or* `colour`, *or* `dictionary`, *or* `stroke`
-  -<chevron> default
+  -<chevron> default = `none`
 3. **How to Fill Self-Intersecting Paths. Can be "non-zero" or "even-odd":**
   -<chevron> `fill-rule` *with* `string`
-  -<chevron> 
+  -<chevron> default = `non-zero`
+
