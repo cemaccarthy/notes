@@ -45,4 +45,4 @@ Non-harmonic tones can be divided into two groups: *passing tones*, and *neighbo
 ]
 ```
 
-> `[X]` placed below a note
+> `[X]` placed below a note indicates the above note is a passing tone.
