@@ -13,3 +13,6 @@ On the outside it is the same as the 2024 M4 model: a tandem OLED "Ultra Retina 
 | Artists, photographers and video editors | Mostly streaming, browsing and notes *(an iPad Air is enough)* |
 | People who want a laptop-and-tablet in one | M4 iPad Pro owners |
 | Anyone who values the best display Apple makes |Buyers who need full desktop apps and file handling |
+
+---
+
