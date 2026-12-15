@@ -81,3 +81,6 @@ n the second plot we use that instead of an array we can also pass in a function
 ### ==<blue>Style Cycles==
 
 You may have noticed that in the previous example, our two plots had different colors, without explicitly specifying so. The default plot styles are defined in so-called cycles that reduce redundancy and enhance consistency between diagrams.
+
+> ==**[!] Info:**== You can always override the cycle style by passing explicit arguments to the plot functions. Here for example we could write `lq.plot(.., color: green)` to force a different plot colour. However, by changing the current cycle instead you can benefit from an idiomatic separation of data and styling and usually less code to write.
+
