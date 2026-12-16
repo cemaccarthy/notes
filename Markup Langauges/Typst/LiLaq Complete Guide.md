@@ -163,3 +163,5 @@ Specifies either an array of *y* coordinates or a function that takes an x value
 
 Optional errors/uncertainties for *x* coordinates. Symmetric errors can be specified as a:
 
+-<dash> dictionary with the keys `p` (plus) and `m` (minus), both with either a constant value or arrays with the same length as `plot.x` (e.g., xerr: (p: 1, m: 2), xerr: (p: (1, 2), m: (2, 3)) or
+
