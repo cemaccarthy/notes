@@ -84,4 +84,5 @@ You may have noticed that in the previous example, our two plots had different c
 
 > ==**[!] Info:**== You can always override the cycle style by passing explicit arguments to the plot functions. Here for example we could write `lq.plot(.., color: green)` to force a different plot colour. However, by changing the current cycle instead you can benefit from an idiomatic separation of data and styling and usually less code to write.
 
-##
+## II. Plot Types
+
