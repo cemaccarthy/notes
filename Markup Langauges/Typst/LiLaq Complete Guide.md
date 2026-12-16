@@ -113,3 +113,12 @@ Standard plotting function for 2d data with lines and/or marks and optional erro
   lq.plot(x, x => calc.sin(x + 0.541))
 )
 ```
+
+Points where either the *x* or *y* coordinate is `float.nan` are skipped.
+
+By default, the line and mark style is determined by the current `diagram.cycle.` However, both can be configured per plot with the options `plot.color`, `plot.mark`, and `plot.stroke`.
+
+This function is also intended for creating plots with error bars. Error bars can be styled through the `errorbar` type.
+
+```
+```
