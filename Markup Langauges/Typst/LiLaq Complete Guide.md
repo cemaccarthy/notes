@@ -105,7 +105,11 @@ Standard plotting function for 2d data with lines and/or marks and optional erro
 ```typst
 #import "@preview/lilaq:0.6.0" as lq
 
+#let x = lq.linspace(0, 10)
+#let y = x.map(x => calc.sin(0.1 * x * x))
 
-  )
+#lq.diagram(
+  lq.plot(x, y),
+  lq.plot(x, x => calc.sin(x + 0.541))
 )
 ```
