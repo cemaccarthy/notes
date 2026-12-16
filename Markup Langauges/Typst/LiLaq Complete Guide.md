@@ -88,4 +88,4 @@ You may have noticed that in the previous example, our two plots had different c
 
 > Lilaq features a variety of built-in plot types.
 
-### `plot`
+### ==`plot`==
