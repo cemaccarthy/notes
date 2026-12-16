@@ -86,3 +86,6 @@ You may have noticed that in the previous example, our two plots had different c
 
 ## II. Plot Types
 
+> Lilaq features a variety of built-in plot types.
+
+### `plot`
