@@ -15,4 +15,4 @@ It is also clear that the day of the week that I happen to get paid on keeps shi
 
 `Monday -> Tuesday -> [Wednesday (assumed)]`
 
-In conclusion, it can reasonably assumed that the most likely day I will get paid is on the 16<sup>th</sup> of December, 2026, and there is no cause for alarm because 
+In conclusion, it can reasonably assumed that the most likely day I will get paid is on the 16<sup>th</sup> of December, 2026, and there is no cause for alarm because I haven't received any payment yet. 
