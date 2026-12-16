@@ -120,5 +120,15 @@ By default, the line and mark style is determined by the current `diagram.cycle.
 
 This function is also intended for creating plots with error bars. Error bars can be styled through the `errorbar` type.
 
-```
+```lilaq
+#lq.diagram(
+  lq.plot(
+    range(8), (3, 6, 2, 6, 5, 9, 0, 4),
+    yerr: (1, 1, .7, .8, .2, .6, .5, 1),
+    stroke: none,
+    mark: "star",
+    mark-size: 6pt
+  )
+)
+
 ```
