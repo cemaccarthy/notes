@@ -85,3 +85,5 @@ You may have noticed that in the previous example, our two plots had different c
 > ==**[!] Info:**== You can always override the cycle style by passing explicit arguments to the plot functions. Here for example we could write `lq.plot(.., color: green)` to force a different plot colour. However, by changing the current cycle instead you can benefit from an idiomatic separation of data and styling and usually less code to write.
 
 ### ==<blue>Diagram Axes==
+
+Although usually on the side, the axes carry part of the most important information that a diagram bears, from ticks over axis labels to the scaling of the data. The axis tutorial and ticks tutorial guide you through a series of steps to set up and adapt the diagram axes to your needs.
