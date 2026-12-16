@@ -90,4 +90,4 @@ You may have noticed that in the previous example, our two plots had different c
 
 ### ==<blue>`plot`==
 
-Standard plotting function for 2d data with lines and/or marks and optional error bars. Points are given as separate arrays of *x* and *y* coordinates. For convenience, plot.y also accepts a function argument which is then automatically evaluated for all given *x* coordinates. Both methods are demonstrated below.
+Standard plotting function for 2d data with lines and/or marks and optional error bars. Points are given as separate arrays of *x* and *y* coordinates. For convenience, `plot.y` also accepts a function argument which is then automatically evaluated for all given *x* coordinates. Both methods are demonstrated below.
