@@ -158,4 +158,6 @@ An array of *x* coordinates. Data coordinates need to be of type `int` or `float
 
 Specifies either an array of *y* coordinates or a function that takes an x value and returns a corresponding y coordinate. The number of `x` and `y` coordinates must match.
 
-**xerr** : `none` | `array` | dictionary
+**xerr** : `none` | `array` | `dictionary`
+  - *defult:* `none`
+
