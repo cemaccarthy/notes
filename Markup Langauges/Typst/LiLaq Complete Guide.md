@@ -91,3 +91,21 @@ You may have noticed that in the previous example, our two plots had different c
 ### ==<blue>`plot`==
 
 Standard plotting function for 2d data with lines and/or marks and optional error bars. Points are given as separate arrays of *x* and *y* coordinates. For convenience, `plot.y` also accepts a function argument which is then automatically evaluated for all given *x* coordinates. Both methods are demonstrated below.
+
+```lilaq
+#let x = lq.linspace(0, 10)
+#let y = x.map(x => calc.sin(0.1 * x * x))
+
+#lq.diagram(
+  lq.plot(x, y),
+  lq.plot(x, x => calc.sin(x + 0.541))
+)
+```
+
+```typst
+#import "@preview/lilaq:0.6.0" as lq
+
+
+  )
+)
+```
