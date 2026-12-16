@@ -5,4 +5,8 @@
 
 *next payday? ...*
 
-3. 
+3. 16<sup>th</sup> of December, 2026 [*~Wednesday~*]
+
+Logically, it can be assumed that the next payday *will* be on the 16<sup>th</sup> of December. 
+
+On the 26<sup>th</sup> October
