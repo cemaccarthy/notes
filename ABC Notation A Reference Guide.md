@@ -19,3 +19,7 @@ CDEF GABc | cbAG FEDC |]
 
 ==<blue>Header Order Rules==
 
+-<circle> `X:` (the *reference number*) comes first.
+-<circle> `T:` (the *title*) should come second.
+-<circle> `K:` (the *key*) comes last. Everything after it is the music. 
+-<circle> Any other infromation fields can go between `T:` and `K:`
