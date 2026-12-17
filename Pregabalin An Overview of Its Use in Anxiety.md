@@ -24,6 +24,9 @@ Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogu
 
 Pregabalin has an unusually simple pharmacokinetic profile, which is part of its clinical appeal"
 
--<dash> **Absorption:** oral bioavailability is ≥90%, and does not depend on the dose.
-  -<dash> Peak plasma concentration occur about 1 hour after a dose.
-  -<dash> This contrast with gabapentin, whose absorption is saturable. 
+-<circle> **Absorption:** oral bioavailability is ≥90%, and does not depend on the dose.
+  -<disc> Peak plasma concentration occur about 1 hour after a dose.
+  -<disc> This contrast with gabapentin, whose absorption is saturable. 
+-<circle> **Linearity:** plasma levels reise predictably as the dose rises.
+-<circle> **Distribution:** it does not bind to plasma proteins. 
+-<circle> **Metabolism:** it is essentially not metabolized and does not involve the cytobcr
