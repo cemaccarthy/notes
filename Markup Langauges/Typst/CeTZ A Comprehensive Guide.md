@@ -93,8 +93,8 @@ z: number vector
 -<circle> `length` ==<green>`length`==
   -<disc> Used to specify what 1 coordinate unit is.
 -<circle> **x** `number` `vector`
-  -<disc> Sets up the x vector of the coordinate system to (x, 0, 0) or to the given vector.
--<circle> y number vector
-Sets up the y vector of the coordinate system to (0, y, 0) or to the given vector.
-• z number vector
-Sets up the z vector of the coordinate system to (0, 0, z) or to the given vector.
+  -<disc> Sets up the x vector of the coordinate system to `(x, 0, 0)` or to the given vector.
+-<circle> **y** `number` `vector`
+  -<disc> Sets up the y vector of the coordinate system to `(0, y, 0)` or to the given vector.
+-<circle> **z** `number` `vector`
+  -<disc> Sets up the z vector of the coordinate system to `(0, 0, z)` or to the given vector.
