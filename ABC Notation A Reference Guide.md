@@ -38,4 +38,9 @@ T:First Tune
 K:G
 GABc d2b2 |]
 
+X:2
+T:Second Tune
+K:D
+DEFT A2E2 |]
 ```
+
