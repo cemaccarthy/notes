@@ -29,4 +29,13 @@ CDEF GABc | cbAG FEDC |]
 A tunebook is simple a `.acb` file that contains within it more than one tune. 
 
 -<circle> Tunes are seperated with ==one blank line==. A blank line ends a tune.
--<circle> Give
+-<circle> Give each tune it's own `X:` (reference) number. 
+-<circle> Anything before the first `X:` is the ==file header==. Its fields and directives apply to every tune in the file. 
+
+```abc
+X:1
+T:First Tune
+K:G
+GABc d2b2 |]
+
+```
