@@ -13,6 +13,7 @@ Escitalopram
 fibromyalgia
 Finasteride
 GABA
+gabapentin
 Inkjet
 inkjets
 lilaq
@@ -20,6 +21,7 @@ MDD
 Pregabalin
 PRN
 Reuptake
+saturable
 Tretinoin
 Typst
 Zonnic
