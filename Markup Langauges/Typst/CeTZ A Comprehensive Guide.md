@@ -71,3 +71,7 @@ You can style draw elements by passing the relevant named arguments to their dra
 -<circle> How to stroke the border or the path of the draw element.
   -<disc> ==**stroke**==: `none` or `auto` or `length` or `color` or `dictionary` or `stroke` (`default: black`)
 
+## III. API
+
+### ==<blue>Canvas==
+
