@@ -50,5 +50,7 @@ Many CeTZ functions expect data in certain formats which we will call types. Not
 -<circle> ==`elements`==: One or more elements such as line, rect or group. To pass multiple elements, you can wrap them in curly braces `{}`, like a normal Typst scope.
 -<circle> ==`context`==: CeTZ’s internal context object that holds the canvas’ state.
 
+### ==<blue>The Canvas==
+
 
 
