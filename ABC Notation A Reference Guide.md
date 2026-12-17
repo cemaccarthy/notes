@@ -14,4 +14,4 @@ CDEF GABc | cbAG FEDC |]
 
 **A tune has two parts:**
 
-1. ==Header:== infromation field, one
+1. ==Header:== this is where infromation field are enter, one per line. It 
