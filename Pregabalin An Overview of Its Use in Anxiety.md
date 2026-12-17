@@ -22,4 +22,6 @@ Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogu
 
 ### ==<blue>Pharmacokinetic Profile==
 
-Pregabalin has an unusually simple pharmacokinetic profile, which is part of its clinical appea
+Pregabalin has an unusually simple pharmacokinetic profile, which is part of its clinical appeal"
+
+-<dash> 
