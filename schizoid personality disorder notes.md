@@ -73,9 +73,9 @@ The DSM describes someone who truly doesn't want relationships. Many clinicians,
 
 ---
 
-## Foundations 
+##  A Dlossary of Schizoid 
 
-### ==<blue>Bleuler and Early Psychiatry==
+### ==<blue>Foundations: Bleuler and Early Psychiatry==
 
 **Schizoid**
 Bleuler's term (1908) for a turning of attention inward, toward one's own thoughts and fantasies and away from the external world. He saw it as a normal tendency that becomes a problem when exaggerated.
