@@ -19,12 +19,12 @@ Note that draw functions are imported inside the scope of the canvas block. This
 ==<blue>Examples==
 
 ```cetz
-
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
   // Draw a circle
   circle((0, 0))
+  
   // Draw a line
   line((1,-1), (2,1))
 })
@@ -34,9 +34,8 @@ Note that draw functions are imported inside the scope of the canvas block. This
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
   import cetz.draw: *
-  // Draw a circle
   circle((0, 0))
-  // Draw a line
   line((1,-1), (2,1))
 })
 ```
+
