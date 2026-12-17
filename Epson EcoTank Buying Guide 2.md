@@ -22,13 +22,15 @@
 
 ## Which buyer should get which
 
-- ==**Light home or student use:**== ET-2400 or ET-2980. The ET-2400 is among the best inkjets in its price range for home use. The ET-2980 adds a small colour screen, automatic two-sided printing and a scanner, so it's worth the small extra cost.
-- **Family or home office:** ET-3950, or the ET-4950 if you need fax. The two perform the same, and the ET-3950 has one of the best page yields in the EcoTank range.
-- **Heavy printing or a small office:** ET-5850. RTINGS rates it the best Epson printer it has tested. It prints 25 pages per minute in black and in colour and is rated for up to 66,000 pages a month.
-- **Photographers and crafters:** ET-8550. Get the cheaper ET-8500 only if Letter size is enough, because the ET-8500 prints borderless only up to 8.5×14".
-- **Wide-format work in an office (posters, plans):** ET-16600 or ET-16650. The ET-16600 has a 500-sheet front tray plus a rear feed for specialty paper.
-- **Wide format on a budget:** ET-15000, $949.99 CAD at Staples.ca. It's about $90 to $150 cheaper than the ET-8550 at epson.ca or the ET-16600 at Staples.ca, and it can still print up to 13×19".
-- **Black-and-white text only:** ET-M1170. It prints 20 pages per minute, up to 8.5×14", but it can't scan.
+- ==<green>**Light home or student use:**== ET-2400 or ET-2980. The ET-2400 is among the best inkjets in its price range for home use. The ET-2980 adds a small colour screen, automatic two-sided printing and a scanner, so it's worth the small extra cost.
+- ==<green>**Family or home office:**== ET-3950, or the ET-4950 if you need fax. The two perform the same, and the ET-3950 has one of the best page yields in the EcoTank range.
+- ==<green>**Heavy printing or a small office:**== ET-5850. RTINGS rates it the best Epson printer it has tested. It prints 25 pages per minute in black and in colour and is rated for up to 66,000 pages a month.
+- ==<green>**Photographers and crafters:**== ET-8550. Get the cheaper ET-8500 only if Letter size is enough, because the ET-8500 prints borderless only up to 8.5×14".
+- ==<green>**Wide-format work in an office (posters, plans):**== ET-16600 or ET-16650. The ET-16600 has a 500-sheet front tray plus a rear feed for specialty paper.
+- ==<green>**Wide format on a budget:**== ET-15000, $949.99 CAD at Staples.ca. It's about $90 to $150 cheaper than the ET-8550 at epson.ca or the ET-16600 at Staples.ca, and it can still print up to 13×19".
+- ==<green>**Black-and-white text only:**== ET-M1170. It prints 20 pages per minute, up to 8.5×14", but it can't scan.
+
+---
 
 ## Paper sizes
 
