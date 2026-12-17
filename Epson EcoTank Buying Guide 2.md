@@ -1,16 +1,16 @@
-# Epson EcoTank Buying Guide
-
-*Compiled December 17, 2026. Prices are from US retailers in USD; Canadian prices will differ (check epson.ca or Best Buy Canada).*
+# Epson EcoTank Printer Models: A Comparison & Buying Guide
 
 ## Quick pick
 
-**For bookbinding:** get the **ET-16600** (or the ET-16650, which adds a second tray) if your budget allows. If you only bind half-letter books, the **ET-5850** does the job. If covers and illustrations matter most, add or choose the **ET-8550**.
+==<blue>**For bookbinding:**== get the **ET-16600** (or the ET-16650, which adds a second tray) if your budget allows. If you only bind half-letter books, the **ET-5850** does the job. If covers and illustrations matter most, add or choose the **ET-8550**.
+
+---
 
 ## Top three compared
 
 | | EcoTank Pro ET-5850 | EcoTank Photo ET-8550 | EcoTank Pro ET-16600 |
 |---|---|---|---|
-| Recent price (USD) | $799.99 (Staples) | $499.99 sale (Epson US) | $849.99 (Best Buy) |
+| Price (CAD) | $1,039.99 (Staples.ca) | $1,099.99 (epson.ca) | $1,369.99 (Staples.ca); $1,299.99 at Best Buy Canada (sold out online when checked) |
 | Best for | Heavy office use, text-heavy books | Photos, art, book covers | Wide-format office work, 11×17 signatures |
 | Max paper size | Legal (8.5×14") | 13×19" (borderless) | 13×19" |
 | Ink | All pigment, 4 colours | 6 colours: pigment black + dye | All pigment, 4 colours |
@@ -25,7 +25,7 @@
 - **Heavy printing or a small office:** ET-5850. RTINGS rates it the best Epson printer it has tested. It prints 25 pages per minute in black and in colour and is rated for up to 66,000 pages a month.
 - **Photographers and crafters:** ET-8550. Get the cheaper ET-8500 only if Letter size is enough, because the ET-8500 prints borderless only up to 8.5×14".
 - **Wide-format work in an office (posters, plans):** ET-16600 or ET-16650. The ET-16600 has a 500-sheet front tray plus a rear feed for specialty paper.
-- **Wide format on a budget:** ET-15000, recently $549.99 at Walmart, down from $699.
+- **Wide format on a budget:** ET-15000, $949.99 CAD at Staples.ca. It's about $90 to $150 cheaper than the ET-8550 at epson.ca or the ET-16600 at Staples.ca, and it can still print up to 13×19".
 - **Black-and-white text only:** ET-M1170. It prints 20 pages per minute, up to 8.5×14", but it can't scan.
 
 ## Paper sizes
@@ -74,6 +74,16 @@ Only three models handle these sizes:
 
 ## Sources
 
+**Canadian prices**
+
+- [Epson Canada: EcoTank Photo ET-8550](https://epson.ca/For%20Work/Printers/Inkjet/EcoTank-Photo-ET-8550-All-in-One-Wide-format-Supertank-Printer/p/C11CJ21201)
+- [Staples.ca: EcoTank Pro ET-5850](https://www.staples.ca/products/2971255-en-epson-ecotank-pro-et-5850-all-in-one-colour-cartridge-free-supertank-printer)
+- [Staples.ca: EcoTank Pro ET-16600](https://www.staples.ca/products/2971257-en-epson-ecotank-pro-et-16600-wide-format-all-in-one-colour-cartridge-free-supertank-printer)
+- [Staples.ca: EcoTank ET-15000](https://www.staples.ca/products/2971256-en-epson-ecotank-et-15000-all-in-one-colour-cartridge-free-supertank-printer)
+- [Best Buy Canada: EcoTank Pro ET-16600](https://bestbuy.ca/en-ca/product/15045940)
+
+**Specs and reviews**
+
 - [Epson: EcoTank Photo ET-8550 product page](https://epson.com/For-Home/Printers/Photo/EcoTank-Photo-ET-8550-Wireless-Wide-format-All-in-One-Supertank-Printer/p/C11CJ21201)
 - [Epson: ET-8500/ET-8550 paper specifications](https://files.support.epson.com/docid/cpd5/cpd59879/source/specifications/references/et8500_8550_l8160_l8180/spex_paper_et8500_8550.html)
 - [Epson: ET-8550 rear feeder vs. rear feed slot FAQ](https://epson.com/faq/SPT_C11CJ21201~faq-0000bbe-et8500_8550)
@@ -92,7 +102,5 @@ Only three models handle these sizes:
 - [Popular Science: best Epson printers](https://www.popsci.com/gear/best-epson-printers)
 - [Best Buy: ET-16600](https://www.bestbuy.com/site/6397582.p)
 - [Best Buy: ET-2980](https://www.bestbuy.com/product/epson-ecotank-et-2980-wireless-all-in-one-color-supertank-inkjet-printer-black/JJG9Q2P75S/sku/6621250)
-- [Staples: ET-16600 (with ET-5850 pricing)](https://www.staples.com/product_24431353)
-- [Walmart: ET-16600 (with ET-15000 pricing)](https://www.walmart.com/ip/680596413)
 - [Thewearify: supertank printers (pigment vs. dye)](https://thewearify.com/?p=230894)
 - [Peggy O'Mara: tank printers for high-volume printing](https://www.peggyomara.com/best-tank-printers-for-high-volume-printing/)

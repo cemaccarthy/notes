@@ -1,1 +1,0 @@
-# Epson EcoTank Printer Models: A Comparison & Buying Guide
