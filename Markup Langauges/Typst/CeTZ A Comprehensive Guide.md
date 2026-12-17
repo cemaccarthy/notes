@@ -65,3 +65,6 @@ You can now call the draw functions within the body and they’ll produce some g
 ### ==<blue>Styling==
 
 You can style draw elements by passing the relevant named arguments to their draw functions. All elements that draw something have stroke and fill styling unless said otherwise.
+
+-<circle> ==**fill**==: `none` or `auto` or `color` or `gradient` or `tiling` (`default: none`)
+How to fill the drawn element.
