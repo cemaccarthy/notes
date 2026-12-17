@@ -106,5 +106,12 @@ canvas(
 length: length,
 x: number vector,
 y: number vector,
-z: number vector
+z: number vector,
+baseline: none number coordinate,
+debug: bool,
+background: none color,
+stroke: none stroke,
+padding: none number array dictionary,
+body none array element
+) → content
 ```
