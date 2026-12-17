@@ -23,3 +23,15 @@ A pervasive pattern, starting by early adulthood, of detachment from social rela
 7. Shows emotional coldness, detachment, or flat affect
 
 These must not happen only during schizophrenia, a mood disorder with psychotic features, another psychotic disorder, or autism spectrum disorder, and must not be caused by a medical condition.
+
+### What causes it?
+
+No single cause is known. Likely contributors include:
+
+- **Temperament and genetics.** Some people are born more introverted, sensitive, or easily overstimulated. SzPD is somewhat more common in relatives of people with schizophrenia or schizotypal personality.
+- **Early relationships.** Psychoanalytic theorists emphasize caregiving that was cold, neglectful, inconsistent, or intrusive, which teaches the child that closeness is either empty or dangerous.
+- **An interaction of both.** A sensitive child in a difficult environment may learn that withdrawal is the safest option.
+
+### Two faces of schizoid personality
+
+The DSM describes someone who truly doesn't want relationships. Many clinicians, especially those from the psychoanalytic tradition, see a second, more common picture: someone who **longs for connection but experiences it as threatening**, and so withdraws. This is often called the *secret* or *covert* schizoid. Much of the terminology below comes from theorists trying to understand that hidden inner side.
