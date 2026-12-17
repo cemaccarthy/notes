@@ -29,4 +29,5 @@ Pregabalin has an unusually simple pharmacokinetic profile, which is part of its
   -<disc> This contrast with gabapentin, whose absorption is saturable. 
 -<circle> **Linearity:** plasma levels reise predictably as the dose rises.
 -<circle> **Distribution:** it does not bind to plasma proteins. 
--<circle> **Metabolism:** it is essentially not metabolized and does not involve the cytobcr
+-<circle> **Metabolism:** it is essentially not metabolized and does not involve the cytochrome P450 system. 
+  -<circle> 
