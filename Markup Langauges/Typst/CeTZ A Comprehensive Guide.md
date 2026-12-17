@@ -68,6 +68,6 @@ You can style draw elements by passing the relevant named arguments to their dra
 
 -<circle> How to fill the draw element
   -<disc> ==**fill**==: `none` or `auto` or `color` or `gradient` or `tiling` (`default: none`)
--<circle> 
--<circle> ==**stroke**==: `none` or `auto` or `length` or `color` or `dictionary` or `stroke` (`default: black`)
+-<circle> How to stroke the border or the path of the draw element.
+  -<disc> ==**stroke**==: `none` or `auto` or `length` or `color` or `dictionary` or `stroke` (`default: black`)
 
