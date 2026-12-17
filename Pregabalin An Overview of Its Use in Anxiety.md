@@ -4,4 +4,9 @@
 
 ## I. Introduction
 
-Anxiety disorders are among the most common psychiatric conditions, and many pateints do not respont fully to first-line antidepressants or cannot tolerate them. Pregabalin offers a pharmacologically distinct option. Pregabalin is approved for generalized anxiety disorder (GAD) in the European Union and several other regions. In the United States and Canada it is approved only for neuropathic pain, fibromyalgia, and (in the US only) for partial-onset seizures. 
+Anxiety disorders are among the most common psychiatric conditions, and many pateints do not respont fully to first-line antidepressants or cannot tolerate them. Pregabalin offers a pharmacologically distinct option. Pregabalin is approved for generalized anxiety disorder (GAD) in the European Union and several other regions. In the United States and Canada it is approved only for neuropathic pain, fibromyalgia, and (in the US only) for partial-onset seizures. Despite being only used-off label for anxiety, the Canadian Anxiety Guidlines list pregabalin as a first-line pharamcotherapy for GAD.
+
+This article will review what pregabalin is, how it works, how well it preforms in GAD, social anxiety disorder (SAD), and panic disorder, and the practical issues of tenability, dosing, and abuse potential. 
+
+## What is Pregabalin
+
