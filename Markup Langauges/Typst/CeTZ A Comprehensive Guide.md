@@ -116,4 +116,5 @@ body none array element
 ) → content
 ```
 
--<Sets up a canvas for drawing on.
+-<circle> Sets up a canvas for drawing on.
+
