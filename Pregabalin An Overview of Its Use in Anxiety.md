@@ -10,4 +10,4 @@ This article will review what pregabalin is, how it works, how well it preforms 
 
 ## What is Pregabalin
 
-Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogue of the inhibitory neurotransmitter γ-aminobutyric acid (GABA). It was develioped as the successor to gabapentin and is sold under the brand 
+Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogue of the inhibitory neurotransmitter γ-aminobutyric acid (GABA). It was develioped as the successor to gabapentin and is sold under the brand name *Lyrica*, among others. 
