@@ -115,3 +115,5 @@ padding: none number array dictionary,
 body none array element
 ) → content
 ```
+
+-<Sets up a canvas for drawing on.
