@@ -15,4 +15,5 @@ CDEF GABc | cbAG FEDC |]
 **A tune has two parts:**
 
 1. ==Header:== this is where infromation field are enter, one per line. It **must** start with `X:` and it **must** end in `K:`.
-2. ==Body:== this is where the music is written. It srt
+2. ==Body:== this is where the music is written. It starts one line after `K:`
+
