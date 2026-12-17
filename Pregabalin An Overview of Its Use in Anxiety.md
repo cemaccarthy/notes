@@ -38,4 +38,4 @@ Pregabalin has an unusually simple pharmacokinetic profile, which is part of its
 
 ## Mechanism of Action
 
-Despite its structureal similarity to GA
+Despite its structureal similarity to GAVA, pregabalin does **not** bind to GABA<sub>A</sub> or GABA<sub>B</sub> receptors, is not converted into GABA, and does not dir
