@@ -45,8 +45,8 @@ Only three models handle these sizes:
 
 | Model | Large-format support |
 |---|---|
-| ET-8550 | 11×17, A3 and 13×19, with borderless prints up to 13×19" |
-| ET-15000 | Up to 13×19", but borderless only up to 11×17" |
+| ==ET-8550== | 11×17, A3 and 13×19, with borderless prints up to 13×19" |
+| ==ET-15000== | Up to 13×19", but borderless only up to 11×17" |
 | ET-16600 / ET-16650 | Both front trays of the ET-16650 take up to 11×17"; the rear feed takes sheets up to 12.95" wide |
 
 ### Thick paper
