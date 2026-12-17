@@ -17,9 +17,16 @@ CDEF GABc | cbAG FEDC |]
 1. ==Header:== this is where infromation field are enter, one per line. It **must** start with `X:` and it **must** end in `K:`.
 2. ==Body:== this is where the music is written. It starts one line after `K:`
 
-==<blue>Header Order Rules==
+### ==<blue>Header Order Rules==
 
 -<circle> `X:` (the *reference number*) comes first.
 -<circle> `T:` (the *title*) should come second.
 -<circle> `K:` (the *key*) comes last. Everything after it is the music. 
--<circle> Any other infromation fields can go between `T:` and `K:`
+-<circle> Any other infromation fields can go between `T:` and `K:`, in any order. 
+
+### ==<blue>Tunebooks== 
+
+A tunebook is simple a `.acb` file that contains within it more than one tune. 
+
+-<circle> Tunes are seperated with ==one blank line==. A blank line ends a tune.
+-<circle> Give
