@@ -15,6 +15,8 @@
   -<circle> Melanie Klein
   -<circle> Donald Winnicott
   -<circle> Harry Guntrip
+  -<circle> R. D. Laing
+  -<circle> Late Clinicians
 
 ---
 
@@ -134,8 +136,6 @@ In Freud, sexual energy. In Fairbairn and later object relations theory, it mean
 **Cathexis / decathexis**
 *Cathexis* is investing emotional energy in a person, idea, or thing. *Decathexis* is withdrawing it. Schizoid withdrawal can be described as decathexis from the outside world and recathexis of the inner world.
 
----
-
 ### ==<blue>Ronald Fairbairn==
 
 Fairbairn (1940s–1950s) is often considered the most important schizoid theorist. He believed the schizoid position is the most basic layer of the human mind.
@@ -182,8 +182,6 @@ The dividing of the self and its objects into separate parts (central, libidinal
 **Futility**
 Fairbairn's term for the characteristic schizoid feeling: not exactly sadness, but a sense that nothing is worth doing and nothing matters. He contrasted it with depressive guilt.
 
----
-
 ### ==<blue>Melanie Klein==
 
 **Paranoid-schizoid position**
@@ -195,7 +193,6 @@ The later, more mature state in which a person can see others as whole, mixed, s
 **Projective identification**
 Putting unwanted parts of oneself into another person (in fantasy) and then experiencing that person as having those qualities, sometimes in ways that subtly influence how the other person actually behaves.
 
----
 
 ### ==<blue>Donald Winnicott==
 
@@ -217,7 +214,6 @@ A teddy bear or blanket is the classic transitional object: something between in
 **The capacity to be alone**
 Winnicott's idea that healthy solitude grows from having been alone *in the presence of* a caring person. Schizoid solitude may be a defensive substitute for this.
 
----
 
 ### ==<blue>Harry Guntrip==
 
@@ -235,9 +231,8 @@ Guntrip's image of the ultimate schizoid wish: total safety from all demands and
 **Schizoid compromise**
 A partial relationship that allows some closeness while keeping protective distance. The phrase was later developed by Ralph Klein.
 
----
 
-### ==M>R. D. Laing
+### ==<blue>R. D. Laing==
 
 **Ontological insecurity**
 Laing's term (*The Divided Self*, 1960) for a basic lack of confidence that one's self is real, solid, and continuous. The ontologically insecure person feels their very existence is under threat in relationships.
@@ -260,9 +255,7 @@ Laing's version of Winnicott's false self: a set of behaviours that interacts wi
 **The divided self**
 Laing's overall picture of the schizoid split between inner self and outer behaviour.
 
----
-
-### Later clinicians
+### ==<blue>Late Clinicians==
 
 **Schizoid dilemma**
 Ralph Klein's term for the central conflict: *How do I get closeness without losing myself?*
