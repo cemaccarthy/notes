@@ -15,5 +15,5 @@ Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogu
 ```typst
 #import "@preview/typed-smiles:0.14.0": *
 
-#smiles(CC(C)C[C@@H](CC(=O)O)CN)
+#smiles("CC(C)C[C@@H](CC(=O)O)CN")
 ```
