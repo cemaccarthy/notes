@@ -8,7 +8,15 @@
   -<circle> Two Faces of Schizoid Personality
   -<circle> How it Differs from Similar Conditions
   -<circle> Treatment
-2. 
+2. Foundations
+  -<circle> Bleuler and Early Psychiatry
+  -<circle> Object Relations Theory: The Core Vocabulary
+  -<circle> Ronald Fairbairn
+  -<circle> Melanie Klein
+  -<circle> Donald Winnicott
+  -<circle> Harry Guntrip
+
+---
 
 ## The Fundamentals of Schizoid Personality Disorder
 
@@ -128,7 +136,7 @@ In Freud, sexual energy. In Fairbairn and later object relations theory, it mean
 
 ---
 
-### Ronald Fairbairn
+### ==<blue>Ronald Fairbairn==
 
 Fairbairn (1940s–1950s) is often considered the most important schizoid theorist. He believed the schizoid position is the most basic layer of the human mind.
 
@@ -176,7 +184,7 @@ Fairbairn's term for the characteristic schizoid feeling: not exactly sadness, b
 
 ---
 
-### Melanie Klein
+### ==<blue>Melanie Klein==
 
 **Paranoid-schizoid position**
 Klein's term for the earliest way of experiencing the world (first months of life, but also a state adults return to). The world is split into all-good and all-bad, anxiety is about being attacked or annihilated, and the main defenses are splitting and projection. Klein adopted "schizoid" from Fairbairn.
@@ -189,7 +197,7 @@ Putting unwanted parts of oneself into another person (in fantasy) and then expe
 
 ---
 
-### Donald Winnicott
+### ==<blue>Donald Winnicott==
 
 **True self**
 The spontaneous, authentic core of a person, where real feeling and creativity come from.
@@ -211,7 +219,7 @@ Winnicott's idea that healthy solitude grows from having been alone *in the pres
 
 ---
 
-### Harry Guntrip
+### ==<blue>Harry Guntrip==
 
 Guntrip, a patient and student of Fairbairn and later of Winnicott, wrote extensively on schizoid states.
 
