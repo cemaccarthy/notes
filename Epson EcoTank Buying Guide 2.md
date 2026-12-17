@@ -10,12 +10,12 @@
 
 | | EcoTank Pro ET-5850 | EcoTank Photo ET-8550 | EcoTank Pro ET-16600 |
 |---|---|---|---|
-| Price (CAD) | $1,039.99 (Staples.ca) | $1,099.99 (epson.ca) | $1,369.99 (Staples.ca); $1,299.99 at Best Buy Canada (sold out online when checked) |
-| Best for | Heavy office use, text-heavy books | Photos, art, book covers | Wide-format office work, 11×17 signatures |
-| Max paper size | Legal (8.5×14") | 13×19" (borderless) | 13×19" |
-| Ink | All pigment, 4 colours | 6 colours: pigment black + dye | All pigment, 4 colours |
-| Auto two-sided | Yes | Yes | Yes |
-| Speed (ISO) | 25 ppm black and colour | 16 black / 12 colour | 25 black / 12 colour |
+| ==Price (CAD)== | $1,039.99 (Staples.ca) | $1,099.99 (epson.ca) | $1,369.99 (Staples.ca); $1,299.99 at Best Buy Canada (sold out online when checked) |
+| ==Best for== | Heavy office use, text-heavy books | Photos, art, book covers | Wide-format office work, 11×17 signatures |
+| ==Max paper size== | Legal (8.5×14") | 13×19" (borderless) | 13×19" |
+| ==Ink== | All pigment, 4 colours | 6 colours: pigment black + dye | All pigment, 4 colours |
+| ==Auto two-sided== | Yes | Yes | Yes |
+| ==Speed (ISO)== | 25 ppm black and colour | 16 black / 12 colour | 25 black / 12 colour |
 | Cardstock and covers | Fair | Excellent (up to 1.3 mm) | Good (up to 68 lb / 256 gsm) |
 
 ## Which buyer should get which
