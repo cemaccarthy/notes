@@ -52,4 +52,4 @@ Animal studies in which the α2δ<sub>1</sub> binding site was mutated show the 
 
 ### ==<blue>Clinical Relevance of the Mechansim==
 
-Pregabalin seems to act mainly on neuron that are already overactive, rather than suppresing 
+Pregabalin seems to act mainly on neuron that are already overactive, rather than suppressing normal transmission across the board
