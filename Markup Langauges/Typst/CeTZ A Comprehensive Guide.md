@@ -98,3 +98,13 @@ z: number vector
   -<disc> Sets up the y vector of the coordinate system to `(0, y, 0)` or to the given vector.
 -<circle> **z** `number` `vector`
   -<disc> Sets up the z vector of the coordinate system to `(0, 0, z)` or to the given vector.
+
+==**Canvas**==
+
+```cetz
+canvas(
+length: length,
+x: number vector,
+y: number vector,
+z: number vector
+```
