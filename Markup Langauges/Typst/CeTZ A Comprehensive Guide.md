@@ -61,3 +61,6 @@ import cetz.draw: *
 ```
 
 You can now call the draw functions within the body and they’ll produce some graphics! Typst will evaluate the code block and pass the result to the canvas function for rendering. The canvas does not have typical width and height parameters. Instead its size will grow and shrink to fit the drawn graphic. By default 1 coordinate unit is 1 cm, this can be changed by setting the length: parameter.
+
+### ==<blue>Styling==
+
