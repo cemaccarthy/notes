@@ -14,5 +14,5 @@ import cetz.draw: *
 })
 ```
 
-Note that draw functions are imported inside the scope of the canvas block. This is recommended as
-some draw functions override Typst’s functions such as `line` .
+Note that draw functions are imported inside the scope of the canvas block. This is recommended as some draw functions override Typst’s functions such as `line` .
+
