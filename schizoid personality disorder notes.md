@@ -3,7 +3,12 @@
 ## Table of Contents
 
 1. The Fundamentals of Schizoid Personality Disorder
-  1. 
+  -<circle> The DSM-V-TR Diagnostic Criteria
+  -<circle> The Causes of Schzioid Peronsonality Disorder
+  -<circle> Two Faces of Schizoid Personality
+  -<circle> How it Differs from Similar Conditions
+  -<circle> Treatment
+2. 
 
 ## The Fundamentals of Schizoid Personality Disorder
 
@@ -13,9 +18,7 @@ Schizoid personality disorder (SzPD) is a long-standing pattern of **detachment 
 
 "Schizoid" comes from the Greek *schizo-* ("split") and *-oid* ("like"). Eugen Bleuler coined it in 1908 for a tendency to direct attention toward one's inner life rather than outward. The "split" refers to a gap between the inner self and the outside world, or between thinking and feeling. It does **not** mean a split personality, and SzPD is **not** a mild form of schizophrenia, although the two were historically linked.
 
-### The DSM-V-TR DIagnositic Criteria 
-
-### The official criteria (DSM-5-TR, summarized)
+### ==<blue>The DSM-V-TR Diagnositic Criteria==
 
 A pervasive pattern, starting by early adulthood, of detachment from social relationships and restricted emotional expression, shown by at least four of:
 
@@ -51,7 +54,7 @@ The DSM describes someone who truly doesn't want relationships. Many clinicians,
 | **Depression** | Withdrawal is a change from how the person used to be, rather than lifelong |
 | **Schizophrenia** | Involves psychosis (hallucinations, delusions); SzPD does not |
 
-### Treatment
+### ==<blue>Treatment==
 
 - People with SzPD usually come to therapy for something else: depression, anxiety, burnout, loneliness, or a crisis.
 - **Psychodynamic therapy**, **schema therapy**, and **mentalization-based approaches** are often used. The research base is small.
@@ -60,7 +63,9 @@ The DSM describes someone who truly doesn't want relationships. Many clinicians,
 
 ---
 
-## Foundations: Bleuler and Early Psychiatry
+## Foundations 
+
+### ==<blue>Bleuler and Early Psychiatry==
 
 **Schizoid**
 Bleuler's term (1908) for a turning of attention inward, toward one's own thoughts and fantasies and away from the external world. He saw it as a normal tendency that becomes a problem when exaggerated.
