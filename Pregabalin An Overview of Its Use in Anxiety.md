@@ -48,4 +48,8 @@ Pregabalin bind with high affinity to the ==<green>α2δ<sub>1</sub>== and ==<gr
 2. Decreases the release of excitatory neurotransmitters, including **glutamte**, **noradrenaline**, and **substance P**. 
 3. Dampens neuronal hyperexcitability in circuits thought to drive anxiety, such as the amygdala and related limbic structures. 
 
-Animal studies in which the α2δ<sub>1</sub> binding site was mutated show the the 
+Animal studies in which the α2δ<sub>1</sub> binding site was mutated show the the drug's anxiolytic-like, analgesic, and anticonvulsant effects depend on this interaction. 
+
+### ==<blue>Clinical Relevance of the Mechansim==
+
+Pregabalin seems to act mainly on neuron that are 
