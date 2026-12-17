@@ -46,4 +46,6 @@ Pregabalin bind with high affinity to the ==<green>α2δ<sub>1</sub>== and ==<gr
 
 1. Reduces depolarization-induced calcium influx into overexcited presynaptic nerve terminals. 
 2. Decreases the release of excitatory neurotransmitters, including **glutamte**, **noradrenaline**, and **substance P**. 
-3. Dampens neuronal hyperexcitability in circuits thought to drive anxiety, such as the 
+3. Dampens neuronal hyperexcitability in circuits thought to drive anxiety, such as the amygdala and related limbic structures. 
+
+Animal studies in which the α2δ<sub>1</sub> binding site was mutated show the the 
