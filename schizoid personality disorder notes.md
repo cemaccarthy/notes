@@ -1,5 +1,9 @@
 # Schizoid Personality Disorder: AN Indpeth Overview
 
+## Table of Contents
+
+
+
 ## The Fundamentals of Schizoid Personality Disorder
 
 Schizoid personality disorder (SzPD) is a long-standing pattern of **detachment from relationships** and **limited emotional expression**, where the person turns inward toward their own mind and away from the outside world.
@@ -53,7 +57,9 @@ The DSM describes someone who truly doesn't want relationships. Many clinicians,
 - Therapists generally go slowly, respect the person's need for distance, and avoid pushing intimacy too fast.
 - No medication treats the personality itself, but co-occurring depression or anxiety can be treated.
 
-## Foundations: Bleuler and early psychiatry
+---
+
+## Foundations: Bleuler and Early Psychiatry
 
 **Schizoid**
 Bleuler's term (1908) for a turning of attention inward, toward one's own thoughts and fantasies and away from the external world. He saw it as a normal tendency that becomes a problem when exaggerated.
@@ -76,7 +82,7 @@ Ernst Kretschmer's two poles of schizoid temperament. *Hyperaesthetic* means ove
 **Psychaesthetic proportion**
 Kretschmer's term for the particular mix of hyperaesthetic and anaesthetic qualities in any one schizoid person. Most have both: a cool exterior over a sensitive interior.
 
-### Object relations theory: the core vocabulary
+### ==<blue>Object Relations Theory: The Core Vocabulary==
 
 **Object**
 In psychoanalysis, an *object* is anything a person forms an emotional attachment to, usually **another person** (often a parent), but also part of a person, a thing, or an idea. The odd word comes from grammar: the self is the *subject* who feels; the person felt about is the *object*. It does not imply treating people as things.
