@@ -24,4 +24,5 @@ Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogu
 
 Pregabalin has an unusually simple pharmacokinetic profile, which is part of its clinical appeal"
 
--<dash> **Absorption:** oral bioavailability is ≥90%, and does not depend on the dose. Pea
+-<dash> **Absorption:** oral bioavailability is ≥90%, and does not depend on the dose.
+-<dash> Peak
