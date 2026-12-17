@@ -47,14 +47,14 @@ Only three models handle these sizes:
 |---|---|
 | ==ET-8550== | 11×17, A3 and 13×19, with borderless prints up to 13×19" |
 | ==ET-15000== | Up to 13×19", but borderless only up to 11×17" |
-| ET-16600 / ET-16650 | Both front trays of the ET-16650 take up to 11×17"; the rear feed takes sheets up to 12.95" wide |
+| ==ET-16600 / ET-16650== | Both front trays of the ET-16650 take up to 11×17"; the rear feed takes sheets up to 12.95" wide |
 
 ### Thick paper
 
-- **ET-8550:** the best at this. It prints on cardstock and other media up to 1.3 mm thick, fed one sheet at a time through the rear slot.
-- **ET-16600:** handles thick paper from 91 to 256 g/m² (25 to 68 lb).
+- ==<green>**ET-8550:**== the best at this. It prints on cardstock and other media up to 1.3 mm thick, fed one sheet at a time through the rear slot.
+- ==<green>**ET-16600:**== handles thick paper from 91 to 256 g/m² (25 to 68 lb).
 
-> **Caution:** a B&H buyer said their ET-8550 kept jamming on 13×19 paper. Test that size while you can still return the printer.
+> ==<red>**Caution:**== a B&H buyer said their ET-8550 kept jamming on 13×19 paper. Test that size while you can still return the printer.
 
 ## Bookbinding
 
