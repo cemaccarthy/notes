@@ -16,7 +16,7 @@
 | ==Ink== | All pigment, 4 colours | 6 colours: pigment black + dye | All pigment, 4 colours |
 | ==Auto two-sided== | Yes | Yes | Yes |
 | ==Speed (ISO)== | 25 ppm black and colour | 16 black / 12 colour | 25 black / 12 colour |
-| Cardstock and covers | Fair | Excellent (up to 1.3 mm) | Good (up to 68 lb / 256 gsm) |
+| ==Cardstock and covers== | Fair | Excellent (up to 1.3 mm) | Good (up to 68 lb / 256 gsm) |
 
 ## Which buyer should get which
 
