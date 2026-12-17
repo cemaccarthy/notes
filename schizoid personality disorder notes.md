@@ -278,7 +278,7 @@ Otto Kernberg's broad term for a level of personality functioning marked by iden
 **Millon's subtypes**
 Theodore Millon described four schizoid variations: **languid** (depressive), **remote** (avoidant/schizotypal), **depersonalized** (detached from self), and **affectless** (compulsive).
 
-### General psychiatric and descriptive terms
+### ==<blue>General Psychiatric and Descriptive Terms==
 
 **Affect / flat affect / restricted affect**
 *Affect* is the outward expression of emotion. *Flat* affect means very little visible emotion; *restricted* means a narrowed range.
