@@ -42,4 +42,6 @@ Despite its structureal similarity to GAVA, pregabalin does **not** bind to GABA
 
 ### ==<blue>Binding to the α2δ Subunit== 
 
-Pregabalin bind with high affinity to the ==α2δ<sub>1==
+Pregabalin bind with high affinity to the ==<green>α2δ<sub>1</sub>== and ==<green>α2δ<sub>2</sub> auxiliary subunits== of presynaptic voltage-gated calcium channels in the central nervous system. Binding at this site:
+
+1. Reduces depolarization-induced calcium influx into overexcited pre
