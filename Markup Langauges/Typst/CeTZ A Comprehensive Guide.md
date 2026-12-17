@@ -6,13 +6,37 @@
 
 This is the minimal starting point in a .typ file:
 
-```
+```cetz
 #import "@preview/cetz:0.5.3"
 #cetz.canvas({
-import cetz.draw: *
-...
+  import cetz.draw: *
+  ...
 })
 ```
 
 Note that draw functions are imported inside the scope of the canvas block. This is recommended as some draw functions override Typst’s functions such as `line` .
 
+==<blue>Examples==
+
+```cetz
+
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  // Draw a circle
+  circle((0, 0))
+  // Draw a line
+  line((1,-1), (2,1))
+})
+```
+
+```typst
+#import "@preview/cetz:0.5.3"
+#cetz.canvas({
+  import cetz.draw: *
+  // Draw a circle
+  circle((0, 0))
+  // Draw a line
+  line((1,-1), (2,1))
+})
+```
