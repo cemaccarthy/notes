@@ -2,14 +2,14 @@
 
 ## Table of Contents
 
-1. The Fundamentals of Schizoid Personality Disorder
+1. **The Fundamentals of Schizoid Personality Disorder**
   -<circle> The DSM-V-TR Diagnostic Criteria
   -<circle> The Causes of Schzioid Peronsonality Disorder
   -<circle> Two Faces of Schizoid Personality
   -<circle> How it Differs from Similar Conditions
   -<circle> Treatment
-2. Foundations
-  -<circle> Bleuler and Early Psychiatry
+2. **A Glossary of Schizoid Terminology**
+  -<circle> Foundations: Bleuler and Early Psychiatry
   -<circle> Object Relations Theory: The Core Vocabulary
   -<circle> Ronald Fairbairn
   -<circle> Melanie Klein
@@ -73,7 +73,7 @@ The DSM describes someone who truly doesn't want relationships. Many clinicians,
 
 ---
 
-##  A Dlossary of Schizoid 
+##  A Glossary of Schizoid Terminology
 
 ### ==<blue>Foundations: Bleuler and Early Psychiatry==
 
@@ -277,8 +277,6 @@ Otto Kernberg's broad term for a level of personality functioning marked by iden
 
 **Millon's subtypes**
 Theodore Millon described four schizoid variations: **languid** (depressive), **remote** (avoidant/schizotypal), **depersonalized** (detached from self), and **affectless** (compulsive).
-
----
 
 ### General psychiatric and descriptive terms
 
