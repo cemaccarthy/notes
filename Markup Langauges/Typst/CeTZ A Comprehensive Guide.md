@@ -46,4 +46,4 @@ Note that draw functions are imported inside the scope of the canvas block. This
 Many CeTZ functions expect data in certain formats which we will call types. Note that these are actually made up of Typst primitives.
 ==`coordinate`==: A position on the canvas specified by any coordinate system.
 ==`number`==: Any of `float`, `int` or `length`. 
-==``==
+==`style`==: Represents options passed to draw functions that affect how elements are drawn. They are normally taken in the form of named arguments to the draw functions or sometimes can be a dictionary for a single argument.
