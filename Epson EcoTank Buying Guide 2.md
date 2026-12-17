@@ -75,38 +75,3 @@ Only three models handle these sizes:
 | ==Best overall== | ET-16600 / ET-16650 |
 | ==Best value for half-letter books== | ET-5850 (or ET-3950 for mostly-text books) |
 | ==Best for illustrated books and covers== | ET-8550 |
-
----
-
-## Sources
-
-**Canadian prices**
-
-- [Epson Canada: EcoTank Photo ET-8550](https://epson.ca/For%20Work/Printers/Inkjet/EcoTank-Photo-ET-8550-All-in-One-Wide-format-Supertank-Printer/p/C11CJ21201)
-- [Staples.ca: EcoTank Pro ET-5850](https://www.staples.ca/products/2971255-en-epson-ecotank-pro-et-5850-all-in-one-colour-cartridge-free-supertank-printer)
-- [Staples.ca: EcoTank Pro ET-16600](https://www.staples.ca/products/2971257-en-epson-ecotank-pro-et-16600-wide-format-all-in-one-colour-cartridge-free-supertank-printer)
-- [Staples.ca: EcoTank ET-15000](https://www.staples.ca/products/2971256-en-epson-ecotank-et-15000-all-in-one-colour-cartridge-free-supertank-printer)
-- [Best Buy Canada: EcoTank Pro ET-16600](https://bestbuy.ca/en-ca/product/15045940)
-
-**Specs and reviews**
-
-- [Epson: EcoTank Photo ET-8550 product page](https://epson.com/For-Home/Printers/Photo/EcoTank-Photo-ET-8550-Wireless-Wide-format-All-in-One-Supertank-Printer/p/C11CJ21201)
-- [Epson: ET-8500/ET-8550 paper specifications](https://files.support.epson.com/docid/cpd5/cpd59879/source/specifications/references/et8500_8550_l8160_l8180/spex_paper_et8500_8550.html)
-- [Epson: ET-8550 rear feeder vs. rear feed slot FAQ](https://epson.com/faq/SPT_C11CJ21201~faq-0000bbe-et8500_8550)
-- [Epson: ET-16600 paper specifications](https://files.support.epson.com/docid/cpd5/cpd59047/source/specifications/references/et16600_l15150/spex_paper_et16600_5880.html)
-- [Epson: ET-16600 refurbished product page](https://epson.com/Clearance-Center/Inkjet-Printers/EcoTank-Pro-ET-16600-Wide-format-All-in-One-Supertank-Printer---Refurbished/p/C11CH72201-N)
-- [Epson: ET-15000 spec sheet (laptopsdirect PDF)](https://www.laptopsdirect.co.uk/PDFs/781881311C11CH96401CA_2_Original.pdf)
-- [B&H: ET-8550](https://www.bhphotovideo.com/c/product/1639048-REG/epson_c11cj21201_ecotank_et_8550_all_in_one_printer.html)
-- [B&H: ET-8500](https://www.bhphotovideo.com/c/product/1639047-REG/epson_c11cj20201_ecotank_et_8500_all_in_one_printer.html)
-- [B&H: ET-5850](https://www.bhphotovideo.com/c/product/1524991-REG/epson_c11cj29201_ecotank_pro_et_5850_all_in_one.html)
-- [B&H: ET-16650](https://www.bhphotovideo.com/c/product/1524996-REG/epson_c11ch71201_ecotank_pro_et_16650_wide_format.html)
-- [B&H: ET-15000 Q&A](https://www.bhphotovideo.com/c/product/1524993-REG/epson_c11ch96201_ecotank_et_15000_all_in_one_cartridge_free.html/reviews)
-- [RTINGS: best Epson printers](https://rtings.com/printer/reviews/epson)
-- [RTINGS: ET-2400 review](https://www.rtings.com/printer/reviews/epson/ecotank-et-2400)
-- [RTINGS: ET-3950 review](https://rtings.com/printer/reviews/epson/ecotank-et-3950)
-- [Yahoo Tech: ET-4950 review](https://tech.yahoo.com/computing/articles/epson-ecotank-et-4950-review-100000550.html)
-- [Popular Science: best Epson printers](https://www.popsci.com/gear/best-epson-printers)
-- [Best Buy: ET-16600](https://www.bestbuy.com/site/6397582.p)
-- [Best Buy: ET-2980](https://www.bestbuy.com/product/epson-ecotank-et-2980-wireless-all-in-one-color-supertank-inkjet-printer-black/JJG9Q2P75S/sku/6621250)
-- [Thewearify: supertank printers (pigment vs. dye)](https://thewearify.com/?p=230894)
-- [Peggy O'Mara: tank printers for high-volume printing](https://www.peggyomara.com/best-tank-printers-for-high-volume-printing/)
