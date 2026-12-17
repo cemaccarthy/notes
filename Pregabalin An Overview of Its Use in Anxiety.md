@@ -31,4 +31,11 @@ Pregabalin has an unusually simple pharmacokinetic profile, which is part of its
 -<circle> **Distribution:** it does not bind to plasma proteins. 
 -<circle> **Metabolism:** it is essentially not metabolized and does not involve the cytochrome P450 system. 
   -<disc> The pharmacokinetic drug interactions are minimal. 
--<circle> **Elimination:** It is extreted through unchanges by the kidneys, with an elimination half-life of about 6 hours. This is why it is given two or three times daily. and why the dose must be redu 
+-<circle> **Elimination:** It is extreted through unchanges by the kidneys, with an elimination half-life of about 6 hours. 
+  -<disc> This is why it is given two or three times daily, and why the dose must be reduced in renal impairment.  
+
+---
+
+## Mechanism of Action
+
+Despite its structureal similarity to GA
