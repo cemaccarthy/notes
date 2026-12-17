@@ -10,7 +10,7 @@ States and Canada it is approved only for neuropathic pain, fibromyalgia, and (i
 
 This article will review what pregabalin is, how it works, how well it preforms in GAD, social anxiety disorder (SAD), and panic disorder, and the practical issues of tenability, dosing, and abuse potential. 
 
-## What is Pregabalin
+## II. What is Pregabalin
 
 Pregabalin *((S)-3-(aminomethyl)-5-methylhexanoic acid)* is a structural analogue of the inhibitory neurotransmitter γ-aminobutyric acid (GABA). It was develioped as the successor to gabapentin and is sold under the brand name *Lyrica*, among others. 
 
@@ -52,4 +52,8 @@ Animal studies in which the α2δ<sub>1</sub> binding site was mutated show the 
 
 ### ==<blue>Clinical Relevance of the Mechansim==
 
-Pregabalin seems to act mainly on neuron that are already overactive, rather than suppressing normal transmission across the board
+Pregabalin seems to act mainly on neuron that are already overactive, rather than suppressing normal transmission across the board. This may explain why it calms anxiety without the broad GABA<sub>A</sub> enhancement produced by benzodiazepines. Because it works differently from serotonergic drugs, it also does not cause the early "activation" (jitteriness, worsened anxiety) or the sexual dysfunction often seen with SSRIs or SNRIs, and its anxiolytic effect appears much sooner. 
+
+---
+
+###
