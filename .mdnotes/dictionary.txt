@@ -1,5 +1,6 @@
 ADHD
 Alopecia
+aminobutyric
 Aripiprazole
 Atomoxetine
 Cetz
@@ -10,6 +11,7 @@ Dextroamphetamine
 Escitalopram
 fibromyalgia
 Finasteride
+GABA
 Inkjet
 inkjets
 lilaq
