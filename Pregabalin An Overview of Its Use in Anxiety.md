@@ -4,4 +4,4 @@
 
 ## I. Introduction
 
-Anxiety disorders are among the most common psychiatric conditions, and many pateints do not respont fully to first-line antidepressants or cannot tolerate them. Pregabalin offers a pharmacologically distinct 
+Anxiety disorders are among the most common psychiatric conditions, and many pateints do not respont fully to first-line antidepressants or cannot tolerate them. Pregabalin offers a pharmacologically distinct option. Pregabalin is approved for generalized anxiety disorder (GAD
