@@ -53,7 +53,7 @@ The DSM describes someone who truly doesn't want relationships. Many clinicians,
 - Therapists generally go slowly, respect the person's need for distance, and avoid pushing intimacy too fast.
 - No medication treats the personality itself, but co-occurring depression or anxiety can be treated.
 
-### Foundations: Bleuler and early psychiatry
+## Foundations: Bleuler and early psychiatry
 
 **Schizoid**
 Bleuler's term (1908) for a turning of attention inward, toward one's own thoughts and fantasies and away from the external world. He saw it as a normal tendency that becomes a problem when exaggerated.
@@ -75,8 +75,6 @@ Ernst Kretschmer's two poles of schizoid temperament. *Hyperaesthetic* means ove
 
 **Psychaesthetic proportion**
 Kretschmer's term for the particular mix of hyperaesthetic and anaesthetic qualities in any one schizoid person. Most have both: a cool exterior over a sensitive interior.
-
----
 
 ### Object relations theory: the core vocabulary
 
