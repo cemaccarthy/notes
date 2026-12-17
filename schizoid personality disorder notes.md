@@ -237,7 +237,7 @@ A partial relationship that allows some closeness while keeping protective dista
 
 ---
 
-### R. D. Laing
+### ==M>R. D. Laing
 
 **Ontological insecurity**
 Laing's term (*The Divided Self*, 1960) for a basic lack of confidence that one's self is real, solid, and continuous. The ontologically insecure person feels their very existence is under threat in relationships.
