@@ -72,9 +72,11 @@ Only three models handle these sizes:
 
 | Use | Pick |
 |---|---|
-| Best overall | ET-16600 / ET-16650 |
-| Best value for half-letter books | ET-5850 (or ET-3950 for mostly-text books) |
-| Best for illustrated books and covers | ET-8550 |
+| ==Best overall== | ET-16600 / ET-16650 |
+| ==Best value for half-letter books== | ET-5850 (or ET-3950 for mostly-text books) |
+| ==Best for illustrated books and covers== | ET-8550 |
+
+---
 
 ## Sources
 
