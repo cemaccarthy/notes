@@ -56,16 +56,22 @@ Learning the vocabulary up front makes every set of instructions easier to follo
 
 ### The parts of a book
 
-```
-          HEAD (top edge)
-        ┌─────────────────┐
-        │                 │
- SPINE  │                 │  FORE-EDGE
- (back) │     FRONT       │  (opening edge)
-        │     COVER       │
-        │                 │
-        └─────────────────┘
-          TAIL (bottom edge)
+```typst
+#align(center, grid(
+  columns: (auto, 6cm, auto),
+  rows: (auto, 8cm, auto),
+  column-gutter: 0.8em,
+  row-gutter: 0.6em,
+  align: center + horizon,
+
+  [], [*HEAD* (top edge)], [],
+
+  [*SPINE* \ (back)],
+  rect(width: 100%, height: 100%, stroke: 1pt)[*FRONT* \ *COVER*],
+  [*FORE-EDGE* \ (opening edge)],
+
+  [], [*TAIL* (bottom edge)], [],
+))
 ```
 
 | Term | Meaning |
