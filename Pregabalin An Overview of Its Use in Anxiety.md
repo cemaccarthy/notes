@@ -36,7 +36,7 @@ Pregabalin has an unusually simple pharmacokinetic profile, which is part of its
 
 ---
 
-## Mechanism of Action
+## III. Mechanism of Action
 
 Despite its structureal similarity to GAVA, pregabalin does **not** bind to GABA<sub>A</sub> or GABA<sub>B</sub> receptors, is not converted into GABA, and does not directly change GABA uptake or breakdown. Its anxiolytic effects instead come fro a different target. 
 
@@ -56,4 +56,5 @@ Pregabalin seems to act mainly on neuron that are already overactive, rather tha
 
 ---
 
-###
+### VI. Use and Efficacy in Anxiety Disorders
+
