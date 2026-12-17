@@ -36,3 +36,19 @@ No single cause is known. Likely contributors include:
 
 The DSM describes someone who truly doesn't want relationships. Many clinicians, especially those from the psychoanalytic tradition, see a second, more common picture: someone who **longs for connection but experiences it as threatening**, and so withdraws. This is often called the *secret* or *covert* schizoid. Much of the terminology below comes from theorists trying to understand that hidden inner side.
 
+### ==<blue>How it Differs from Similar Conditions==
+
+| Condition | Key difference from SzPD |
+|---|---|
+| **Avoidant personality** | Wants closeness but fears rejection and humiliation |
+| **Schizotypal personality** | Adds odd beliefs, magical thinking, or unusual perceptions |
+| **Autism spectrum** | Social differences rooted in communication and sensory processing, present from early childhood |
+| **Depression** | Withdrawal is a change from how the person used to be, rather than lifelong |
+| **Schizophrenia** | Involves psychosis (hallucinations, delusions); SzPD does not |
+
+### Treatment
+
+- People with SzPD usually come to therapy for something else: depression, anxiety, burnout, loneliness, or a crisis.
+- **Psychodynamic therapy**, **schema therapy**, and **mentalization-based approaches** are often used. The research base is small.
+- Therapists generally go slowly, respect the person's need for distance, and avoid pushing intimacy too fast.
+- No medication treats the personality itself, but co-occurring depression or anxiety can be treated.
