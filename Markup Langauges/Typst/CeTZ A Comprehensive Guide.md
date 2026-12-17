@@ -75,3 +75,8 @@ You can style draw elements by passing the relevant named arguments to their dra
 
 ### ==<blue>Canvas==
 
+==**make-ctx**==
+
+```cetz
+
+```
