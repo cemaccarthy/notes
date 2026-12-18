@@ -15,3 +15,7 @@
 | Bri | Autism |
 ----------------
 | Walked on tippy toes | Yes |
+
+```nomnoml
+[<actor>Bri] ->is [<abstract>]
+```
