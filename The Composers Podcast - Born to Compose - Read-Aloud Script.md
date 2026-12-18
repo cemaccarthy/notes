@@ -1,3 +1,5 @@
+# The Composer's Podcast with Andrew Williams
+
 Here’s a question I want you to sit with for a second. If you took two people who share exactly the same DNA, and one of them practised music for twenty thousand hours more than the other… who’d have the better ear?
 
 You’d think the answer is obvious. It isn’t. Stick around.
