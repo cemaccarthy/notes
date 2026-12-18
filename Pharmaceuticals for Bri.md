@@ -4,9 +4,12 @@
 
 -<square> **Product:** Ketamine
   -<circle> **Quantity:** 2,000 mg
-  -<circle> **Price:**
-    -<disc> **CA$:** ==$89.10 CAD==
+  -<circle> **Price**
+    -<disc> **$CA:** ==$89.10 CAD==
     -<disc> **Bitcoin:** ==0.00138 BTC==
 
 -<square> **Product:** Dextromethamphetamine
-  -<circle> **Quantity:** 
+  -<circle> **Quantity:** 2,000 mg
+  -<circle> **Price**
+    -<disc> **$CA:** 
+    -<disc> **Bitcoin:**
