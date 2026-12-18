@@ -17,5 +17,5 @@
 | Walked on tippy toes | Yes |
 
 ```nomnoml
-[<actor>]
+[<actor>Joise] ->is [<class> Airdale Terrior]
 ```
