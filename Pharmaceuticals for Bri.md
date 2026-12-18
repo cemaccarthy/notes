@@ -8,4 +8,12 @@
   -<disc> **$CA:** $110 CAD
   -<disc> **Bitcoin** 0.00170 BTC
 
-==<blue>Ketamine==
+
+## ==<blue>nedspharmacy==
+
+-<square> **Product:** Dextromethamphetamine
+  -<circle> **Description:** 92.5 percent Mass Spec Tested; no l-methamphetamine found
+  -<circle> **Quantity:** 7 g
+  -<circle> **Price** 
+    -<disc> **$CA:** $110 CAD
+    -<disc> **Bitcoin** 0.00170 BTC
