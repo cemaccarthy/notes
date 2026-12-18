@@ -1,5 +1,7 @@
 # Drugs to Buy 
 
+## What We Want
+
 1. Ketamine
 2. 2-CB (Maybe)
 3. Hydromorphones
@@ -12,4 +14,8 @@
 10. 4-HO-MET
 11. O-PCE
 
-1. K
+---
+
+## Order of Importance
+
+1. Ketamine
