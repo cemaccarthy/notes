@@ -8,4 +8,5 @@
     -<disc> **CA$:** ==$89.10 CAD==
     -<disc> **Bitcoin:** ==0.00138 BTC==
 
--<square>
+-<square> **Product:** Dextromethamphetamine
+  -<circle> **Quantity:** 
