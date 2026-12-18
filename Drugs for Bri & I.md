@@ -6,4 +6,5 @@
 4. Opium (Maybe)
 5. Oxycodone
 6. Dextromethamphetamine
-7. 1-Propyl Lysergic Acid Diethylmide 
+7. 1-Propyl Lysergic Acid Diethylamide
+8.  
