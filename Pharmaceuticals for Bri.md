@@ -19,4 +19,4 @@
     -<disc> **Dose:** 15 mg per Tablet
   -<circle> **Price**
     -<disc> **$CA:** ==$145.20 CAD==
-    -<disc> **Bitcoin:** ====
+    -<disc> **Bitcoin:** ==0.00226 BTC==
