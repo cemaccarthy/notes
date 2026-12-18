@@ -1,27 +1,5 @@
-# The Composer’s Podcast — Born to Compose?
 
-Dec 17, 2026 · @Christopher MacCarthy
-
-## Production notes
-
-Solo episode, about 4,000 spoken words, which runs roughly 25 minutes at a natural conversational pace of about 160 words a minute. Host: Andrew Williams. Bracketed lines are cues for music, sound and delivery; they are not read aloud.
-
-| Segment | Topic | Approx. time |
-| --- | --- | --- |
-| Cold open and intro | Who Andrew is, what the episode covers | 0:00–2:30 |
-| 1 | The 10,000-hour myth | 2:30–5:30 |
-| 2 | The Swedish twin studies | 5:30–9:00 |
-| 3 | Musical ability in the genes | 9:00–12:00 |
-| 4 | Prodigies and savants | 12:00–15:30 |
-| 5 | Composers and overtraining | 15:30–19:30 |
-| 6 | How the rules can lock you in | 19:30–22:30 |
-| 7 | What this means for you, and outro | 22:30–25:00 |
-
-## Cold open and introduction
-
-*\[COLD OPEN — no music. Andrew speaks close to the mic.\]*
-
-**ANDREW:** Here’s a question I want you to sit with for a second. If you took two people who share exactly the same DNA, and one of them practised music for twenty thousand hours more than the other… who’d have the better ear?
+Here’s a question I want you to sit with for a second. If you took two people who share exactly the same DNA, and one of them practised music for twenty thousand hours more than the other… who’d have the better ear?
 
 *\[Beat.\]*
 
