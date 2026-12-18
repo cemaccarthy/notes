@@ -1,7 +1,5 @@
 # Obsessive-Compulsive Personality Disorder (OCPD): How It Shows Up, How It Affects Love and Mood, and How It Differs from BPD and OCD
 
-> *This article is for general education. It is not a diagnostic tool. Only a 
-
 ---
 
 ## What Is OCPD?
