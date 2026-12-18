@@ -4,4 +4,6 @@
 2. 2-CB (Maybe)
 3. Hydromorphones
 4. Opium (Maybe)
-5. 
+5. Oxycodone
+6. Dextromethamphetamine
+7. 1-Propyl Lysergic Acid Diethylmide 
