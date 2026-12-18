@@ -14,4 +14,8 @@
     -<disc> **$CA:** ==$84.70 CAD==
     -<disc> **Bitcoin:** ==0.00132 BTC==
 
--<>
+-<square> **Product:** Oxycodone
+  -<circle> **Quantity:** 
+  -<circle> **Price**
+    -<disc> **$CA:** ==$89.10 CAD==
+    -<disc> **Bitcoin:** ==0.00138 BTC==
