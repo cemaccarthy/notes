@@ -18,5 +18,5 @@
   -<circle> **Quantity:** 10 Instant-Release Tablets
     -<disc> **Dose:** 15 mg per Tablet
   -<circle> **Price**
-    -<disc> **$CA:** ==$89.10 CAD==
+    -<disc> **$CA:** ==$ CAD==
     -<disc> **Bitcoin:** ==0.00138 BTC==
