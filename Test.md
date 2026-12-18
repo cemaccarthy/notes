@@ -14,4 +14,4 @@
 
 | Bri | Autism |
 ----------------
-| Walked 
+| Walked on tippy toes | Yes |
