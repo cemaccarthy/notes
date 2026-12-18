@@ -12,4 +12,4 @@
   -<circle> **Quantity:** 2,000 mg
   -<circle> **Price**
     -<disc> **$CA:** ==$84.70 CAD==
-    -<disc> **Bitcoin:** ==$==
+    -<disc> **Bitcoin:** ====
