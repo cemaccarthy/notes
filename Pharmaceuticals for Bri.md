@@ -35,6 +35,6 @@
   -<circle> **Quantity:** 100 mg
   -<circle> **Price**
     -<disc> **$CA:** ==$46.20 CAD==
-    -<disc> **Bitcoin:** ====
+    -<disc> **Bitcoin:** ==0.00072 BTC==
 
 Total: $319
