@@ -28,7 +28,7 @@
 -<square> **Product:** 2C-B
   -<circle> **Quantity:** 250 mg
   -<circle> **Price**
-    -<disc> **$CA:** ==$145.20 CAD==
+    -<disc> **$CA:** ==$88.00 CAD==
     -<disc> **Bitcoin:** ==0.00226 BTC==
 
 Total: $319
