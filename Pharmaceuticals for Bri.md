@@ -4,4 +4,4 @@
 - **Merchant:** nedspharmacy
 - **Description:** 92.5 percent Mass Spec Tested; no l-methamphetamine found
 - **Price** 
-  -<disc> 
+  -<disc> **$CA:** 
