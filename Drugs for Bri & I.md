@@ -7,4 +7,4 @@
 5. Oxycodone
 6. Dextromethamphetamine
 7. 1-Propyl Lysergic Acid Diethylamide
-8. 
+8. 5-MeO-MiPT 
