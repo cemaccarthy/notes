@@ -2,4 +2,4 @@
 
 ==<blue>**Dextromethamphetamine**==
 - **Merchant:** nedspharmacy
-- ****
+- **Description:** 
