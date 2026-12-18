@@ -29,6 +29,6 @@
   -<circle> **Quantity:** 250 mg
   -<circle> **Price**
     -<disc> **$CA:** ==$88.00 CAD==
-    -<disc> **Bitcoin:** ==0.00226 BTC==
+    -<disc> **Bitcoin:** ==0.00137 BTC==
 
 Total: $319
