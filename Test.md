@@ -12,4 +12,6 @@
 
 ~~strikethrough~~
 
-| Bri | 
+| Bri | Autism |
+----------------
+| Walked 
