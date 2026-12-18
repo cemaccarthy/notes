@@ -11,5 +11,5 @@
 -<square> **Product:** Dextromethamphetamine
   -<circle> **Quantity:** 2,000 mg
   -<circle> **Price**
-    -<disc> **$CA:** 
-    -<disc> **Bitcoin:**
+    -<disc> **$CA:** ==$84.70 CAD==
+    -<disc> **Bitcoin:** ==$==
