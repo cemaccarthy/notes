@@ -21,5 +21,4 @@
     -<disc> **$CA:** ==$145.20 CAD==
     -<disc> **Bitcoin:** ==0.00226 BTC==
 
--<square> ==<blue>**Shipping**==
-  -<circle> 
+Total:
