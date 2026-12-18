@@ -16,6 +16,3 @@
 ----------------
 | Walked on tippy toes | Yes |
 
-```nomnoml
-[<actor>Joise] ->is [<class> Airdale Terrior]
-```
