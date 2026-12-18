@@ -1,4 +1,4 @@
 # Pharmaceuticals for Bri
 
 **Dextromethamphetamine**
-**bold**
+**Merchant:** 
