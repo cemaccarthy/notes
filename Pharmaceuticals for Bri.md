@@ -21,4 +21,8 @@
     -<disc> **$CA:** ==$145.20 CAD==
     -<disc> **Bitcoin:** ==0.00226 BTC==
 
-Total:
+---
+
+
+
+Total: $319
