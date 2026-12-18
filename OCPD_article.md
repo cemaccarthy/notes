@@ -1,7 +1,5 @@
 # Obsessive-Compulsive Personality Disorder (OCPD): How It Shows Up, How It Affects Love and Mood, and How It Differs from BPD and OCD
 
----
-
 ## What Is OCPD?
 
 Obsessive-compulsive personality disorder (OCPD) is a long-standing pattern of **preoccupation with orderliness, perfectionism, and mental and interpersonal control**. This comes at the cost of flexibility, openness, and efficiency. It is one of the most common personality disorders. Estimates in the general population usually fall between about **2% and 8%**, depending on the study and how it was measured.
