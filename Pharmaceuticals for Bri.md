@@ -31,4 +31,10 @@
     -<disc> **$CA:** ==$88.00 CAD==
     -<disc> **Bitcoin:** ==0.00137 BTC==
 
+-<square> **Product:** O-PCE
+  -<circle> **Quantity:** 100 mg
+  -<circle> **Price**
+    -<disc> **$CA:** ==$88.00 CAD==
+    -<disc> **Bitcoin:** ==0.00137 BTC==
+
 Total: $319
