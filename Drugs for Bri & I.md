@@ -1,3 +1,4 @@
 # Drugs to Buy 
 
-1. 
+1. Ketamine
+2. 2-CB (Maybe)
