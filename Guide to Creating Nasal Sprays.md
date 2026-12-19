@@ -224,7 +224,8 @@ where:
 ```
 
 ```typst
-tex
+#set text(size: 14pt)
+$g_"NaCl" = (0.009 × V_mL) - 
 ```
 
 **Include:**
