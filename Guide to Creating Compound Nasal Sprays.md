@@ -47,4 +47,8 @@ $%(w/v) = ("g solute" / "mL solution") × 100$
 > **mL** solution = final volume
 > **100** = constant, converts a per-mL fraction into a per-100-mL figure
 
-4. **Tonicity**; Sodium Chloride Equivalent Method==
+4. ==<blue>**Tonicity**; Sodium Chloride Equivalent Method==
+
+```typst
+g "NaCl" = (0.009 × V) − (E × W)
+```
