@@ -2,4 +2,5 @@
 
 ## Equipment
 
-1. Miligram accurate scale ()
+1. Miligram accurate scale (0.001 g accuracy)
+2. 
