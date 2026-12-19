@@ -15,10 +15,10 @@
 -<circle> Side Table
 -<circle> Coffee Table
 -<circle> TV Stand
-11. Bookshelf
+-<circle> Bookshelf
 
 ## Kitchen
 
-Dining Table
-Dining Chairs
+-<circle> Dining Table
+-<circle> Dining Chairs
 
