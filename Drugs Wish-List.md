@@ -1,37 +1,38 @@
 # Drugs Wish-List
 
-## I. Dissociatives
+## ==<blue>I. Dissociatives==
 
 - [ ] Ketamine 
 
-## II. Opioids
+## ==<blue>II. Opioids==
 
 - [ ] Hydromorphone
 - [ ] Oxycodone
 - [ ] Morphine
 - [ ] Opium
 
-## III. Stimulants
+## ==<blue>III. Stimulants==
 
 - [ ] Dextromethamphetamine
 
-## IV. Psychedelics
+## ==<blue>IV. Psychedelics==
 
-### Lysergamides 
+### ==<red>Lysergamides==
 
 - [ ] 1P-LSD
 - [ ] 1cP-AL-LAD
 
-### Tryptamines 
+### ==<red>Tryptamines==
 
 - [ ] 4-HO-MET
 - [ ] 4-HO-DiPT
 - [ ] 5-MeO-MiPT
 
-### Phenethylamines
+### ==<red>Phenethylamines==
 
 - [ ] 2-CB
 
-## B
+## ==<blue>V. Benzodiazepines==
+
 - [ ] Alprazolam
 - [ ] Diazepam
