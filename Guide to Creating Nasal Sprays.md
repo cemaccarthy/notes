@@ -231,7 +231,8 @@ $g_"NaCl" = (0.009 × V_mL) - Sigma (w_i × E_i)$
 
 - $V_mL$ = total batch volume
 - 0.009 = grams of NaCl per mL for isotonicity, i.e., 0.9%
-- 
+- $w_i$ = grams of each solute i
+- $E_i$ = sodium chloride equivalent of solute i
 ```
 
 **Include:**
