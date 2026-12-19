@@ -88,9 +88,9 @@ $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 > -<dash> ΔT<sub>f</sub> = °C of depression the drug already contributes
 >   -<disc> You look up and scale 
 >   -<disc> Δ means "change in," T<sub>f</sub> is freezing temperature
-> -<dash> 0.576 °C = the FPD of a 1% w/v NaCl solution. Dividing by it converts "degrees of depression still needed" into "percent NaCl needed." 
->   -<disc> Dividing by it converts "degrees still needed" into "percent NaCl needed."
+> -<dash> 0.576 °C = the FPD of a 1% w/v NaCl solution
+>   -<disc> Dividing by it converts "degrees of depression still needed" into "percent NaCl needed." 
 >
 > Result is in %(w/v).
 
-The structure is: target minus what you already have, divided by what one unit of the fix provides.
+==<blue>****==
