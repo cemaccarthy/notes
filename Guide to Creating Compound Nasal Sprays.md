@@ -113,11 +113,11 @@ $m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 $"pH" = "pKa" + log(["salt"] ÷ ["acid"])$
 ```
 > -<dash> pH = you set as a target, then solve for the ratio
-> -<dash> pKa — you look up — fixed for each buffer system; polyprotic acids have several and you use the one nearest your target pH
-• p (in both pH and pKa) — means "negative base-10 logarithm of"
-• log — base 10, not natural log
-• [ ] — brackets mean "concentration of"
-• [salt] — the conjugate base; [acid] — the undissociated acid
+> -<dash> pKa = fixed for each buffer system; polyprotic acids have several and you use the one nearest your target pH, you look up
+> -<dash> p (in both pH and pKa) = "negative base-10 logarithm of"
+> -<dash> log — base 10, not natural log
+> -<dash> [ ] — brackets mean "concentration of"
+> -<dash> [salt] — the conjugate base; [acid], the undissociated acid
 
 No numeric constants. But rearranging introduces one: ratio = 10^(pH − pKa) — the 10 is there because you're undoing a base-10 log.
 
