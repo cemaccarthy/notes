@@ -1,7 +1,7 @@
 # STANDARD OPERATING PROCEDURE (SOP)
 ## Compounding of Nonsterile and Sterile Nasal Spray Preparations
 
-> **Do not use this document for self-compounding or patient-specific dosing decisions.**
+> [!warning] **Do not use this document for self-compounding or patient-specific dosing decisions.**
 
 ---
 
