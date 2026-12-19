@@ -11,6 +11,6 @@
 -<square> **Product:** Dextromethamphetamine
   -<circle> **Quantity:** 1,000 mg
   -<circle> **Price**
-    -<disc> **$CA:** ==$84.70 CAD==
+    -<disc> **$CA:** ==$49.50 CAD==
     -<disc> **Bitcoin:** ==0.00132 BTC==
 
