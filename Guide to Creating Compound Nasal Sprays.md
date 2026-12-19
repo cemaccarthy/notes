@@ -78,3 +78,6 @@ $E = 17 × (L_"iso" / M_W)$
 
 5. ==<blue>**Freezing Point Depression Method**==
 
+```typst
+$"%NaCl" = (0.52 − ΔT_f) / 0.576
+```
