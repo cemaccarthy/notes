@@ -3,4 +3,5 @@
 ## Equipment
 
 1. Miligram accurate scale (0.001 g accuracy)
-2. 
+2. Graduated cylinder (10 mL)
+3. 
