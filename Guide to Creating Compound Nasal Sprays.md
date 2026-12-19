@@ -61,4 +61,10 @@ $g_"NaCl" = (0.009 × V) − (E × W)$
 > The grams of NaCl that produce the same osmotic effect as 1 g of that drug. Tabulated in Remington and the USP.
 > -<dash> W = grams of active in the preparation.
 >-<dash> E × W is therefore the osmotic work the drug is already doing, expressed in NaCl-equivalent grams.
+>
+> The answer is the shortfall. If it comes out negative, the preparation is already hypertonic — add no salt, and decide whether to dilute or accept it.
+
+```typst
+
+```
 
