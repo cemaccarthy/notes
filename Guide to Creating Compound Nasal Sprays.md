@@ -74,7 +74,7 @@ $E = 17 × (L_"iso" / M_W)$
 > -<dash> M<sub>W</sub> = molecular weight, g/mol
 > -<dash> 17 is a derived constant reconciling the 0.52 °C target with NaCl's own figures
 > 
-> Sanity check it: for NaCl itself, 17 × 3.4 / 58.44 = 0.99 ≈ 1.0, which is right, since NaCl's E is 1 by definition
+> ==Sanity check it:== for NaCl itself, 17 × 3.4 / 58.44 = 0.99 ≈ 1.0, which is right, since NaCl's E is 1 by definition
 
 5. ==<blue>**Freezing Point Depression Method**==
 
@@ -90,6 +90,7 @@ $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 >   -<disc> Δ means "change in," T<sub>f</sub> is freezing temperature
 > -<dash> 0.576 = constant, °C, the depression caused by a 1% w/v NaCl solution 
 >   -<disc> Dividing by it converts "degrees still needed" into "percent NaCl needed."
-• Result is in %w/v.
+>
+> Result is in %(w/v).
 
 The structure is: target minus what you already have, divided by what one unit of the fix provides.
