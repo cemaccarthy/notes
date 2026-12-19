@@ -94,4 +94,8 @@ $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 > 
 > ==The structure is:== target minus what you already have, divided by what one unit of the fix provides
 
-==<blue>****==
+==<blue>**Osmolarity**==
+
+```typst
+$
+```
