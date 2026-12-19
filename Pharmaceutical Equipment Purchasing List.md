@@ -8,4 +8,3 @@
 4. Glass stir rods
 5. Pipette
 6. Weigh Boats
-7. Mortar and pestle
