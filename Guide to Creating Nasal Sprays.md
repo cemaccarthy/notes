@@ -835,9 +835,9 @@ If USP <797> applies, use Category-based BUDs. Do not apply USP <795> defaults t
 
 ---
 
-## 10. PATIENT COUNSELING & ADMINISTRATION TECHNIQUE
+## ==<blue>10. PATIENT COUNSELING & ADMINISTRATION TECHNIQUE==
 
-### 11.1 Counseling Points
+### ==<red>10.1 Counseling Points==
 
 1. **Indication and expected onset**
    - Intranasal steroids may take days to 1–2 weeks for full effect.
@@ -891,11 +891,11 @@ If USP <797> applies, use Category-based BUDs. Do not apply USP <795> defaults t
    - Schedule efficacy/tolerability check.
    - Document counseling.
 
-### 11.2 Sample Counseling Script
+### ==<red>10.2 Sample Counseling Script==
 
 > “This is a compounded nasal spray made specifically for you. [Shake well first.] Before the first use, prime it by spraying into the air away from your face until you see a fine mist — about [X] sprays. Gently blow your nose, tilt your head slightly forward, close one nostril, and aim the tip toward the outer wall of the other nostril — away from the middle wall — while sniffing gently. Repeat on the other side. Try not to blow your nose for about 15 minutes. [This medicine takes several days to reach full effect, so use it every day even if you don’t feel better right away.] Store it [in the refrigerator / at room temperature] and throw it away after [BUD], even if there’s some left. A little stinging or sneezing can happen at first; call us if you get persistent nosebleeds, pain, or a whistling sound when you breathe. Don’t share the bottle.”
 
-### 11.3 Counseling Documentation
+### ==<red>10.3 Counseling Documentation==
 
 Record in patient profile:
 
@@ -909,28 +909,28 @@ Record in patient profile:
 
 ---
 
-## 12. CLEANING, WASTE & CROSS-CONTAMINATION CONTROL
+## ==<blue>q1. CLEANING, WASTE & CROSS-CONTAMINATION CONTROL==
 
-### 12.1 Cleaning & Disinfection Principles
+### ==<red>11.1 Cleaning & Disinfection Principles==
 
 - Clean first, then disinfect.
 - Disinfectants do not work reliably on dirty surfaces.
 - Remove residue with germicidal detergent, then apply disinfectant.
 
-#### Nonsterile Area — USP <795>
+#### ==<orange>Nonsterile Area — USP <795>==
 
 - Clean with germicidal detergent.
 - Then apply 70% IPA.
 - Allow to air-dry.
 - Clean before each batch, after spills, and at end of day.
 
-#### Sterile Area — USP <797>
+#### ==<orange>Sterile Area — USP <797>==
 
 - Follow chapter cleaning/sporicidal schedule.
 - Wipe ISO 5 surfaces with sterile 70% IPA.
 - Work cleanest to dirtiest, top to bottom, overlapping unidirectional strokes.
 
-#### Hazardous Area — USP <800>
+#### ==<orange>Hazardous Area — USP <800>==
 
 - Deactivation.
 - Decontamination.
@@ -938,7 +938,7 @@ Record in patient profile:
 - Dedicated tools.
 - Verify residue limits where applicable.
 
-### 12.2 Cleaning Frequency — Minimum
+### ==<red>11.2 Cleaning Frequency — Minimum==
 
 | Surface/Item | Frequency |
 |---|---|
@@ -949,7 +949,7 @@ Record in patient profile:
 | Walls, ceilings, storage bins | Weekly to monthly per policy |
 | Water system | Per qualified schedule; monitor microbial counts |
 
-### 12.3 Cross-Contamination Controls
+### ==<red>11.3 Cross-Contamination Controls==
 
 - Dedicated equipment for beta-lactam antibiotics, hormones, hazardous drugs, and high-sensitization-risk APIs.
 - Clearly segregate and label.
@@ -960,7 +960,7 @@ Record in patient profile:
 - Separate storage for allergens/hazardous materials.
 - Control airflow and traffic.
 
-### 12.4 Waste Disposal
+### ==<red>11.4 Waste Disposal==
 
 | Waste Type | Handling |
 |---|---|
@@ -972,9 +972,9 @@ Record in patient profile:
 
 Document waste streams and disposal manifests.
 
-### 12.5 Spill Response
+### ==<red>11.5 Spill Response==
 
-#### Non-Hazardous
+#### ==<orange>Non-Hazardous
 
 1. Contain.
 2. Clean with detergent + disinfectant.
