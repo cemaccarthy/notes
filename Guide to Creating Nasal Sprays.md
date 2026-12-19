@@ -167,7 +167,7 @@ Complete before writing or approving the MFR:
 
 ### ==<red>3.4 Preservation Strategy==
 
-#### ==<orange>4.4.1 Multidose Aqueous Products==
+#### ==<orange>3.4.1 Multidose Aqueous Products==
 
 Multidose aqueous nasal sprays generally require an effective preservative system unless:
 
@@ -175,7 +175,7 @@ Multidose aqueous nasal sprays generally require an effective preservative syste
 - Assigned a very short refrigerated BUD as a nonpreserved aqueous preparation; or
 - Otherwise justified by validated data and regulation.
 
-#### 4.4.2 USP <51>
+#### ==<orange>3.4.2 USP <51>====
 
 USP <51> Antimicrobial Effectiveness Testing is the gold standard for preservative efficacy.
 
@@ -185,7 +185,7 @@ Most 503A pharmacies cannot run USP <51> on every batch. Therefore:
 - Send representative batches to a contract lab during formula validation.
 - Do not assume a preservative works because it appears in a different formula.
 
-#### 4.4.3 Benzalkonium Chloride Pitfalls
+#### ==<orange>3.4.3 Benzalkonium Chloride Pitfalls==
 
 BAC may be:
 
@@ -201,19 +201,19 @@ Where feasible, consider preservative-free formats:
 - Sterile multidose devices.
 - Short-BUD refrigerated nonpreserved products.
 
-#### 4.4.4 Water Control
+#### ==<orange>3.4.4 Water Control==
 
 - Use Purified Water USP or better.
 - Monitor water system microbial counts.
 - Never use tap water, bottled drinking water, or unverified store-bought distilled water for compounding.
 - Document water source, lot/date, and qualification status.
 
-### 4.5 Tonicity Calculation — Sodium Chloride Equivalent Method
+### ==<red>3.5 Tonicity Calculation — Sodium Chloride Equivalent Method==
 
 **Definition:**  
 E = grams of NaCl osmotically equivalent to 1 g of the substance.
 
-```text
+```
 NaCl required (g) = (0.009 × V_mL) − Σ (w_i × E_i)
 
 where:
@@ -223,7 +223,7 @@ where:
   E_i   = sodium chloride equivalent of solute i
 ```
 
-Include:
+**Include:**
 
 - API.
 - Buffer salts.
