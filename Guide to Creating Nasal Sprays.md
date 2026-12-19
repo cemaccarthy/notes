@@ -50,7 +50,7 @@ Related but distinct dosage forms are addressed only where they intersect:
 | Compounding Technician | Weighing/measuring, compounding per MFR, documentation, cleaning — only after documented competency |
 | QA Designee | Environmental monitoring review, equipment calibration logs, complaint/OOS investigation, annual SOP review |
 
-### 1.4 Rule of Two
+### ==<red>1.4 Rule of Two
 
 Every critical step must be performed by one qualified person and independently verified by a second qualified person, with both initials recorded.
 
@@ -70,7 +70,7 @@ Critical steps include:
 
 ## 2. REGULATORY & STANDARDS FRAMEWORK
 
-### 2.1 Applicable USP Chapters
+### ==<red>2.1 Applicable USP Chapters
 
 | Chapter | Subject | Relevance |
 |---|---|---|
