@@ -75,3 +75,6 @@ $E = 17 × (L_"iso" / M_W)$
 > -<dash> 17 is a derived constant reconciling the 0.52 °C target with NaCl's own figures
 > 
 > Sanity check it: for NaCl itself, 17 × 3.4 / 58.44 = 0.99 ≈ 1.0, which is right, since NaCl's E is 1 by definition
+
+5. ==<blue>**Freezing Point Depression Method**==
+
