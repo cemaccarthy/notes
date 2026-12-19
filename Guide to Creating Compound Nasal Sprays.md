@@ -119,9 +119,12 @@ $"pH" = "pKa" + log(["salt"] ÷ ["acid"])$
 > -<dash> [ ] — brackets mean "concentration of"
 > -<dash> [salt] — the conjugate base; [acid], the undissociated acid
 >
->No numeric constants. But rearranging introduces one: ratio = 10^(pH − pKa) — the 10 is there because you're undoing a base-10 log.
+> No numeric constants. But rearranging introduces one: ratio = 10^(pH − pKa) — the 10 is there because you're undoing a base-10 log.
 >
->Units cancel in the ratio, so molarity or moles both work. Two consequences worth holding onto: capacity is maximal at pH = pKa, where the ratio is 1:1, and the buffer stops doing useful work outside pKa ± 1. Note also that this equation gives you the ratio but says nothing about capacity — that comes from total buffer concentration, typically 0.01–0.1 M.
+> Units cancel in the ratio, so molarity or moles both work. Two consequences worth holding onto: capacity is maximal at pH = pKa, where the ratio is 1:1, and the buffer stops doing useful work outside pKa ± 1. Note also that this equation gives you the ratio but says nothing about capacity — that comes from total buffer concentration, typically 0.01–0.1 M.
 
 ==<blue>**Alligation Alternate**==
 
+```typst
+
+```
