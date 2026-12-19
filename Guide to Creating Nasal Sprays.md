@@ -11,18 +11,6 @@
 | **Approved By:** | [Pharmacist-in-Charge / PIC] |
 | **Applies To:** | All pharmacists and technicians authorized to compound |
 
----
-
-> ## ⚠️ CRITICAL DISCLAIMER
-> This document is an **educational template for licensed pharmacy professionals**. It is **NOT** a validated Master Formulation Record (MFR) and must **NOT** be used to compound any preparation without:
->
-> 1. Verification against a **validated, stability-supported formulation** from a recognized source, such as PCCA, peer-reviewed *International Journal of Pharmaceutical Compounding* (IJPC), Trissel’s, or an in-house stability study.
-> 2. A **legally valid, patient-specific prescription**.
-> 3. Compliance with the **current official texts** of USP <795>, <797>, <800> as applicable, FDA policy, and your state/provincial board of pharmacy regulations.
-> 4. Review and approval by the **Pharmacist-in-Charge**.
->
-> Illustrative formulas and calculations below are for **teaching purposes only**. Numerical values — including E-values, solubilities, pH ranges, preservative concentrations, and beyond-use dates — must be independently verified against primary references before use.
->
 > **Do not use this document for self-compounding or patient-specific dosing decisions.**
 
 ---
