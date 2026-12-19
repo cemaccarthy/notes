@@ -17,9 +17,9 @@ $ C ("mg"/"mL") = D / V $
 > -<dash> D = dose delivered by one spray, in mg. 
 >   -<disc> ~Watch this:~ if the prescription reads 20 mg twice daily given as one spray in each nostril, D is 10, not 20. Divide the per-dose amount by the number of actuations per dose.
 > -<dash> V = the metered volume of the pump, in mL. 
-> This is fixed by the hardware — you read it off the pump spec, you don't choose it. Common values are 0.05, 0.1, and 0.14 mL.
-• C comes out in mg/mL.
-> where `D` = dose per spray (mg) and `V` = metered volume of the pump (usually 0.05 or 0.1 mL). A 20 mg dose from a 0.1 mL pump needs 200 mg/mL. Multiply by total fill volume for the quantity to weigh, plus overage for pump priming and dead volume (typically 10–20%).
+>   -<dash> This is fixed by the hardware, you read it off the pump spec, you don't choose it. Common values are 0.05, 0.1, and 0.14 mL.
+> -<dash> C comes out in mg/mL.
+> A 20 mg dose from a 0.1 mL pump needs 200 mg/mL. Multiply by total fill volume for the quantity to weigh, plus overage for pump priming and dead volume (typically 10–20%).
 
 2. ==<blue>**Dilution / strength adjustment**==
 
