@@ -12,5 +12,5 @@
   -<circle> **Quantity:** 1,000 mg
   -<circle> **Price**
     -<disc> **$CA:** ==$49.50 CAD==
-    -<disc> **Bitcoin:** ==0.00132 BTC==
+    -<disc> **Bitcoin:** ==0.00073013 BTC==
 
