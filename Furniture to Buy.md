@@ -2,22 +2,22 @@
 
 ## Bedroom
 
-1. Bed frame
-2. Mattress 
-3. Desk
-4. Desk Chair
-5. Dresser
-6. Nightstands
+-<circle> Bed frame
+-<circle> Mattress 
+-<circle> Desk
+-<circle> Desk Chair
+-<circle> Dresser
+-<circle> Nightstands
 
 ## Living Room
 
-7. Sofa
-8. Side Table
-9. Coffee Table
-10. TV Stand
+-<circle> Sofa
+-<circle> Side Table
+-<circle> Coffee Table
+-<circle> TV Stand
 11. Bookshelf
 
-
+## Kitchen
 
 Dining Table
 Dining Chairs
