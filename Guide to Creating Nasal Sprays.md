@@ -225,7 +225,7 @@ where:
 
 ```typst
 #set text(size: 14pt)
-$g_"NaCl" = (0.009 × V_mL) - 
+$g_"NaCl" = (0.009 × V_mL) - Sigma (w_i × E_i)
 ```
 
 **Include:**
