@@ -730,9 +730,9 @@ Round per MFR/policy. Label must reflect deliverable volume/doses. Document reco
 | Leak/assembly | Invert, gentle pressure | No leakage; pump secure |
 | Label accuracy | 100% check vs. Rx and CR | Zero defects |
 
-### ==<red>.2 Microbial Quality
+### ==<red>8.2 Microbial Quality==
 
-#### USP <1111> Acceptance Criteria for Nasal Route — Nonsterile
+#### ==<orange>USP <1111> Acceptance Criteria for Nasal Route — Nonsterile==
 
 | Test | Limit |
 |---|---|
@@ -740,7 +740,7 @@ Round per MFR/policy. Label must reflect deliverable volume/doses. Document reco
 | Total combined yeasts/molds count, TYMC | ≤10¹ CFU/mL |
 | Specified microorganisms | Absence of *Staphylococcus aureus* and *Pseudomonas aeruginosa* in 1 mL |
 
-Routine per-batch microbial testing is not generally required under USP <795>, but is prudent for:
+**Routine per-batch microbial testing is not generally required under USP <795>, but is prudent for:**
 
 - Nonpreserved products.
 - High-risk patients.
@@ -750,15 +750,15 @@ Routine per-batch microbial testing is not generally required under USP <795>, b
 
 Use USP <61>/<62> methods via qualified lab.
 
-#### Sterile Products — USP <797>
+#### ==<orange>Sterile Products — USP <797>====
 
 - Sterility testing per chapter for Category 2/3 as applicable.
 - Endotoxin testing where indicated.
 - Bacterial endotoxin limits per route/patient.
 
-### 9.3 When to Outsource Testing
+### ==<red>8.3 When to Outsource Testing==
 
-Outsource during formula validation, not typically per 503A batch:
+**Outsource during formula validation, not typically per 503A batch:**
 
 - Assay/content uniformity by HPLC.
 - USP <51> preservative efficacy.
@@ -769,11 +769,11 @@ Outsource during formula validation, not typically per 503A batch:
 
 Document lab qualifications and results in the MFR file.
 
-### 9.4 Release Authority
+### ==<red>8.4 Release Authority=-
 
 Only the pharmacist may release a batch.
 
-Any failed specification:
+**Any failed specification:**
 
 1. Quarantine.
 2. Initiate OOS procedure.
@@ -784,9 +784,9 @@ Any failed specification:
 
 ---
 
-## 10. PACKAGING, LABELING & BEYOND-USE DATING
+## ==<blue>9. PACKAGING, LABELING & BEYOND-USE DATING==
 
-### 10.1 Container-Closure Selection
+### ==<red>9.1 Container-Closure Selection==
 
 - Use metered-dose nasal pump with documented metered volume and priming instructions.
 - Obtain supplier CoA/lot traceability.
@@ -798,9 +798,9 @@ Any failed specification:
 - Use tamper-evident features where available.
 - Use child-resistant packaging where required.
 
-### 10.2 Labeling
+### ==<red>9.2 Labeling==
 
-Required or strongly recommended auxiliary labels:
+**Required or strongly recommended auxiliary labels:**
 
 - “For intranasal use only.”
 - “SHAKE WELL before each use” — suspensions.
@@ -811,12 +811,12 @@ Required or strongly recommended auxiliary labels:
 - Sulfite warning if applicable.
 - Preservative-free statement if applicable.
 
-### 10.3 Beyond-Use Date Assignment
+### ==<red>9.3 Beyond-Use Date Assignment==
 
 **BUD ≠ expiration date.**  
 BUD is assigned from the date of compounding and capped by the earliest expiry of any ingredient.
 
-#### USP <795> 2023 Revision — Default Maximum BUDs
+#### ==<orange>USP <795> 2023 Revision — Default Maximum BUDs==
 
 > Verify current official text and state-specific limits.
 
@@ -835,7 +835,7 @@ If USP <797> applies, use Category-based BUDs. Do not apply USP <795> defaults t
 
 ---
 
-## 11. PATIENT COUNSELING & ADMINISTRATION TECHNIQUE
+## 10. PATIENT COUNSELING & ADMINISTRATION TECHNIQUE
 
 ### 11.1 Counseling Points
 
