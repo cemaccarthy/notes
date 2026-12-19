@@ -42,7 +42,7 @@ $ C_1V_1 = C_2V_2 $
 $%(w/v) = ("g solute" / "mL solution") × 100$
 ```
 
-> w/v = weight in volume, the answer, a percent strength, calculated
-> g solute = grams of drug
-> mL solution = final volume
-> 
+> **w/v** = weight in volume, the answer, a percent strength, calculated
+> **g solute** = grams of drug
+> **mL** solution = final volume
+> **100** = constant, converts a per-mL fraction into a per-100-mL figure
