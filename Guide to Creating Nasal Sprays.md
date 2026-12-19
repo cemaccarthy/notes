@@ -119,7 +119,7 @@ Every critical step must be performed by one qualified person and independently 
 
 ### ==<red>3.1 Preformulation Checklist==
 
-Complete before writing or approving the MFR:
+**Complete before writing or approving the MFR:**
 
 - [ ] API identity, salt form, and potency correction.
 - [ ] Anhydrous vs. hydrate form.
@@ -169,7 +169,7 @@ Complete before writing or approving the MFR:
 
 #### ==<orange>3.4.1 Multidose Aqueous Products==
 
-Multidose aqueous nasal sprays generally require an effective preservative system unless:
+**Multidose aqueous nasal sprays generally require an effective preservative system unless:**
 
 - Prepared sterile and packaged to maintain sterility; or
 - Assigned a very short refrigerated BUD as a nonpreserved aqueous preparation; or
@@ -179,7 +179,7 @@ Multidose aqueous nasal sprays generally require an effective preservative syste
 
 USP <51> Antimicrobial Effectiveness Testing is the gold standard for preservative efficacy.
 
-Most 503A pharmacies cannot run USP <51> on every batch. Therefore:
+**Most 503A pharmacies cannot run USP <51> on every batch. Therefore:**
 
 - Use only formulas with documented preservative efficacy for the same matrix.
 - Send representative batches to a contract lab during formula validation.
@@ -187,7 +187,7 @@ Most 503A pharmacies cannot run USP <51> on every batch. Therefore:
 
 #### ==<orange>3.4.3 Benzalkonium Chloride Pitfalls==
 
-BAC may be:
+**BAC may be:**
 
 - Inactivated by anionic drugs/surfactants.
 - Bound by nonionic micelles, such as polysorbates.
@@ -195,7 +195,7 @@ BAC may be:
 - Ciliotoxic at higher concentrations.
 - Associated with irritation or paradoxical congestion.
 
-Where feasible, consider preservative-free formats:
+**Where feasible, consider preservative-free formats:**
 
 - Unit-dose.
 - Sterile multidose devices.
