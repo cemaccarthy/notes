@@ -12,6 +12,8 @@
 ## Living Room
 
 7. Sofa
+8. Side Table
+9. Coffee 
 
 
 
