@@ -5,7 +5,7 @@
 
 ---
 
-## TABLE OF CONTENTS
+## ==<blue>TABLE OF CONTENTS==
 
 1. Purpose, Scope & Responsibilities  
 2. Regulatory & Standards Framework  
@@ -25,13 +25,13 @@
 
 ---
 
-## 1. PURPOSE, SCOPE & RESPONSIBILITIES
+## ==<blue>1. PURPOSE, SCOPE & RESPONSIBILITIES==
 
-### 1.1 Purpose
+### ==<red>1.1 Purpose==
 
 To define a standardized, reproducible, and compliant process for compounding intranasal spray preparations — solutions and suspensions — that ensures identity, strength, quality, purity, and uniformity of the finished preparation.
 
-### 1.2 Scope
+### ==<red>1.2 Scope==
 
 This SOP covers aqueous nasal sprays prepared in metered-dose pump bottles.
 
@@ -41,7 +41,7 @@ Related but distinct dosage forms are addressed only where they intersect:
 - **Nasal drops, gels, ointments, powders** — out of scope.
 - **Nebulized/aerosolized nasal products** — out of scope due to different droplet-size and pulmonary-deposition requirements.
 
-### 1.3 Responsibilities
+### ==<red>1.3 Responsibilities
 
 | Role | Responsibility |
 |---|---|
