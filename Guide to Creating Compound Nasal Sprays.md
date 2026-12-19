@@ -11,7 +11,7 @@ Compounded nasal sprays are built as a **vehicle** (base) + **active ingredient*
 1. ==<blue>**Dose per actuation → required concentration (the nasal-spray-specific one)**==
 
 ```typst
-$ C (mg/mL) = D / V $
+$ C ("mg"/"mL") = D / V $
 ```
 
 where D = dose per spray (mg) and V = metered volume of the pump (usually 0.05 or 0.1 mL). A 20 mg dose from a 0.1 mL pump needs 200 mg/mL. Multiply by total fill volume for the quantity to weigh, plus overage for pump priming and dead volume (typically 10–20%).
