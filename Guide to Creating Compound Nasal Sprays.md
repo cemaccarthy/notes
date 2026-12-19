@@ -11,6 +11,7 @@ Compounded nasal sprays are built as a **vehicle** (base) + **active ingredient*
 1. ==<blue>**Dose per actuation → required concentration (the nasal-spray-specific one)**==
 
 ```typst
+#set text(size: 14pt)
 $ C ("mg"/"mL") = D / V $
 ```
 
