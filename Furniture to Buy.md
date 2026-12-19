@@ -5,4 +5,6 @@
 3. Sofa
 4. Dresser
 5. Nightstands
-6. 
+6. Dining Table
+7. Dining Chairs
+8. 
