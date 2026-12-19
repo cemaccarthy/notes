@@ -314,6 +314,10 @@ where d = scale interval.
 Apply an additional safety factor per USP <1251> and local policy.
 ```
 
+```typst
+
+```
+
 **Rule:**  
 If the required API mass is below MWQ, you must use an aliquot or scale the batch up. Never weigh below MWQ.
 
