@@ -20,5 +20,5 @@ $ C ("mg"/"mL") = D / V $
 2. ==<blue>**Dilution / strength adjustment**==
 
 ```typst
-
+$ C₁V₁ = C₂V₂ $
 ```
