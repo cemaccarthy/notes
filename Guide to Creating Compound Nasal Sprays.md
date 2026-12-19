@@ -54,7 +54,7 @@ $%(w/v) = ("g solute" / "mL solution") × 100$
 $g_"NaCl" = (0.009 × V) − (E × W)$
 ```
 
-> -<0.009 is 0.9% expressed as g/mL. So 0.009 × V is the grams of NaCl that would make V mL isotonic if nothing else were in the bottle.
+> -<dash> 0.009 is 0.9% expressed as g/mL. So 0.009 × V is the grams of NaCl that would make V mL isotonic if nothing else were in the bottle.
 • V = final volume, mL.
 • E = the drug's sodium chloride equivalent — the grams of NaCl that produce the same osmotic effect as 1 g of that drug. Tabulated in Remington and the USP.
 • W = grams of active in the preparation.
