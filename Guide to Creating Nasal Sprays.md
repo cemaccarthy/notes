@@ -147,7 +147,7 @@ Complete before writing or approving the MFR:
 | API is practically insoluble, e.g., many corticosteroids | **Suspension**: micronized API + wetting agent + structured vehicle |
 | Solubilization is needed | Consider cosolvents, cyclodextrins, low-concentration surfactants, pH/salt adjustment — each must be justified for intranasal tolerability and preservative compatibility |
 
-### ==<red>3.3 Common Excipients — Illustrative Ranges
+### ==<red>3.3 Common Excipients — Illustrative Ranges==
 
 > Verify all ranges against a validated MFR and primary references.
 
@@ -165,9 +165,9 @@ Complete before writing or approving the MFR:
 | Humectant | Glycerin, propylene glycol | 1–5% | Contributes tonicity; high percentages may irritate |
 | Solubilizer | HP-β-CD, PEG 400, propylene glycol | Per MFR | Intranasal tolerability and preservative interaction must be validated |
 
-### 4.4 Preservation Strategy
+### ==<red>3.4 Preservation Strategy==
 
-#### 4.4.1 Multidose Aqueous Products
+#### ==<orange>4.4.1 Multidose Aqueous Products==
 
 Multidose aqueous nasal sprays generally require an effective preservative system unless:
 
