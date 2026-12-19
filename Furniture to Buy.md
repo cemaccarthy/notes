@@ -13,7 +13,8 @@
 
 7. Sofa
 8. Side Table
-9. Coffee 
+9. Coffee Table
+10. TV Stand
 
 
 
