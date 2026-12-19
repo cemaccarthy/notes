@@ -6,4 +6,5 @@
 2. Graduated cylinder (10 mL)
 3. Beaker set
 4. Glass stir rods
-5. 
+5. Pipette
+6. 
