@@ -248,7 +248,7 @@ Measure final osmolality, preferably by freezing-point osmometer, and compare wi
 6. Re-check again at release.
 7. For suspensions, allow equilibration time per MFR before final reading.
 
-### ==<red>3.7 Stability Considerations
+### ==<red>3.7 Stability Considerations==
 
 | Type | Examples | Mitigation |
 |---|---|---|
@@ -258,9 +258,9 @@ Measure final osmolality, preferably by freezing-point osmometer, and compare wi
 
 ---
 
-## 5. FACILITIES, EQUIPMENT & PERSONNEL COMPETENCY
+## ==<blue>4. FACILITIES, EQUIPMENT & PERSONNEL COMPETENCY==
 
-### 5.1 Facility Requirements
+### ==<red>4.1 Facility Requirements==
 
 | Framework | Minimum Facility |
 |---|---|
@@ -268,7 +268,7 @@ Measure final osmolality, preferably by freezing-point osmometer, and compare wi
 | **USP <797>** | ISO Class 5 PEC in ISO 7 buffer room with ISO 8 or better ante-room, or CCSC for Category 1 only; certification at least every 6 months; pressure differentials; environmental monitoring per chapter |
 | **USP <800>** | Containment PEC, negative-pressure room, dedicated tools, deactivation/decontamination/cleaning procedures for hazardous drugs |
 
-### 5.2 Equipment & Calibration
+### ==<red>4.2 Equipment & Calibration==
 
 | Equipment | Requirement |
 |---|---|
@@ -280,9 +280,9 @@ Measure final osmolality, preferably by freezing-point osmometer, and compare wi
 | Nasal pump bottles | Qualified supplier; metered-volume certificate; lot traceability; compatibility data |
 | Thermometer/hygrometer | Logged daily for storage and compounding area |
 
-### 5.3 Minimum Weighable Quantity — MWQ
+### ==<red>4.3 Minimum Weighable Quantity — MWQ==
 
-#### Torsion/Class A Balance
+#### ==<orange>Torsion/Class A Balance==
 
 Assuming sensitivity requirement SR = 6 mg and acceptable error ≤5%:
 
@@ -292,9 +292,9 @@ MWQ = 6 mg / 0.05
 MWQ = 120 mg
 ```
 
-#### Electronic Analytical Balance — USP <41>
+#### ==<orange>Electronic Analytical Balance — USP <41>====
 
-```text
+```
 Repeatability requirement:
 2 × SD / smallest net weight ≤ 0.10%
 
@@ -311,7 +311,7 @@ Apply an additional safety factor per USP <1251> and local policy.
 **Rule:**  
 If the required API mass is below MWQ, you must use an aliquot or scale the batch up. Never weigh below MWQ.
 
-### 5.4 Personnel Training & Competency
+### ==<red>4.4 Personnel Training & Competency==
 
 Document before independent work:
 
@@ -329,9 +329,9 @@ Document before independent work:
 
 ---
 
-## 6. DOCUMENTATION SYSTEM
+## 5. ==<blue>DOCUMENTATION SYSTEM==
 
-### 6.1 Ingredient Qualification
+### ==<red>5.1 Ingredient Qualification==
 
 - Source APIs from FDA-registered suppliers.
 - Obtain and file Certificate of Analysis for every lot.
@@ -344,7 +344,7 @@ Document before independent work:
 - Use first-in-first-out.
 - Never use expired ingredients.
 
-### 6.2 Master Formulation Record — Required Contents
+### ==<red>5.2 Master Formulation Record — Required Contents==
 
 1. Name, strength, dosage form, route.
 2. Complete ingredient list with grades, quantities, and functions.
@@ -357,7 +357,7 @@ Document before independent work:
 9. References cited.
 10. Preparer/approver signatures, dates, and version control.
 
-### 6.3 Compounding Record — Required Contents
+### ==<red>5.3 Compounding Record — Required Contents==
 
 - MFR reference/version.
 - Batch/Rx number.
@@ -379,7 +379,7 @@ Document before independent work:
 
 ---
 
-## 7. MASTER COMPOUNDING PROCEDURE — STEP-BY-STEP
+## ==<blue>6. MASTER COMPOUNDING PROCEDURE — STEP-BY-STEP==
 
 > Perform under USP <795> unless the classification decision directs USP <797>. If USP <797> applies, all open-manipulation steps occur in ISO 5 with full aseptic garb and technique.
 
