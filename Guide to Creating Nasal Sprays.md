@@ -8,17 +8,16 @@
 ## ==<blue>TABLE OF CONTENTS==
 
 1. Purpose, Scope & Responsibilities  
-2. Regulatory & Standards Framework  
-3. Nasal Physiology & Biopharmaceutic Design Targets  
-4. Formulation Science & Preformulation  
-5. Facilities, Equipment & Personnel Competency  
-6. Documentation System  
-7. Master Compounding Procedure — Step-by-Step  
-8. Worked Examples with Full Calculations  
-9. Quality Control & Batch Release  
-10. Packaging, Labeling & Beyond-Use Dating  
-11. Patient Counseling & Administration Technique  
-12. Cleaning, Waste & Cross-Contamination Control  
+2. Nasal Physiology & Biopharmaceutic Design Targets  
+3. Formulation Science & Preformulation  
+4. Facilities, Equipment & Personnel Competency  
+5. Documentation System  
+6. Master Compounding Procedure — Step-by-Step  
+7. Worked Examples with Full Calculations  
+8. Quality Control & Batch Release
+9. Packaging, Labeling & Beyond-Use Dating  
+10. Patient Counseling & Administration Technique  
+Cleaning, Waste & Cross-Contamination Control  
 13. Complaints, Out-of-Specification Results & Recalls  
 14. Troubleshooting Guide  
 15. Appendices  
