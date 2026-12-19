@@ -25,6 +25,7 @@ Inkjet
 inkjets
 Ketamine
 lilaq
+Lysergamides
 Lysergic
 MDD
 Oxycodone
@@ -35,5 +36,6 @@ saturable
 subunits
 Tonicity
 Tretinoin
+Tryptamines
 Typst
 Zonnic
