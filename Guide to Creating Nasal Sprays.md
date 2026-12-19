@@ -559,7 +559,7 @@ Pharmacist signs release, assigns BUD, and files CR.
 
 > **ILLUSTRATIVE ONLY.** Verify every constant — E-values, solubilities, pH targets, preservative efficacy — and use a validated MFR before any actual compounding.
 
-### 8.1 Example A — Ipratropium Bromide 0.03% Nasal Spray Solution, 30 mL Deliverable
+### ==<red>7.1 Example A — Ipratropium Bromide 0.03% Nasal Spray Solution, 30 mL Deliverable==
 
 **Target:**
 
@@ -570,7 +570,7 @@ Pharmacist signs release, assigns BUD, and files CR.
 
 **Batch size with overage:**
 
-```text
+```
 30 mL deliverable + 1 mL overage = 31 mL batch
 ```
 
@@ -583,9 +583,9 @@ Pharmacist signs release, assigns BUD, and files CR.
 | Buffer, e.g., citrate | pH | Per MFR; account tonicity | q.s. |
 | Purified Water USP | Vehicle | q.s. | to 31 mL |
 
-#### API Stock Aliquot
+#### ==<orange>API Stock Aliquot==
 
-```text
+```
 Weigh 120.0 mg ipratropium bromide, ≥ MWQ.
 QS to 12.0 mL with vehicle.
 
@@ -599,11 +599,11 @@ Discard unused stock per policy unless validated stock stability exists.
 
 Apply CoA potency/hydrate correction to the 120 mg weigh if applicable.
 
-#### Tonicity Calculation
+#### ==<orange>Tonicity Calculation==
 
 Using illustrative E-value for ipratropium bromide ≈0.13 — **VERIFY**:
 
-```text
+```
 NaCl = (0.009 × 31) − (0.0093 g × 0.13) − contributions of BAC, EDTA, buffer
 
 NaCl = 0.279 − 0.0012 − small contributions
@@ -613,7 +613,7 @@ NaCl ≈ 0.278 g
 
 Verify final osmolality is approximately 280–320 mOsm/kg. Adjust if needed.
 
-#### Process Summary
+#### ==<orange>Process Summary==
 
 1. Dissolve buffer/EDTA/NaCl in approximately 20 mL vehicle.
 2. Add API aliquot.
@@ -624,7 +624,7 @@ Verify final osmolality is approximately 280–320 mOsm/kg. Adjust if needed.
 7. Optional clarifying filtration per MFR.
 8. Fill, prime, QC.
 
-#### Dose Sanity Check
+#### ==<orange>Dose Sanity Check==
 
 ```text
 Dose per actuation = concentration × metered volume
@@ -636,7 +636,7 @@ Confirm pump metered volume gravimetrically.
 
 ---
 
-### 8.2 Example B — Budesonide 0.05% Nasal Spray Suspension, 250 mL Batch
+### ==<red>8.3 Example B — Budesonide 0.05% Nasal Spray Suspension, 250 mL Batch==
 
 **Why suspension?**  
 Budesonide aqueous solubility is very low, far below 500 µg/mL, i.e., 0.05%. A simple aqueous solution is not feasible without aggressive solubilization. Use a micronized suspension if supported by a validated MFR.
@@ -661,7 +661,7 @@ Scaling the batch avoids an aliquot. Alternatively, use a validated solid-tritur
 | Disodium EDTA | Chelator | 25 mg → 2.5 mL of 1% stock | |
 | Purified Water USP | Vehicle | q.s. 250 mL | |
 
-#### Process Highlights
+#### ==<orange>Process Highlights==
 
 1. Disperse Avicel in approximately 150 mL water with high shear.
 2. Hydrate fully.
@@ -681,7 +681,7 @@ Scaling the batch avoids an aliquot. Alternatively, use a validated solid-tritur
 
 ---
 
-### 8.3 Aliquot Methods — General Rules
+### ==<red>7.3 Aliquot Methods — General Rules==
 
 | Method | When | Key Rule |
 |---|---|---|
@@ -689,17 +689,17 @@ Scaling the batch avoids an aliquot. Alternatively, use a validated solid-tritur
 | Solid trituration aliquot | Insoluble API for suspensions | Diluent must be formula-compatible and accounted for in tonicity/% solids; use geometric dilution |
 | Batch scale-up | Preferred when practical | Scale so every weigh is ≥ MWQ |
 
-### 8.4 Overage & Priming Calculation
+### ==<red>7.4 Overage & Priming Calculation==
 
-```text
+```
 Overage = (priming actuations × metered volume) + pump/dip-tube dead volume
 
 Fill volume = deliverable volume + overage
 ```
 
-Example:
+**Example:**
 
-```text
+```
 100 µL pump
 5 priming sprays
 Approximately 0.2 mL dead volume
@@ -714,9 +714,9 @@ Round per MFR/policy. Label must reflect deliverable volume/doses. Document reco
 
 ---
 
-## 9. QUALITY CONTROL & BATCH RELEASE
+## ==<blue>8. QUALITY CONTROL & BATCH RELEASE==
 
-### 9.1 Release Specifications — Set Per MFR
+### ==<red>8.1 Release Specifications — Set Per MFR==
 
 | Test | Method | Illustrative Acceptance |
 |---|---|---|
@@ -730,7 +730,7 @@ Round per MFR/policy. Label must reflect deliverable volume/doses. Document reco
 | Leak/assembly | Invert, gentle pressure | No leakage; pump secure |
 | Label accuracy | 100% check vs. Rx and CR | Zero defects |
 
-### 9.2 Microbial Quality
+### ==<red>.2 Microbial Quality
 
 #### USP <1111> Acceptance Criteria for Nasal Route — Nonsterile
 
