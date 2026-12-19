@@ -315,7 +315,7 @@ Apply an additional safety factor per USP <1251> and local policy.
 ```
 
 ```typst
-
+*
 ```
 
 **Rule:**  
