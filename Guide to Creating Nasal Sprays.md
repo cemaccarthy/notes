@@ -225,7 +225,13 @@ where:
 
 ```typst
 #set text(size: 14pt)
-$g_"NaCl" = (0.009 × V_mL) - Sigma (w_i × E_i)
+$g_"NaCl" = (0.009 × V_mL) - Sigma (w_i × E_i)$
+
+*where:*
+
+- $V_mL$ = total batch volume
+- 0.009 = grams of NaCl per mL for isotonicity, i.e., 0.9%
+- 
 ```
 
 **Include:**
