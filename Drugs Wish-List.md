@@ -1,15 +1,16 @@
 # Drugs Wish-List
 
-1. Ketamine
-2. Oxycodone
-3. Dextromethamphetamine
-4. Hydromorphone
-5. Morphine
-5. 1P-LSD
-6. 1cP-AL-LAD
-7. 4-HO-MET
-8. 4-HO-DiPT
-9. 5-MeO-MiPT
-9. 2-CB
-10. Alprazolam
-11. Diazepam
+
+- [ ] Ketamine 
+- [ ] Oxycodone
+- [ ] Dextromethamphetamine
+- [ ] Hydromorphone
+- [ ] Morphine
+- [ ] 1P-LSD
+- [ ] 1cP-AL-LAD
+- [ ] 4-HO-MET
+- [ ] 4-HO-DiPT
+- [ ] 5-MeO-MiPT
+- [ ] 2-CB
+- [ ] Alprazolam
+- [ ] Diazepam
