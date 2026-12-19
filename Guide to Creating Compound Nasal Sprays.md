@@ -112,5 +112,6 @@ $m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 ```typst
 $"pH" = "pKa" + log(["salt"] ÷ ["acid"])$
 ```
+>
 
-> 
+Units cancel in the ratio, so molarity or moles both work. Two consequences worth holding onto: capacity is maximal at pH = pKa, where the ratio is 1:1, and the buffer stops doing useful work outside pKa ± 1. Note also that this equation gives you the ratio but says nothing about capacity — that comes from total buffer concentration, typically 0.01–0.1 M.
