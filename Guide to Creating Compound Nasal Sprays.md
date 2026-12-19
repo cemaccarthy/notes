@@ -83,12 +83,12 @@ $E = 17 × (L_"iso" / M_W)$
 $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 ```
 
-> -<dash> 0.52 °C is the freezing point depression of blood, tears and nasal fluid, the isotonic target.
+> -<dash> 0.52 °C = the freezing point depression of blood, tears and nasal fluid, the isotonic target.
 >   -<disc> This is the isotonic target
 > -<dash> ΔT<sub>f</sub> = °C of depression the drug already contributes
 >   -<disc> You look up and scale 
 >   -<disc> Δ means "change in," T<sub>f</sub> is freezing temperature
-> -<dash> 0.576 = constant, °C, the depression caused by a 1% w/v NaCl solution 
+> -<dash> 0.576 °C = the FPD of a 1% w/v NaCl solution. Dividing by it converts "degrees of depression still needed" into "percent NaCl needed." 
 >   -<disc> Dividing by it converts "degrees still needed" into "percent NaCl needed."
 >
 > Result is in %(w/v).
