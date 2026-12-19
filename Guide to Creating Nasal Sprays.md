@@ -238,7 +238,7 @@ If the calculated NaCl requirement is ≤0, the solution may already be hyperton
 **Verification:**  
 Measure final osmolality, preferably by freezing-point osmometer, and compare with the MFR target.
 
-### 4.6 pH Adjustment
+### ==<red>3.6 pH Adjustment==
 
 1. Calibrate pH meter with at least two, preferably three, fresh buffers bracketing the target.
 2. Measure pH with stirring and temperature compensation.
@@ -248,7 +248,7 @@ Measure final osmolality, preferably by freezing-point osmometer, and compare wi
 6. Re-check again at release.
 7. For suspensions, allow equilibration time per MFR before final reading.
 
-### 4.7 Stability Considerations
+### ==<red>3.7 Stability Considerations
 
 | Type | Examples | Mitigation |
 |---|---|---|
