@@ -1479,7 +1479,7 @@ DATE: ______
 
 This SOP is a **template for licensed pharmacy professionals**. It must be customized, validated, and approved by your Pharmacist-in-Charge before use.
 
-Always:
+**Always:**
 
 - Use a **validated, stability-supported Master Formulation Record** for the exact product.
 - Follow the **current official USP chapters** and your **state board** rules.
