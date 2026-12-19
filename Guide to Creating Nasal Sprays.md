@@ -84,7 +84,7 @@ Critical steps include:
 | **USP <791>** | pH | pH measurement method |
 | **USP <785>** | Osmolality and Osmolarity | Tonicity verification |
 
-### 2.2 Federal Framework — United States
+### ==<red>2.2 Federal Framework — United States
 
 #### FD&C Act §503A — Traditional Compounding
 
