@@ -1,10 +1,13 @@
 # Furniture to Buy
 
+## Bedroom
+
 1. Bed frame
 2. Mattress 
-3. Sofa
+3. Desk
 4. Dresser
-5. Nightstands
-6. Dining Table
-7. Dining Chairs
+6. 3. Sofa
+7. Nightstands
+8. Dining Table
+9. Dining Chairs
 8. 
