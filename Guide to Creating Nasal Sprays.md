@@ -383,7 +383,7 @@ Document before independent work:
 
 > Perform under USP <795> unless the classification decision directs USP <797>. If USP <797> applies, all open-manipulation steps occur in ISO 5 with full aseptic garb and technique.
 
-### STEP 0 — Prescription & Clinical Review
+### ==<red>STEP 0 — Prescription & Clinical Review==
 
 Pharmacist must verify:
 
@@ -403,7 +403,7 @@ Pharmacist must verify:
 
 Contact prescriber for any ambiguity. Document the review.
 
-### STEP 1 — Formula & BUD Verification
+### ==<red>STEP 1 — Formula & BUD Verification==
 
 Pharmacist must:
 
@@ -413,7 +413,7 @@ Pharmacist must:
 - Confirm BUD basis.
 - Confirm classification: <795>, <797>, <800>.
 
-### STEP 2 — Calculations & Independent Verification
+### ==<red>STEP 2 — Calculations & Independent Verification==
 
 Calculate:
 
@@ -432,7 +432,7 @@ Then:
 - Have a second qualified person independently recalculate everything.
 - Both initial the worksheet.
 
-### STEP 3 — Area & Equipment Preparation
+### ==<red>STEP 3 — Area & Equipment Preparation==
 
 - Clean compounding surface and equipment.
 - Nonsterile: germicidal detergent, then 70% IPA.
@@ -444,14 +444,14 @@ Then:
 - Stage only ingredients/equipment for this batch.
 - Perform line clearance.
 
-### STEP 4 — Garbing & Hand Hygiene
+### ==<red>STEP 4 — Garbing & Hand Hygiene==
 
 - Remove hand/wrist jewelry.
 - Perform hand hygiene per chapter.
 - Don garb as required by classification and risk assessment.
 - If USP <797>: full aseptic garb sequence in ante-room; sanitize gloves frequently with sterile 70% IPA.
 
-### STEP 5 — Ingredient Verification at the Bench
+### ==<red>STEP 5 — Ingredient Verification at the Bench==
 
 Second person confirms each container’s:
 
@@ -463,7 +463,7 @@ Second person confirms each container’s:
 
 Record initials. Inspect ingredients for abnormal appearance, odor, or clumping.
 
-### STEP 6 — Weighing & Measuring
+### ==<red>STEP 6 — Weighing & Measuring==
 
 - Weigh solids on verified balance using tared boats.
 - Record actual mass to balance precision.
@@ -472,23 +472,23 @@ Record initials. Inspect ingredients for abnormal appearance, odor, or clumping.
 - Read meniscus at eye level.
 - Record actual volumes.
 
-### STEP 7 — Structured Vehicle Preparation — Suspensions Only
+### ==<red>STEP 7 — Structured Vehicle Preparation — Suspensions Only==
 
 - Disperse suspending agent, e.g., MCC–CMC-Na, in a portion of purified water.
 - Use high-shear mixing per supplier technique.
 - Allow full hydration, often ≥30 minutes or per MFR.
 - Do not shortcut hydration. Incomplete hydration causes poor redispersion and dose nonuniformity.
 
-### STEP 8 — API Incorporation
+### ==<red>STEP 8 — API Incorporation==
 
-#### Solutions
+#### ==<orange>Solutions==
 
 1. Dissolve API in a portion of vehicle or aliquot stock with stirring.
 2. Gentle heat only if MFR permits and stability allows.
 3. Add buffer, chelator, tonicity agents, and preservative.
 4. Ensure each component is fully dissolved before adding the next.
 
-#### Suspensions
+#### ==<orange>Suspensions==
 
 1. Levigate micronized API with wetting agent/humectant, e.g., glycerin ± polysorbate.
 2. Form a smooth, lump-free paste.
@@ -496,7 +496,7 @@ Record initials. Inspect ingredients for abnormal appearance, odor, or clumping.
 4. Mix thoroughly.
 5. Avoid excessive shear that could fracture particles or entrain air.
 
-### STEP 9 — QS to Final Volume
+### ==<red>STEP 9 — QS to Final Volume===
 
 - Transfer quantitatively to a tared/graduated vessel.
 - Rinse compounding vessel with small vehicle portions.
@@ -504,7 +504,7 @@ Record initials. Inspect ingredients for abnormal appearance, odor, or clumping.
 - QS to calculated batch volume.
 - Mix to homogeneity.
 
-### STEP 10 — In-Process pH & Osmolality
+### ==<red>STEP 10 — In-Process pH & Osmolality==
 
 - Measure pH.
 - Adjust per MFR.
@@ -514,13 +514,13 @@ Record initials. Inspect ingredients for abnormal appearance, odor, or clumping.
 - Re-mix and re-check.
 - Record actual values and adjustments.
 
-### STEP 11 — Filtration — Solutions Only, If MFR Specifies
+### ==<red>STEP 11 — Filtration — Solutions Only, If MFR Specifies==
 
 - Clarifying filtration, e.g., 0.22 µm, may reduce particulates and bioburden.
 - Filtration through 0.22 µm does **not** confer sterility unless performed aseptically into a sterile closed system under USP <797>.
 - **Never fine-filter a suspension** — this may remove the API.
 
-### STEP 12 — Filling & Assembly
+### ==<red>STEP 12 — Filling & Assembly==
 
 - Fill qualified nasal bottles to target fill volume.
 - Verify fill gravimetrically on a sample basis.
@@ -531,9 +531,9 @@ Record initials. Inspect ingredients for abnormal appearance, odor, or clumping.
 - Reject malformed sprays.
 - Put re-prime instructions on label.
 
-### STEP 13 — Final QC & Pharmacist Release
+### ==<red>STEP 13 — Final QC & Pharmacist Release==
 
-Check:
+**Check:**
 
 - Appearance.
 - pH.
@@ -546,7 +546,7 @@ Check:
 
 Pharmacist signs release, assigns BUD, and files CR.
 
-### STEP 14 — Counseling, Dispensing & Follow-Up
+### ==<red>STEP 14 — Counseling, Dispensing & Follow-Up==
 
 - Counsel technique, storage, BUD, expectations, and adverse effects.
 - Document counseling.
@@ -555,7 +555,7 @@ Pharmacist signs release, assigns BUD, and files CR.
 
 ---
 
-## 8. WORKED EXAMPLES WITH FULL CALCULATIONS
+## ==<red>8. WORKED EXAMPLES WITH FULL CALCULATIONS==
 
 > **ILLUSTRATIVE ONLY.** Verify every constant — E-values, solubilities, pH targets, preservative efficacy — and use a validated MFR before any actual compounding.
 
