@@ -22,3 +22,8 @@ $ C ("mg"/"mL") = D / V $
 #set text(size: 14pt)
 $ C_1V_1 = C_2V_2 $
 ```
+
+> -<dash> C<sub>1</sub> = concentration of the stock you're starting from
+> -<dash>  V<sub>1</sub> = volume of that stock to measure out — usually the unknown you're solving for
+> -<dash>  C<sub>2</sub> = concentration you want
+> -<dahs>  V<sub>3</sub> = final volume you want
