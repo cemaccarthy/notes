@@ -17,10 +17,10 @@
 8. Quality Control & Batch Release
 9. Packaging, Labeling & Beyond-Use Dating  
 10. Patient Counseling & Administration Technique  
-Cleaning, Waste & Cross-Contamination Control  
-13. Complaints, Out-of-Specification Results & Recalls  
-14. Troubleshooting Guide  
-15. Appendices  
+11. Cleaning, Waste & Cross-Contamination Control  
+12. Complaints, Out-of-Specification Results & Recalls  
+13. Troubleshooting Guide  
+14. Appendices  
 
 ---
 
