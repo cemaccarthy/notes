@@ -82,3 +82,4 @@ $E = 17 × (L_"iso" / M_W)$
 #set text(size: 14pt)
 $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 ```
+
