@@ -315,7 +315,8 @@ Apply an additional safety factor per USP <1251> and local policy.
 ```
 
 ```typst
-*
+#set text(size: 14pt)
+$2 × "SD" / "smallest net weight"
 ```
 
 **Rule:**  
