@@ -42,4 +42,5 @@ $ C_1V_1 = C_2V_2 $
 $%(w/v) = ("g solute" / "mL solution") × 100$
 ```
 
-> w/v = weight in volume
+> w/v = weight in volume, the answer, a percent strength, calculated
+> 
