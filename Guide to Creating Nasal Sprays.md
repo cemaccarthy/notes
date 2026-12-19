@@ -213,15 +213,6 @@ USP <51> Antimicrobial Effectiveness Testing is the gold standard for preservati
 **Definition:**  
 E = grams of NaCl osmotically equivalent to 1 g of the substance.
 
-```
-NaCl required (g) = (0.009 × V_mL) − Σ (w_i × E_i)
-
-where:
-  V_mL  = total batch volume
-  0.009 = grams NaCl per mL for isotonicity, i.e., 0.9%
-  w_i   = grams of each solute i
-  E_i   = sodium chloride equivalent of solute i
-```
 
 ```typst
 #set text(size: 14pt)
