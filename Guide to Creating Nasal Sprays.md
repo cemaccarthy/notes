@@ -974,13 +974,13 @@ Document waste streams and disposal manifests.
 
 ### ==<red>11.5 Spill Response==
 
-#### ==<orange>Non-Hazardous
+#### ==<orange>Non-Hazardous==
 
 1. Contain.
 2. Clean with detergent + disinfectant.
 3. Document.
 
-#### Hazardous
+#### ==<orange>Hazardous==
 
 1. Use spill kit.
 2. Don appropriate PPE.
@@ -992,9 +992,9 @@ Any spill affecting a batch: quarantine and evaluate.
 
 ---
 
-## 13. COMPLAINTS, OUT-OF-SPECIFICATION RESULTS & RECALLS
+## ==<blue>12. COMPLAINTS, OUT-OF-SPECIFICATION RESULTS & RECALLS==
 
-### 13.1 Complaint Handling
+### ==<red>12.1 Complaint Handling==
 
 1. Log complaint:
    - Patient.
@@ -1022,13 +1022,13 @@ Any spill affecting a batch: quarantine and evaluate.
 11. Document everything.
 12. PIC signs closure.
 
-### 13.2 Out-of-Specification Procedure
+### ==<red>12.2 Out-of-Specification Procedure==
 
 **Never “test into compliance.”**
 
-#### Phase 1 — Laboratory/Analyst Investigation
+#### ==<orange>Phase 1 — Laboratory/Analyst Investigation==
 
-Check for obvious error:
+**Check for obvious error:**
 
 - Calculation.
 - Instrument.
@@ -1038,9 +1038,9 @@ Check for obvious error:
 
 If a clear, documented assignable cause is found, invalidate and re-test per procedure.
 
-#### Phase 2 — Process Investigation
+#### ==<orange>Phase 2 — Process Investigation==
 
-If no lab error, investigate compounding process:
+**If no lab error, investigate compounding process:**
 
 - Weighing.
 - Mixing.
@@ -1051,14 +1051,14 @@ If no lab error, investigate compounding process:
 - Environment.
 - Personnel technique.
 
-#### Disposition
+#### ==<orange>Disposition==
 
 - Reject/rework only if scientifically justified and documented.
 - Otherwise destroy.
 - Rework requires pharmacist approval and full re-QC.
 - Document investigation, root cause, CAPA, and final disposition.
 
-### 13.3 Recall Procedure
+### ==<red>12.3 Recall Procedure==
 
 1. PIC initiates recall upon identifying a defect with patient-safety impact.
 2. Identify all affected batches/patients from CR and dispensing logs.
@@ -1070,23 +1070,23 @@ If no lab error, investigate compounding process:
 8. Document effectiveness checks.
 9. Retain recall records per policy.
 
-### 13.4 Adverse Event Reporting
+### ==<red>12.4 Adverse Event Reporting==
 
 - Report serious/unexpected events to FDA MedWatch.
 - Follow state reporting rules.
 - Distinguish product-quality events from expected pharmacologic effects.
 - Report quality events through complaint/recall pathway as well.
 
-### 13.5 Root-Cause Analysis & CAPA
+### ==<red>12.5 Root-Cause Analysis & CAPA==
 
-Use structured tools:
+**Use structured tools:**
 
 - 5 Whys.
 - Fishbone diagram.
 - Process mapping.
 - Trend analysis.
 
-CAPA examples:
+**CAPA examples:**
 
 - Revise MFR.
 - Add in-process check.
@@ -1100,7 +1100,7 @@ Verify CAPA effectiveness, e.g., trend complaints/OOS for 3 months post-implemen
 
 ---
 
-## 14. TROUBLESHOOTING GUIDE
+## ==<blue>13. TROUBLESHOOTING GUIDE==
 
 | Problem | Likely Cause(s) | Corrective / Preventive Action |
 |---|---|---|
