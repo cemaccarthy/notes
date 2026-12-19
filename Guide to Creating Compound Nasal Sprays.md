@@ -97,5 +97,8 @@ $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 ==<blue>**Osmolarity**==
 
 ```typst
-$m_"Osmol"/L = (g/L ÷ MW) × i × 1000
+#set text(size: 14pt)
+$m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 ```
+
+> 

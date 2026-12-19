@@ -151,7 +151,7 @@
   ],
   "Guide to Creating Compound Nasal Sprays.md": [
    1797646910,
-   1797650874
+   1797650967
   ],
   "Harmonic Function 2.md": [
    1797094948,
@@ -314,10 +314,13 @@
    "0": 30
   },
   "Guide to Creating Compound Nasal Sprays.md": {
-   "0": 90,
-   "1": 115,
+   "0": 75,
+   "1": 75,
+   "2": 90,
    "3": 80,
-   "4": 100
+   "4": 80,
+   "5": 75,
+   "6": 80
   },
   "Testing Note.md": {
    "0": 30
