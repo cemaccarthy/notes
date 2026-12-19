@@ -68,3 +68,8 @@ $g_"NaCl" = (0.009 × V) − (E × W)$
 #set text(size: 14pt)
 $E = 17 × (L_"iso" / M_W)$
 ```
+
+> -<dash> L_iso = the molar freezing-point-depression constant for that class of solute at isotonic concentration
+>   -<disc> Roughly 1.9 for nonelectrolytes, 3.4 for uni-univalent electrolytes, 4.3 for di-divalent. You pick by ionisation class, not by looking up the drug.
+• MW = molecular weight, g/mol.
+• 17 is a derived constant reconciling the 0.52 °C target with NaCl's own figures. Sanity check it: for NaCl itself, 17 × 3.4 / 58.44 = 0.99 ≈ 1.0, which is right, since NaCl's E is 1 by definition.
