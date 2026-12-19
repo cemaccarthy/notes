@@ -40,7 +40,7 @@ Related but distinct dosage forms are addressed only where they intersect:
 - **Nasal drops, gels, ointments, powders** — out of scope.
 - **Nebulized/aerosolized nasal products** — out of scope due to different droplet-size and pulmonary-deposition requirements.
 
-### ==<red>1.3 Responsibilities
+### ==<red>1.3 Responsibilities==
 
 | Role | Responsibility |
 |---|---|
@@ -49,7 +49,7 @@ Related but distinct dosage forms are addressed only where they intersect:
 | Compounding Technician | Weighing/measuring, compounding per MFR, documentation, cleaning — only after documented competency |
 | QA Designee | Environmental monitoring review, equipment calibration logs, complaint/OOS investigation, annual SOP review |
 
-### ==<red>1.4 Rule of Two
+### ==<red>1.4 Rule of Two==
 
 Every critical step must be performed by one qualified person and independently verified by a second qualified person, with both initials recorded.
 
@@ -67,27 +67,9 @@ Critical steps include:
 
 ---
 
-## 2. REGULATORY & STANDARDS FRAMEWORK
+## ==<blue>2. NASAL PHYSIOLOGY & BIOPHARMACEUTIC DESIGN TARGETS===
 
-### ==<red>2.1 Applicable USP Chapters
-
-| Chapter | Subject | Relevance |
-|---|---|---|
-| **USP <795>** | Nonsterile Compounding | Default framework for many nasal sprays intended for intact mucosa; garb, facilities, MFR/CR, BUDs |
-| **USP <797>** | Sterile Compounding | Applies when sterility is required, e.g., post-surgical use, compromised mucosa, certain preservative-free products, or prescriber/jurisdiction requirement |
-| **USP <800>** | Hazardous Drugs | Applies if any API is on the NIOSH hazardous drug list; containment, dedicated equipment, deactivation/decontamination |
-| **USP <51>** | Antimicrobial Effectiveness Testing | Justifies preservative systems in multidose aqueous products |
-| **USP <61> / <62> / <1111>** | Microbial Enumeration / Specified Microorganisms / Acceptance Criteria | Microbial quality limits for nonsterile nasal products |
-| **USP <1163>** | Quality Assurance in Pharmaceutical Compounding | Overall QA program design |
-| **USP <41> / <1251>** | Balances / Weighing on an Analytical Balance | Minimum weighable quantity, calibration, weighing uncertainty |
-| **USP <791>** | pH | pH measurement method |
-| **USP <785>** | Osmolality and Osmolarity | Tonicity verification |
-
----
-
-## 3. NASAL PHYSIOLOGY & BIOPHARMACEUTIC DESIGN TARGETS
-
-### 3.1 Relevant Anatomy & Physiology
+### ==<red>2.1 Relevant Anatomy & Physiology==
 
 | Feature | Practical Implication |
 |---|---|
@@ -99,7 +81,7 @@ Critical steps include:
 | Each nostril comfortably retains roughly 0.1–0.2 mL | Excess volume causes anterior drip or posterior swallowing |
 | Olfactory region present but small | Nose-to-brain delivery is specialized and not assumed for routine compounding |
 
-### 3.2 Formulation Design Targets
+### ==<red>2.2 Formulation Design Targets==
 
 | Parameter | Typical Target | Rationale / Caution |
 |---|---|---|
@@ -111,7 +93,7 @@ Critical steps include:
 | **Preservation** | Adequate for multidose aqueous product, or preservative-free with short BUD/refrigeration or sterile processing | Benzalkonium chloride may be ciliotoxic and irritating; use minimum effective concentration per validated formula. |
 | **Suspension particle size** | Micronized API; no gritty aggregates; readily redispersible | Prevents irritation, nozzle clogging, and dose nonuniformity. |
 
-### 3.3 Absorption Considerations
+### ==<red>2.3 Absorption Considerations==
 
 - Small, lipophilic, unionized molecules generally absorb better.
 - Polar or large molecules may absorb poorly.
@@ -119,7 +101,7 @@ Critical steps include:
 - Suspensions must dissolve in the mucus layer before absorption; dissolution may be rate-limiting.
 - Do not extrapolate doses between routes without prescriber expertise.
 
-### 3.4 Sprays vs. Irrigations — Critical Safety Distinction
+### ==<red>2.4 Sprays vs. Irrigations — Critical Safety Distinction==
 
 | Feature | Nasal Spray | Nasal Irrigation / Rinse |
 |---|---|---|
@@ -133,9 +115,9 @@ Critical steps include:
 
 ---
 
-## 4. FORMULATION SCIENCE & PREFORMULATION
+## ==<blue>3. FORMULATION SCIENCE & PREFORMULATION==
 
-### 4.1 Preformulation Checklist
+### ==<red>3.1 Preformulation Checklist==
 
 Complete before writing or approving the MFR:
 
@@ -157,7 +139,7 @@ Complete before writing or approving the MFR:
 - [ ] Light protection requirement.
 - [ ] Literature stability data for the exact formulation, concentration, vehicle, pH, preservative, and container.
 
-### 4.2 Solution vs. Suspension Decision
+### ==<red>3.2 Solution vs. Suspension Decision==
 
 | Condition | Approach |
 |---|---|
@@ -165,7 +147,7 @@ Complete before writing or approving the MFR:
 | API is practically insoluble, e.g., many corticosteroids | **Suspension**: micronized API + wetting agent + structured vehicle |
 | Solubilization is needed | Consider cosolvents, cyclodextrins, low-concentration surfactants, pH/salt adjustment — each must be justified for intranasal tolerability and preservative compatibility |
 
-### 4.3 Common Excipients — Illustrative Ranges
+### ==<red>3.3 Common Excipients — Illustrative Ranges
 
 > Verify all ranges against a validated MFR and primary references.
 
