@@ -9,6 +9,7 @@
 6. 1cP-AL-LAD
 7. 4-HO-MET
 8. 4-HO-DiPT
+9. 5-MeO-MiPT
 9. 2-CB
 10. Alprazolam
 11. Diazepam
