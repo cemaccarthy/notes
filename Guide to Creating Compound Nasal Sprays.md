@@ -101,9 +101,10 @@ $"%NaCl" = (0.52 − Delta T_f) / 0.576$
 $m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 ```
 
-> g/L — you supply — grams per litre (multiply %w/v by 10)
-> MW — you look up — molecular weight. Dividing gives mol/L.
-> i — you determine — particles released per molecule: NaCl = 2, dextrose = 1, CaCl₂ = 3
-> 1000 — constant — converts osmol to milliosmol
-> 
-Result in mOsmol/L; sum across every species in the formula
+> g/L = grams per litre (multiply %w/v by 10), you supply
+> M<sub>W</sub> — you look up — molecular weight. Dividing gives mol/L.
+> i = you determine, particles released per molecule: NaCl = 2, dextrose = 1, CaCl₂ = 3
+> -<dash> 1000, constant, converts osmol to milliosmol
+> -<dash> Result in mOsmol/L; sum across every species in the formula
+
+==<blue>****==
