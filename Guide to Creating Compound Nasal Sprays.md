@@ -110,5 +110,5 @@ $m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 ==<blue>****==
 
 ```typst
-$"pH" = ""pKa + log([salt] ÷ [acid])
+$"pH" = "pKa" + log(["salt"] ÷ ["acid"])$
 ```
