@@ -1211,7 +1211,7 @@ Document correction.
 
 ### ==<red>APPENDIX B — Master Formulation Record Template==
 
-```text
+```
 MASTER FORMULATION RECORD
 
 MFR No.: ________
@@ -1288,7 +1288,7 @@ Date: ______
 
 ---
 
-### APPENDIX C — Compounding Record Template
+### ==<red>APPENDIX C — Compounding Record Template==
 
 ```text
 COMPOUNDING RECORD
@@ -1352,7 +1352,7 @@ DEVIATIONS/OOS:
 
 ---
 
-### APPENDIX D — In-Process & Release QC Checklist
+### ==<red>APPENDIX D — In-Process & Release QC Checklist==
 
 ```text
 PRE-COMPOUNDING
@@ -1389,7 +1389,7 @@ FINAL / RELEASE
 
 ---
 
-### APPENDIX E — Common Excipient Quick Reference — Intranasal
+### ==<red>APPENDIX E — Common Excipient Quick Reference — Intranasal==
 
 | Function | Agent | Typical Range | Key Caution |
 |---|---|---|---|
@@ -1406,7 +1406,7 @@ FINAL / RELEASE
 
 ---
 
-### APPENDIX F — References & Authoritative Sources
+### ==<red>APPENDIX F — References & Authoritative Sources==
 
 - USP <795> Pharmaceutical Compounding — Nonsterile Preparations.
 - USP <797> Pharmaceutical Compounding — Sterile Preparations.
@@ -1431,9 +1431,9 @@ FINAL / RELEASE
 
 ---
 
-### APPENDIX G — Patient Counseling Quick Card
+### ==<red>APPENDIX G — Patient Counseling Quick Card==
 
-```text
+```
 NASAL SPRAY — QUICK COUNSELING
 
 1. [Shake well.] Prime: spray into air away from face until fine mist, approximately X sprays.
@@ -1450,7 +1450,7 @@ NASAL SPRAY — QUICK COUNSELING
 
 ---
 
-### APPENDIX H — Personnel Competency Checklist
+### ==<red>APPENDIX H — Personnel Competency Checklist==
 
 ```text
 PERSONNEL COMPETENCY — BEFORE INDEPENDENT COMPOUNDING
@@ -1475,7 +1475,7 @@ DATE: ______
 
 ---
 
-## FINAL REMINDER
+## ==<blue>FINAL REMINDER==
 
 This SOP is a **template for licensed pharmacy professionals**. It must be customized, validated, and approved by your Pharmacist-in-Charge before use.
 
