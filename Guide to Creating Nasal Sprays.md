@@ -84,6 +84,7 @@ Critical steps include:
 | **USP <791>** | pH | pH measurement method |
 | **USP <785>** | Osmolality and Osmolarity | Tonicity verification |
 
+---
 
 ## 3. NASAL PHYSIOLOGY & BIOPHARMACEUTIC DESIGN TARGETS
 
