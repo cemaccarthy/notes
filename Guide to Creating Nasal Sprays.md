@@ -1,16 +1,6 @@
 # STANDARD OPERATING PROCEDURE (SOP)
 ## Compounding of Nonsterile and Sterile Nasal Spray Preparations
 
-| Document Control | |
-|---|---|
-| **SOP Number:** | CMP-NS-001 |
-| **Version:** | 2.1 — Consolidated Educational Template |
-| **Effective Date:** | [Date] |
-| **Review Cycle:** | Annual, or upon USP/FDA/state board revision |
-| **Prepared By:** | [Compounding Pharmacist] |
-| **Approved By:** | [Pharmacist-in-Charge / PIC] |
-| **Applies To:** | All pharmacists and technicians authorized to compound |
-
 > **Do not use this document for self-compounding or patient-specific dosing decisions.**
 
 ---
