@@ -213,6 +213,9 @@ USP <51> Antimicrobial Effectiveness Testing is the gold standard for preservati
 **Definition:**  
 E = grams of NaCl osmotically equivalent to 1 g of the substance.
 
+```typst
+
+```
 
 ```typst
 #set text(size: 14pt)
