@@ -27,6 +27,7 @@ PRN
 Reuptake
 saturable
 subunits
+Tonicity
 Tretinoin
 Typst
 Zonnic

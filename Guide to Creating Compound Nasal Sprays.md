@@ -46,4 +46,5 @@ $%(w/v) = ("g solute" / "mL solution") × 100$
 > **g solute** = grams of drug
 > **mL** solution = final volume
 > **100** = constant, converts a per-mL fraction into a per-100-mL figure
-> 
+
+4. **Tonicity**; Sodium Chloride Equivalent Method==
