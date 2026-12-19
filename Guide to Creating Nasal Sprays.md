@@ -1123,13 +1123,13 @@ Verify CAPA effectiveness, e.g., trend complaints/OOS for 3 months post-implemen
 
 ---
 
-## 15. APPENDICES
+## ==<blue>15. APPENDICES==
 
-### APPENDIX A — Calculation Quick Reference
+### ==<red>APPENDIX A — Calculation Quick Reference==
 
-#### A.1 Percentage Strength — w/v
+#### ==<orange>A.1 Percentage Strength — w/v==
 
-```text
+```
 % w/v = grams of solute per 100 mL of solution
 
 0.03% w/v = 0.03 g / 100 mL = 0.3 mg/mL
@@ -1137,7 +1137,7 @@ Verify CAPA effectiveness, e.g., trend complaints/OOS for 3 months post-implemen
 Amount (mg) = (% w/v ÷ 100) × 1000 × V_mL
 ```
 
-#### A.2 Dilution / Stock Aliquot
+#### ==<orange>A.2 Dilution / Stock Aliquot==
 
 ```text
 C1 × V1 = C2 × V2
@@ -1145,7 +1145,7 @@ C1 × V1 = C2 × V2
 Aliquot volume = desired mass ÷ stock concentration
 ```
 
-#### A.3 Minimum Weighable Quantity
+#### ==<orange>A.3 Minimum Weighable Quantity==
 
 ```text
 Torsion balance:
@@ -1160,7 +1160,7 @@ Apply safety factor per USP <1251>.
 If required mass < MWQ → aliquot or scale batch up.
 ```
 
-#### A.4 Aliquot Factor — Solid Trituration
+#### ==<orange>A.4 Aliquot Factor — Solid Trituration==
 
 ```text
 Factor = MWQ ÷ desired mass
@@ -1172,7 +1172,7 @@ Take aliquot containing desired mass
 Account for diluent in formula.
 ```
 
-#### A.5 Tonicity — E-Value Method
+#### ==<orange>A.5 Tonicity — E-Value Method==
 
 ```text
 NaCl (g) = (0.009 × V_mL) − Σ(w_i × E_i)
@@ -1181,7 +1181,7 @@ Verify by osmolality:
 Target approximately 280–320 mOsm/kg unless intentionally hypertonic.
 ```
 
-#### A.6 Overage / Priming
+#### ==<orange>A.6 Overage / Priming==
 
 ```text
 Overage = (priming actuations × metered volume) + dead volume
@@ -1189,7 +1189,7 @@ Overage = (priming actuations × metered volume) + dead volume
 Fill volume = deliverable volume + overage
 ```
 
-#### A.7 Dose per Actuation
+#### ==<orange>A.7 Dose per Actuation==
 
 ```text
 Dose (µg) = concentration (mg/mL) × metered volume (mL) × 1000
@@ -1198,7 +1198,7 @@ Example:
 0.3 mg/mL × 0.07 mL × 1000 = 21 µg/spray
 ```
 
-#### A.8 Potency / Salt Correction
+#### ==<orange>A.8 Potency / Salt Correction===
 
 ```text
 Corrected mass = target mass × (salt MW ÷ base MW) ÷ purity fraction
@@ -1209,7 +1209,7 @@ Document correction.
 
 ---
 
-### APPENDIX B — Master Formulation Record Template
+### ==<red>APPENDIX B — Master Formulation Record Template==
 
 ```text
 MASTER FORMULATION RECORD
