@@ -34,7 +34,7 @@ To define a standardized, reproducible, and compliant process for compounding in
 
 This SOP covers aqueous nasal sprays prepared in metered-dose pump bottles.
 
-Related but distinct dosage forms are addressed only where they intersect:
+**Related but distinct dosage forms are addressed only where they intersect:**
 
 - **Nasal irrigations/rinses** — high-volume preparations, e.g., 240 mL sinus rinses. These have different deposition, volume, and sterility expectations.
 - **Nasal drops, gels, ointments, powders** — out of scope.
@@ -53,7 +53,7 @@ Related but distinct dosage forms are addressed only where they intersect:
 
 Every critical step must be performed by one qualified person and independently verified by a second qualified person, with both initials recorded.
 
-Critical steps include:
+**Critical steps include:**
 
 - Ingredient identity
 - Calculations
