@@ -50,5 +50,8 @@ $%(w/v) = ("g solute" / "mL solution") × 100$
 4. ==<blue>**Tonicity**; Sodium Chloride Equivalent Method==
 
 ```typst
+#set text(size: 14pt)
 $g_"NaCl" = (0.009 × V) − (E × W)$
 ```
+
+>
