@@ -223,7 +223,8 @@ where:
   E_i   = sodium chloride equivalent of solute i
 ```
 
-```
+```typst
+tex
 ```
 
 **Include:**
