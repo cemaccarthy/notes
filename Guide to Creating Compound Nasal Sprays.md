@@ -107,8 +107,10 @@ $m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 > -<dash> 1000, constant, converts osmol to milliosmol
 > -<dash> Result in mOsmol/L; sum across every species in the formula
 
-==<blue>****==
+==<blue>**Henderson–Hasselbalch**==
 
 ```typst
 $"pH" = "pKa" + log(["salt"] ÷ ["acid"])$
 ```
+
+> 
