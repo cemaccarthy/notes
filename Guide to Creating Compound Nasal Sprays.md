@@ -108,3 +108,7 @@ $m_"Osmol"/L = (g/L ÷ M_W) × i × 1000$
 > -<dash> Result in mOsmol/L; sum across every species in the formula
 
 ==<blue>****==
+
+```typst
+$"pH" = ""pKa + log([salt] ÷ [acid])
+```
