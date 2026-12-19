@@ -65,6 +65,6 @@ $g_"NaCl" = (0.009 × V) − (E × W)$
 > The answer is the shortfall. If it comes out negative, the preparation is already hypertonic — add no salt, and decide whether to dilute or accept it.
 
 ```typst
-$E = 17 × (L_"iso" / MW)$
+#set text(size: 14pt)
+$E = 17 × (L_"iso" / M_W)$
 ```
-
