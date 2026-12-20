@@ -29,7 +29,7 @@
 
 ## Heat & Magnetic Stirring
 
-- [ ] Magnetic Stirrer Hot Plate
+- [ ] Magnetic Stirre Hot Plate
 
 ## Stirring Utensils
 
