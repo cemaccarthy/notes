@@ -19,4 +19,6 @@
 
 - [ ] 50 mL Borosilicate Glass Erlenmeyer Flask
 
-## 
+## Mixing 
+
+- [ ]
