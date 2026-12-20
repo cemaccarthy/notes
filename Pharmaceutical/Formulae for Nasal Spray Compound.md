@@ -29,4 +29,4 @@ Anwser: $"mg"$
 -<circle> **m<sub>API</sub>** = mass of the active pharmacological agent
   -<disc> the actual drug powder that you weigh out
 -<circle> **C** = target concentration of the drug in the finished solution
--<circle> **V<sub>s</sub>** = 
+-<circle> **V<sub>s</sub>** = final volume of the entire batch after 
