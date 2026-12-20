@@ -21,4 +21,5 @@
 
 ## Mixing 
 
+- [ ] Magnetic Stirrer Hot Plate
 - [ ] 
