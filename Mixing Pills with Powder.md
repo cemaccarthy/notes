@@ -83,22 +83,22 @@ Approximate fill capacities (bulk density ~0.8–1.0 g/mL; **always calibrate**)
 | 0   | ~600  | 4 | ~150 |
 | 1   | ~450  | 5 | ~100 |
 
-### ==5.2 Calibrate the fill weight (F)
+### ==<red>5.2 Calibrate the fill weight (F)==
 Fill 5 empty shells with the diluent (or a trial blend), weigh the net contents
 of each, and average. Use this average as **F**. If the drug makes up a large
 fraction of the fill, calibrate with a representative trial blend instead.
 
-### 5.3 Batch size (N)
+### ==<red>5.3 Batch size (N)==
 N = dispense quantity + small excess (e.g., +2–3 capsules) to account for
 transfer losses, unless the lab SOP states otherwise. Dispense only the
 prescribed count.
 
-### 5.4 Batch quantities
+### ==<red>5.4 Batch quantities==
 - Drug total = dose per capsule × N
 - Diluent per capsule = F − dose per capsule − (other excipients, if any)
 - Diluent total = diluent per capsule × N
 
-### 5.5 MWQ check
+### ==<blue>5.5 MWQ check
 - If drug total ≥ MWQ → weigh directly.
 - If drug total < MWQ → use the aliquot method (5.6).
 - Every individual weighing must be ≥ MWQ.
