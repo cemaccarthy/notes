@@ -26,4 +26,5 @@ $m_"API" = C × V_f$
 Anwser: $"mg"$
 ```
 
--<circle> **m<sub>API</sub>** = mass of the 
+-<circle> **m<sub>API</sub>** = mass of the active pharmacological agent
+-<circle> **C** = 
