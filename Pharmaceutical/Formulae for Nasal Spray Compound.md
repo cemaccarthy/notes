@@ -32,3 +32,10 @@ Anwser: $"mg"$
 -<circle> **V<sub>s</sub>** = final volume of the entire batch after everything is dissolved and brought up to volume
 
 > This formula is used because the dose is delivered per actuation (per spray), not per mL. A metered nasal spray delivers a fixed small amount each time. 
+
+### 
+```typst
+#set text(size: 14pt)
+$m_"water"  = ro_"water" × V_"water"$
+```
+m_water  = ρ_water × V_water
