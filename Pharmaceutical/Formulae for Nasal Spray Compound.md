@@ -1,8 +1,7 @@
 # Forumlae for Nasal Spray Compounding
 
 ### Companion Equation
-
-> This formula is used because the dose is delivered **per activation**, not **per mL**. 
+ 
 
 ```typst
 #set text(size: 14pt)
@@ -16,6 +15,7 @@ Anwser: $"mg"/"mL"$
 -<circle> **V<sub>f</sub>** = final solution volume (mL)
   -<disc> fill to ~90–95% of bottle nominal volume
 
+> 
 
 ### Mass-Concentration-Volume Relationship Equation
 
@@ -31,4 +31,4 @@ Anwser: $"mg"$
 -<circle> **C** = target concentration of the drug in the finished solution
 -<circle> **V<sub>s</sub>** = final volume of the entire batch after everything is dissolved and brought up to volume
 
-> This formula is used because the dose is delivered per actuation (per spray), not per mL. A metered nasal spray delivers a fixed small amount each
+> This formula is used because the dose is delivered per actuation (per spray), not per mL. A metered nasal spray delivers a fixed small amount each time. 
