@@ -32,7 +32,7 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
    MWQ = Sensitivity Requirement (SR) ÷ Acceptable error (decimal)
 
    Class A (Class III) torsion balance: SR = 6 mg, acceptable error = ±5%
-   → MWQ = 6 mg ÷ 0.05 = **120 mg**.
+   -> MWQ = 6 mg ÷ 0.05 = **120 mg**.
 
    Any quantity below the MWQ must be handled by the **aliquot method**
    (solid trituration). If an electronic balance is used, apply the MWQ specified
@@ -47,7 +47,7 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
 | Lactose monohydrate (diluent)* | [lot] | [exp] |
 | Empty capsule shells, size [#] | [lot] | [exp] |
 
-\* Alternative diluents: microcrystalline cellulose, starch, dextrose, dibasic
+> ==**Alternative diluents:**== microcrystalline cellulose, starch, dextrose, dibasic
 calcium phosphate. Select for compatibility and patient factors (e.g., avoid
 lactose in lactose-intolerant patients).
 
