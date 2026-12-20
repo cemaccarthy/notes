@@ -2,12 +2,12 @@
 
 ## Measuring Equipment
 
-### Measuring Devices
+### Measuring
 
 - [ ] Miligram Scale (*0.001 g accuracy*)
 - [ ] 10 mL Borosilicate Glass Graduated Cyliner
 
-### Weighing Containers & Transferring Equipment 
+### Weighing Containers & Transferring
 - [ ] 7 mL Plastic Weight Boats
 - [ ] 3 mL Pippette
 
@@ -27,17 +27,23 @@
 
 ## Mixing & Crushing Equipment
 
-## Heat & Magnetic Stirring
+### Heat & Magnetic Stirring
 
 - [ ] Magnetic Stirring Hot Plate
 
-## Stirring Utensils
+### Stirring Utensils
 
 - [ ] Borosilicate Glass Stir Rods
 - [ ] Magnetic Stir Bars
 
-## Pulverizing & Powder Mixing Equipment
+### Pulverizing & Powder Mixing
 
-- [ ]
+- [ ] Mortar & Pestle
 
+## Drip Filtration
 
+### Funnels
+
+- [ ] 50 mL Glass Funnel
+
+### 
