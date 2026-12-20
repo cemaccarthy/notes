@@ -16,4 +16,4 @@ Anwser: $"mg"/"mL"$
 - `V_f` = final solution volume (mL) — fill to ~90–95% of bottle nominal volume
 - `C` = concentration (mg/mL); `N` = usable sprays
 
-### Mass-Volume
+### Mass-Concentration-Volume
