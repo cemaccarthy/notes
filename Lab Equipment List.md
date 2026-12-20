@@ -4,6 +4,7 @@
 
 - [ ] Miligram Scale (*0.001 g accuracy*)
 - [ ] 10 mL Borosilicate Glass Graduated Cyliner
+- [ ] 7 mL Plastic Weight Boats
 
 ## Beakers & Flasks
 
