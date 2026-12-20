@@ -1,4 +1,4 @@
-## Forumlae for Nasal Spray Compounding
+# Forumlae for Nasal Spray Compounding
 
 C     = D / V_s                  (F1)  mg/mL
 m_API = C × V_f                  (F2)  mg
@@ -15,3 +15,5 @@ Anwser: $"mg"/"mL"$
 - `V_s` = calibrated volume per actuation (mL)
 - `V_f` = final solution volume (mL) — fill to ~90–95% of bottle nominal volume
 - `C` = concentration (mg/mL); `N` = usable sprays
+
+### Mass-Volume
