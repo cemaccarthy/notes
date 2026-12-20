@@ -46,4 +46,6 @@
 
 - [ ] 50 mL Glass Funnel
 
-### 
+### Filters
+
+- [ ] Qualitive 
