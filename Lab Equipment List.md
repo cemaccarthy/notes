@@ -11,7 +11,7 @@
 - [ ] 7 mL Plastic Weight Boats
 - [ ] 3 mL Pippette
 
-## Beakers & Flasks
+## [!beaker][!flask] Beakers & Flasks
 
 ### Beakers
 
