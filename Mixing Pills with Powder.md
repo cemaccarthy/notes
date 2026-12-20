@@ -5,10 +5,7 @@
 |---|---|
 | Document No. | SOP-CAP-001 |
 | Version | 1.0 |
-| Prepared by | [Student name] |
-| Course / Lab section | [Course code / section] |
 | Date | [YYYY-MM-DD] |
-| Instructor / Checker | [Name] |
 
 ---
 
