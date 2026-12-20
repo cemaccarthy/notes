@@ -36,6 +36,6 @@ Anwser: $"mg"$
 ### 
 ```typst
 #set text(size: 14pt)
-$m_"water"  = ro_"water" × V_"water"$
+$m_"water"  = rho_"water" × V_"water"$
 ```
 m_water  = ρ_water × V_water
