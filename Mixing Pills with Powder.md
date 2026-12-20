@@ -60,7 +60,7 @@ lactose in lactose-intolerant patients).
 - Powder containment hood / ventilated balance enclosure (potent drugs)
 - Prescription bottle, label, auxiliary labels
 
-## 4. ==<blue>Safety and Housekeeping==
+## ==<blue>4. Safety and Housekeeping==
 
 - Wear lab coat, nitrile gloves, and safety glasses. Use a dust mask/N95 or
   containment hood when handling potent or sensitizing powders.
@@ -70,7 +70,7 @@ lactose in lactose-intolerant patients).
   label every container at every stage.
 - Dispose of waste per lab SOP.
 
-## 5. ==<blue>Pre-Lab Calculations (show all work in the compounding record)==
+## ==<blue>5. Pre-Lab Calculations (show all work in the compounding record)==
 
 ### 5.1 Select capsule size
 
@@ -83,7 +83,7 @@ Approximate fill capacities (bulk density ~0.8–1.0 g/mL; **always calibrate**)
 | 0   | ~600  | 4 | ~150 |
 | 1   | ~450  | 5 | ~100 |
 
-### 5.2 Calibrate the fill weight (F)
+### ==5.2 Calibrate the fill weight (F)
 Fill 5 empty shells with the diluent (or a trial blend), weigh the net contents
 of each, and average. Use this average as **F**. If the drug makes up a large
 fraction of the fill, calibrate with a representative trial blend instead.
