@@ -31,4 +31,4 @@ Anwser: $"mg"$
 -<circle> **C** = target concentration of the drug in the finished solution
 -<circle> **V<sub>s</sub>** = final volume of the entire batch after everything is dissolved and brought up to volume
 
-> This formula is used because 
+> This formula is used because the dose delivered per actuation ()
