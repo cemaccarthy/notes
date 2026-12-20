@@ -17,3 +17,11 @@ Anwser: $"mg"/"mL"$
 - **C** = concentration (mg/mL); `N` = usable sprays
 
 ### Mass-Concentration-Volume Relationship Equation
+
+```typst
+#set text(size: 14pt)
+$m_"API" = C × V_f$
+
+Anwser: $
+```
+m_API = C × V_f                  (F2)  mg
