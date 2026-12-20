@@ -517,7 +517,7 @@ Safety margin against precipitation during refrigeration, evaporation at the noz
 
 ---
 
-## 15. Standards & further reading
+## <blue>015. Standards & further reading
 
 - **USP `<795>`** — Pharmaceutical Compounding, Nonsterile Preparations (BUDs, MWQ, documentation).
 - **USP `<797>`** — Sterile Compounding (if sterility is required).
