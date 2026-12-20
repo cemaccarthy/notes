@@ -2,7 +2,7 @@
 
 ### Companion Equation
 
->
+> This formula is used because the dose is delivered **per activation**, not **per mL**. 
 
 ```typst
 #set text(size: 14pt)
