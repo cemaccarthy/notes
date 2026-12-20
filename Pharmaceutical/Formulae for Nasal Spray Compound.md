@@ -27,4 +27,5 @@ Anwser: $"mg"$
 ```
 
 -<circle> **m<sub>API</sub>** = mass of the active pharmacological agent
--<circle> **C** = target concentration 
+-<circle> **C** = target concentration of the drug in the finished solution
+-<circle> **V<sub>s</sub>** = 
