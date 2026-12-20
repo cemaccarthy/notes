@@ -48,4 +48,8 @@
 
 ### Filters
 
-- [ ] Qualitative 
+- [ ] Qualitative Circle Filter Papers
+
+### Stands
+
+- [ ] 
