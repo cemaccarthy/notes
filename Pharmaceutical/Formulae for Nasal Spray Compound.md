@@ -1,8 +1,6 @@
 # Forumlae for Nasal Spray Compounding
 
-C     = D / V_s                  (F1)  mg/mL
-m_API = C × V_f                  (F2)  mg
-N     = (V_f − V_dead) / V_s     (F5)  sprays per bottle
+## 
 
 ```typst
 #set text(size: 14pt)
