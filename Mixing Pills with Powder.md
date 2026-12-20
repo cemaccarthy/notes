@@ -5,7 +5,7 @@
 |---|---|
 | Document No. | SOP-CAP-001 |
 | Version | 1.0 |
-| Date | [YYYY-MM-DD] |
+| Date | [2026--DD] |
 
 ---
 
