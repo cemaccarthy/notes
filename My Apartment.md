@@ -2,7 +2,7 @@
 
 ## Bedroom
 
-## Ikea - TONSTAD
+**Ikea - TONSTAD**
 
 > Nightstand, oak veneer
 
