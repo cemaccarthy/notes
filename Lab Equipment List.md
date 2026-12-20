@@ -2,11 +2,14 @@
 
 ## Measuring Equipment
 
-### Weight Devices
+### Measuring Devices
 
 - [ ] Miligram Scale (*0.001 g accuracy*)
 - [ ] 10 mL Borosilicate Glass Graduated Cyliner
+
+### Weighing Containers & Transferring Equipment 
 - [ ] 7 mL Plastic Weight Boats
+- [ ] 
 
 ## Beakers & Flasks
 
