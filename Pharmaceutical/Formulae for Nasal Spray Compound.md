@@ -6,7 +6,9 @@ N     = (V_f − V_dead) / V_s     (F5)  sprays per bottle
 
 ```typst
 #set text(size: 14pt)
-$C = D / V_s$ Anwser:
+$C = D / V_s$ 
+
+Anwser: $"mg"/"mL"$
 ```
 
 - `D` = desired dose per spray (mg)
