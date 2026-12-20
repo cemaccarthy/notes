@@ -98,12 +98,12 @@ prescribed count.
 - Diluent per capsule = F − dose per capsule − (other excipients, if any)
 - Diluent total = diluent per capsule × N
 
-### ==<blue>5.5 MWQ check
+### ==<red>5.5 MWQ check==
 - If drug total ≥ MWQ → weigh directly.
 - If drug total < MWQ → use the aliquot method (5.6).
 - Every individual weighing must be ≥ MWQ.
 
-### 5.6 Aliquot method (if required)
+### ==<red>5.6 Aliquot method (if required)==
 1. Weigh drug W(d) ≥ MWQ (e.g., 120 mg).
 2. Add diluent W(l) and mix thoroughly → total trituration T = W(d) + W(l).
 3. Aliquot A = T × (drug needed ÷ W(d)); confirm A ≥ MWQ.
@@ -111,20 +111,20 @@ prescribed count.
    calculated in 5.4.
 5. Use the aliquot as the "drug" starting material in Section 6.
 
-## 6. Procedure
+## 6. ==<blue>Procedure==
 
-### 6.1 Preparation
+### ==<red>6.1 Preparation==
 1. Don PPE; clean work area and balance; verify balance is level and calibrated.
 2. Assemble and verify all materials (identity, lot, expiry).
 3. Weigh 10 empty capped shells; record average shell tare, T(shell).
 4. Label the mortar: "[Drug] + [diluent] trituration — [date]".
 
-### 6.2 Weighing
+### ==<red>6.2 Weighing==
 5. Triturate the drug to a fine, uniform powder (comminution). Sieve if needed.
 6. Weigh the drug total (or prepare and weigh the aliquot per 5.6).
 7. Weigh the diluent total in a separate tared vessel.
 
-### 6.3 Geometric dilution
+### ==<red>6.3 Geometric dilution==
 8. Place the drug (or aliquot) in the mortar.
 9. Add diluent approximately equal to the amount currently in the mortar
    (by volume; by weight is acceptable when densities are similar).
@@ -135,24 +135,24 @@ prescribed count.
 12. Optional: pass the final blend through a #40–60 sieve to break agglomerates;
     re-mix briefly.
 
-### 6.4 Trial fill
+### ==<red>6.4 Trial fill==
 13. Fill 3 capsules with the blend; weigh net contents. Confirm ≈ F before
     filling the full batch. Consult the instructor if adjustment is needed.
 
-### 6.5 Filling — Method A: Punch method (small batches)
+### ==<red>6.5 Filling — Method A: Punch method (small batches)==
 14. Spread the blend on an ointment slab / glassine paper into a cake about
     one-half to two-thirds the height of the capsule body.
 15. Hold the capsule body vertically and punch it into the powder repeatedly,
     rotating slightly, until filled level with the body rim.
 16. Cap and lock. Repeat for all capsules.
 
-### 6.6 Filling — Method B: Capsule machine (larger batches)
+### ==<red>6.6 Filling — Method B: Capsule machine (larger batches)==
 17. Load empty bodies into the machine; separate and retain caps.
 18. Spread blend over the bodies; distribute with the spreader card/spatula.
 19. Tamp with the tamper; top up with blend; repeat until bodies are level-full.
 20. Replace caps and press to lock; eject filled capsules.
 
-### 6.7 Quality control — weight variation
+### ==<red>6.7 Quality control — weight variation===
 21. Weigh every filled capsule (or ≥10 per lab SOP).
     Net fill = gross weight − T(shell).
 22. Acceptance: individual net fill within **±10% of F** unless the lab SOP
@@ -166,7 +166,7 @@ prescribed count.
 > Note: content uniformity is inferred from correct geometric dilution plus
 > weight checks; chemical assay is outside the scope of this lab.
 
-### 6.8 Packaging and labeling
+### ==<red>6.8 Packaging and labeling==
 25. Count [N dispensed] capsules into a suitable prescription bottle.
 26. Label: patient/[placeholder], drug name, strength per capsule, quantity,
     directions, storage, lot, date compounded, and **beyond-use date (BUD)**.
@@ -175,12 +175,12 @@ prescribed count.
       Follow lab SOP and local standards (e.g., NAPRA in Canada) if stricter.
 27. Add auxiliary labels as required; have the label checked and initialled.
 
-### 6.9 Cleanup
+### ==<red>6.9 Cleanup==
 28. Return reagents; clean mortar, pestle, spatulas, balance, and work area.
 29. Dispose of waste per SOP; remove PPE; wash hands.
 30. Complete and sign the compounding record; obtain checker signature.
 
-## 7. Worked Example
+## ==<blue>7. Worked Example==
 
 **Rx:** Drug X 5 mg; lactose q.s. ad 250 mg; M. ft. cap. Disp. #30.
 Capsule size 3, calibrated F = 250 mg. (N = 30 for simplicity; add excess per SOP.)
@@ -208,7 +208,7 @@ weigh 120 mg Drug X + 840 mg lactose = 960 mg trituration; weigh a 120 mg aliquo
 (contains 15 mg drug + 105 mg lactose). Remaining lactose to add =
 7,350 − 105 = **7,245 mg**. Proceed with geometric dilution from the aliquot.
 
-## 8. Compounding Record Template
+## ==<blue>8. Compounding Record Template==
 
 | Field | Entry |
 |---|---|
