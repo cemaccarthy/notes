@@ -11,10 +11,11 @@ $C = D / V_s$
 Anwser: $"mg"/"mL"$
 ```
 
-- **D** = desired dose per spray (mg)
-- **V<sub>s</sub>** = calibrated volume per actuation (mL)
-- **V<sub>f</sub>** = final solution volume (mL) — fill to ~90–95% of bottle nominal volume
-- **C** = concentration (mg/mL); `N` = usable sprays
+-<circle> **D** = desired dose per spray (mg)
+-<circle> **V<sub>s</sub>** = calibrated volume per actuation (mL)
+-<circle> **V<sub>f</sub>** = final solution volume (mL)
+  -<disc> fill to ~90–95% of bottle nominal volume
+
 
 ### Mass-Concentration-Volume Relationship Equation
 
@@ -22,6 +23,7 @@ Anwser: $"mg"/"mL"$
 #set text(size: 14pt)
 $m_"API" = C × V_f$
 
-Anwser: $
+Anwser: $"mg"$
 ```
-m_API = C × V_f                  (F2)  mg
+
+-<circle> 
