@@ -76,7 +76,7 @@ Runs 8–14B dense fast, gpt-oss-20b-class MoE fast, 30B-A3B-class with offload.
 
 ---
 
-### Tier B — [![!football]] "Used 3090, 24 GB" · ~$2,700–3,300 — **my recommendation for you**
+### Tier B — "Used 3090, 24 GB" · ~$2,700–3,300 — **my recommendation for you**
 Same as Tier A but: **64 GB DDR5 (2×32)** and a **used RTX 3090 24 GB** (~$900–1,300 used), 850 W PSU.
 
 Why it wins for your use case:
