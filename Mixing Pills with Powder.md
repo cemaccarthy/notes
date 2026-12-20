@@ -234,7 +234,7 @@ QC weights table:
 | 3 | | | |
 | … | | | |
 
-## 9. Acceptance Criteria Summary
+## ==<blue>9. Acceptance Criteria Summary==
 
 | Check | Criterion |
 |---|---|
@@ -244,7 +244,7 @@ QC weights table:
 | Label | Complete; BUD assigned per USP <795> / local standards |
 | Record | Complete, signed, checked |
 
-## 10. References
+## ==<blue>10. References==
 
 1. USP General Chapter <795> *Pharmaceutical Compounding — Nonsterile Preparations* (current revision).
 2. Allen LV. *The Art, Science, and Technology of Pharmaceutical Compounding.*
