@@ -30,10 +30,9 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
 3. **Minimum weighable quantity (MWQ):**
 
 ```typst
-"MWQ" = "SR" "(Sensitivity )"
+#set text(size: 14pt)
+$"MWQ" = "SR (Sensitivity Requirement)" / "Acceptable Error (Decimal)"$
 ```
-
-   MWQ = Sensitivity Requirement (SR) ÷ Acceptable error (decimal)
 
    Class A (Class III) torsion balance: SR = 6 mg, acceptable error = ±5%
    -> MWQ = 6 mg ÷ 0.05 = **120 mg**.
