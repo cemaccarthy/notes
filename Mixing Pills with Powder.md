@@ -29,6 +29,10 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
    of potent drug is distributed through a large bulk.
 3. **Minimum weighable quantity (MWQ):**
 
+```typst
+"MWQ" = "SR" "(Sensitivity )"
+```
+
    MWQ = Sensitivity Requirement (SR) ÷ Acceptable error (decimal)
 
    Class A (Class III) torsion balance: SR = 6 mg, acceptable error = ±5%
