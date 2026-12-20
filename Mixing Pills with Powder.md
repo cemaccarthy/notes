@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Objective
+## ==<blue>1. Objective==
 
 To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
 **[Drug] [dose] mg**, diluted with an inert filler to a target net fill weight of
@@ -18,7 +18,7 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
 - **Geometric dilution** to ensure uniform distribution of the drug throughout the powder blend; and
 - The **aliquot method** if the required drug quantity is below the balance's minimum weighable quantity (MWQ).
 
-## 2. Principle
+## ==<blue>2. Principle==
 
 1. **Why dilute?** A small drug dose may (a) be too small to weigh accurately, and/or
    (b) not fill the capsule body. An inert diluent (filler) brings each capsule to a
@@ -38,9 +38,9 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
    (solid trituration). If an electronic balance is used, apply the MWQ specified
    by the lab SOP / balance qualification.
 
-## 3. Materials and Equipment
+## ==<blue>3. Materials and Equipment==
 
-### Reagents
+### ==<red>Reagents==
 | Item | Lot No. | Expiry |
 |---|---|---|
 | [Drug] (active) | [lot] | [exp] |
@@ -51,7 +51,7 @@ To compound **[N]** hard **[gelatin / HPMC]** capsules, each containing
 calcium phosphate. Select for compatibility and patient factors (e.g., avoid
 lactose in lactose-intolerant patients).
 
-### Equipment
+### ==<red>Equipment==
 - Class A torsion balance (or calibrated electronic balance) + weighing papers/boats
 - Mortar and pestle (porcelain/Wedgwood for particle-size reduction; glass for staining or oily materials)
 - Spatulas, ointment slab or glassine paper
@@ -60,7 +60,7 @@ lactose in lactose-intolerant patients).
 - Powder containment hood / ventilated balance enclosure (potent drugs)
 - Prescription bottle, label, auxiliary labels
 
-## 4. Safety and Housekeeping
+## 4. ==<blue>Safety and Housekeeping==
 
 - Wear lab coat, nitrile gloves, and safety glasses. Use a dust mask/N95 or
   containment hood when handling potent or sensitizing powders.
@@ -70,7 +70,7 @@ lactose in lactose-intolerant patients).
   label every container at every stage.
 - Dispose of waste per lab SOP.
 
-## 5. Pre-Lab Calculations (show all work in the compounding record)
+## 5. ==<blue>Pre-Lab Calculations (show all work in the compounding record)==
 
 ### 5.1 Select capsule size
 
