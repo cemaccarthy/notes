@@ -48,4 +48,4 @@
 
 ### Filters
 
-- [ ] Qualitive 
+- [ ] Qualitative 
