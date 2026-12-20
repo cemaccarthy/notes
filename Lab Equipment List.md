@@ -7,6 +7,12 @@
 
 ## Beakers & Flasks
 
+### Beakers
+
 - [ ] 5 mL Borosilicate Glass Beaker
 - [ ] 10 mL Borosilicate Glass Beaker
-- [ ] 25 mL Bo
+- [ ] 25 mL Borosilicate Glass Beaker
+- [ ] 50 mL Borosilicate Glass Beaker
+- [ ] 100 mL Borosilicate Glass Beaker
+
+### 
