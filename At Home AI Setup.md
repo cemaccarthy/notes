@@ -76,7 +76,7 @@ Runs 8–14B dense fast, gpt-oss-20b-class MoE fast, 30B-A3B-class with offload.
 
 ---
 
-### Tier B — "Used 3090, 24 GB" · ~$2,700–3,300 — **my recommendation for you**
+### Tier B — [!sparkle] "Used 3090, 24 GB" · ~$2,700–3,300 — **my recommendation for you**
 Same as Tier A but: **64 GB DDR5 (2×32)** and a **used RTX 3090 24 GB** (~$900–1,300 used), 850 W PSU.
 
 Why it wins for your use case:
@@ -221,11 +221,11 @@ Tune `--n-cpu-moe` down until you're at ~22 GB VRAM used. That number is your sp
 - Two 3090s under load are loud. If you're in a shared space, Tier B (one card) or a Mac is the more livable choice.
 
 ## 9. What NOT to spend money on
-- ❌ Threadripper/EPYC, 8-channel RAM — only justified for 400B+ models, which you shouldn't target.
-- ❌ 8 GB GPUs, or SLI/NVLink for inference.
-- ❌ Gen5 NVMe, 360 mm AIOs, RGB, 1600 W PSUs on a single-card build.
-- ❌ AMD/Intel GPUs *for a first build* — Vulkan/ROCm/SYCL work and the R9700 32 GB / Arc B60 24 GB are interesting value, but CUDA is still the path of least resistance. Revisit once you're comfortable.
-- ❌ Buying 128 GB of DDR5 at 2026 prices "just in case." Start at 64 GB.
+- [!cross] Threadripper/EPYC, 8-channel RAM — only justified for 400B+ models, which you shouldn't target.
+- [!cross] 8 GB GPUs, or SLI/NVLink for inference.
+- [!cross] Gen5 NVMe, 360 mm AIOs, RGB, 1600 W PSUs on a single-card build.
+- [!cross] AMD/Intel GPUs *for a first build* — Vulkan/ROCm/SYCL work and the R9700 32 GB / Arc B60 24 GB are interesting value, but CUDA is still the path of least resistance. Revisit once you're comfortable.
+- [!cross] Buying 128 GB of DDR5 at 2026 prices "just in case." Start at 64 GB.
 
 ## 10. Upgrade path
 Tier A → swap GPU to a used 3090/5090 later (keep PSU ≥850 W) → add RAM → add a second GPU only if the board does x8/x8. Buy the case, PSU, and board once, properly.
