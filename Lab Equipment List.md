@@ -29,11 +29,15 @@
 
 ## Heat & Magnetic Stirring
 
-- [ ] Magnetic Stirre Hot Plate
+- [ ] Magnetic Stirring Hot Plate
 
 ## Stirring Utensils
 
 - [ ] Borosilicate Glass Stir Rods
-- [ ] 
+- [ ] Magnetic Stir Bars
+
+## Pulverizing & Powder Mixing Equipment
+
+- [ ]
 
 
