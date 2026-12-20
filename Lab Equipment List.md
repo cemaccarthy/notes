@@ -9,7 +9,7 @@
 
 ### Weighing Containers & Transferring Equipment 
 - [ ] 7 mL Plastic Weight Boats
-- [ ] 
+- [ ] 3 mL Pippette
 
 ## Beakers & Flasks
 
