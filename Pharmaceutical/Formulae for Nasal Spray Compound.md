@@ -1,6 +1,8 @@
 # Forumlae for Nasal Spray Compounding
 
-## 
+### Companion Equation
+
+>
 
 ```typst
 #set text(size: 14pt)
@@ -14,4 +16,4 @@ Anwser: $"mg"/"mL"$
 - **V<sub>f</sub>** = final solution volume (mL) — fill to ~90–95% of bottle nominal volume
 - **C** = concentration (mg/mL); `N` = usable sprays
 
-### Mass-Concentration-Volume Relationship
+### Mass-Concentration-Volume Relationship Equation
