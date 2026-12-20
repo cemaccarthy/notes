@@ -15,7 +15,7 @@ Anwser: $"mg"/"mL"$
 -<circle> **V<sub>f</sub>** = final solution volume (mL)
   -<disc> fill to ~90–95% of bottle nominal volume
 
-> A metered nasal pump meters volume, not mass. It has no idea
+> A metered nasal pump meters volume, not mass. It has no idea how much drug is in the liquid. 
 
 ### Mass-Concentration-Volume Relationship Equation
 
