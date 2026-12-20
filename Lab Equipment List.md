@@ -52,4 +52,4 @@
 
 ### Stands
 
-- [ ] 
+- [ ] Laboratory 
