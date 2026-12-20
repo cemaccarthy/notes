@@ -1,6 +1,6 @@
 # Self-Hosted AI Models: Comparison by Purpose (December 2026)
 
-*Compiled 20 December 2026 from public benchmark roundups and model cards. Open-weight releases move fast, so re-check before buying hardware. Memory figures are approximate and assume 4-bit quantization unless noted; leave a few GB extra for context (KV cache).*
+> Compiled 20 December 2026 from public benchmark roundups and model cards. Open-weight releases move fast, so re-check before buying hardware. Memory figures are approximate and assume 4-bit quantization unless noted; leave a few GB extra for context (KV cache).
 
 ---
 
