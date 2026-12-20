@@ -16,7 +16,7 @@
 
 ---
 
-## <blue>01. Equipment & materials
+## ==<blue>01. Equipment & materials
 
 | Item | Spec / note |
 |---|---|
@@ -88,7 +88,7 @@ Practical QS options, best → worst:
 
 > Volumes are not perfectly additive (dissolution can contract volume). QS is authoritative; subtraction is an estimate.
 
-### 5b. The math way — displacement volume
+### ==<red>5b. The math way — displacement volume
 
 ```
 V_powder = m / ρ_true            (F7)
@@ -110,7 +110,7 @@ m_water  = ρ_water × V_water     (F9)   ρ_water ≈ 1.00 g/mL
 
 ---
 
-## <blue>06. Extraction from powder + drip filtration
+## ==<blue>06. Extraction from powder + drip filtration
 
 > Terminology: what you want is **gravity (drip) filtration**, not distillation. Distillation separates by boiling point and would destroy or leave behind most drugs.
 
@@ -138,7 +138,7 @@ Soluble excipients add tonicity, viscosity, microbial nutrient load, and can gum
 
 ---
 
-## <blue>07. Tonicity
+## ==<blue>07. Tonicity
 
 **What it is:** the effective osmotic pressure of your solution relative to nasal mucus/cells (~**290 mOsm/kg**, equivalent to **0.9% w/v NaCl**).
 
@@ -170,7 +170,7 @@ Dissolve all solutes in `V_iso` mL of **plain distilled water** (that portion is
 
 ---
 
-## <blue>08. pH and buffering
+## ==<blue>08. pH and buffering
 
 - Nasal mucosa ≈ **pH 5.5–6.5**. Formulate **4.5–6.5**; tolerable ~3–8 with stinging outside the sweet spot.
 - pH drives drug ionization (absorption), chemical stability, and preservative efficacy.
@@ -180,7 +180,7 @@ Dissolve all solutes in `V_iso` mL of **plain distilled water** (that portion is
 
 ---
 
-## <blue>09. Preservatives
+## ==<blue>09. Preservatives
 
 A multi-dose aqueous nasal bottle is re-inoculated every time you use it. **Preserve it, or make single-dose/refrigerated micro-batches.**
 
@@ -212,7 +212,7 @@ V_stock = (C_target × V_f) / C_stock       (F19)
 
 ---
 
-## <blue>010. Assembly SOP
+## ==<blue>010. Assembly SOP
 
 1. Complete the worksheet (§13) and all calculations **before** touching materials.
 2. Clean surface, wash hands, gloves, IPA-wipe glass and bottle; air-dry.
@@ -230,7 +230,7 @@ V_stock = (C_target × V_f) / C_stock       (F19)
 
 ---
 
-## <blue>011. QC, labeling, BUD, storage
+## ==<blue>011. QC, labeling, BUD, storage
 
 **Label must state:** drug name + salt, **mg/mL**, **mg per spray**, total volume, vehicle/excipients, date made, **BUD**, storage, "NOT FOR INJECTION", preparer initials, batch #.
 
