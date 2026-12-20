@@ -251,4 +251,4 @@ QC weights table:
 3. *Ansel's Pharmaceutical Dosage Forms and Drug Delivery Systems.*
 4. [Course lab manual / institutional compounding SOP].
 
-[!frown] [!smile] [!laugh] [!warning] [!brain] 
+[!frown] [!smile] [!laugh] [!warning] [!brain] [!pizza] [!coffee] [!pill]
