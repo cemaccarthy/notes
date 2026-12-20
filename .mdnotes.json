@@ -162,7 +162,7 @@
   ],
   "Coffee Equipment to Buy.md": [
    1797756081,
-   1797770734
+   1797770762
   ],
   "D2 Test.md": [
    1796055552,
@@ -404,7 +404,8 @@
  },
  "images": {
   "Coffee Equipment to Buy.md": {
-   "0": 30
+   "0": 30,
+   "1": 35
   },
   "My Apartment.md": {
    "0": 50
@@ -412,7 +413,8 @@
  },
  "pdfSizes": {
   "Coffee Equipment to Buy.md": {
-   "i0": 38
+   "i0": 38,
+   "i1": 39
   },
   "My Apartment.md": {
    "i0": 35
