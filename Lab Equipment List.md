@@ -25,11 +25,15 @@
 
 - [ ] 50 mL Borosilicate Glass Erlenmeyer Flask
 
-## Mixing 
+## Mixing & Crushing Equipment
 
 ## Heat & Magnetic Stirring
+
 - [ ] Magnetic Stirrer Hot Plate
 
 ## Stirring Utensils
 
 - [ ] Borosilicate Glass Stir Rods
+- [ ] 
+
+
