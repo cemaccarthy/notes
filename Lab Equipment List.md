@@ -21,5 +21,9 @@
 
 ## Mixing 
 
+## Heat & Magnetic Stirring
 - [ ] Magnetic Stirrer Hot Plate
-- [ ] 
+
+## Stirring Utensils
+
+- [ ] Borosilicate Glass Stir Rods
