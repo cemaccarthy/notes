@@ -4,7 +4,7 @@
 
 ---
 
-## 0. Read first
+## ==<blue>0. Read first==
 
 - **Educational reference.** Compounding for human use should be done or verified by a pharmacist. This guide covers *non-sterile aqueous nasal solutions only* — not injections, not eye drops, not nebulizer/inhalation liquids.
 - **Nasal ≠ oral.** The nasal route bypasses first-pass metabolism and can give much higher bioavailability. A dose that is safe swallowed may be dangerous sprayed. Never port an oral dose to a nasal dose without a source.
@@ -16,7 +16,7 @@
 
 ---
 
-## 1. Equipment & materials
+## <blue>01. Equipment & materials
 
 | Item | Spec / note |
 |---|---|
@@ -32,7 +32,7 @@
 
 ---
 
-## 2. Feasibility checklist (do before weighing anything)
+## <blue>02. Feasibility checklist (do before weighing anything)
 
 1. Water solubility `S` (mg/mL) at 20 °C **and** at 5 °C (you will refrigerate it).
 2. Required concentration `C` ≤ 0.8 × `S` (F24) — headroom prevents crystallizing in the nozzle.
@@ -44,7 +44,7 @@
 
 ---
 
-## 3. Calibrate the pump (do this first — everything depends on it)
+## <blue>03. Calibrate the pump (do this first — everything depends on it)
 
 1. Fill bottle with distilled water to the intended fill volume. Assemble, prime until a full mist appears.
 2. Fire **n = 10** sprays into a tared vessel; weigh.
@@ -55,7 +55,7 @@
 
 ---
 
-## 4. Core dose math
+## <blue>04. Core dose math
 
 ```
 C     = D / V_s                  (F1)  mg/mL
@@ -74,7 +74,7 @@ Correct the weighed mass for purity, water content, and salt form (F3, F4).
 
 ---
 
-## 5. How much water to add to the powder
+## <blue>05. How much water to add to the powder
 
 ### 5a. The easy way — QS (use this)
 
@@ -110,7 +110,7 @@ m_water  = ρ_water × V_water     (F9)   ρ_water ≈ 1.00 g/mL
 
 ---
 
-## 6. Extraction from powder + drip filtration
+## <blue>06. Extraction from powder + drip filtration
 
 > Terminology: what you want is **gravity (drip) filtration**, not distillation. Distillation separates by boiling point and would destroy or leave behind most drugs.
 
@@ -138,7 +138,7 @@ Soluble excipients add tonicity, viscosity, microbial nutrient load, and can gum
 
 ---
 
-## 7. Tonicity
+## <blue>07. Tonicity
 
 **What it is:** the effective osmotic pressure of your solution relative to nasal mucus/cells (~**290 mOsm/kg**, equivalent to **0.9% w/v NaCl**).
 
@@ -170,7 +170,7 @@ Dissolve all solutes in `V_iso` mL of **plain distilled water** (that portion is
 
 ---
 
-## 8. pH and buffering
+## <blue>08. pH and buffering
 
 - Nasal mucosa ≈ **pH 5.5–6.5**. Formulate **4.5–6.5**; tolerable ~3–8 with stinging outside the sweet spot.
 - pH drives drug ionization (absorption), chemical stability, and preservative efficacy.
@@ -180,7 +180,7 @@ Dissolve all solutes in `V_iso` mL of **plain distilled water** (that portion is
 
 ---
 
-## 9. Preservatives
+## <blue>09. Preservatives
 
 A multi-dose aqueous nasal bottle is re-inoculated every time you use it. **Preserve it, or make single-dose/refrigerated micro-batches.**
 
@@ -212,7 +212,7 @@ V_stock = (C_target × V_f) / C_stock       (F19)
 
 ---
 
-## 10. Assembly SOP
+## <blue>010. Assembly SOP
 
 1. Complete the worksheet (§13) and all calculations **before** touching materials.
 2. Clean surface, wash hands, gloves, IPA-wipe glass and bottle; air-dry.
@@ -230,7 +230,7 @@ V_stock = (C_target × V_f) / C_stock       (F19)
 
 ---
 
-## 11. QC, labeling, BUD, storage
+## <blue>011. QC, labeling, BUD, storage
 
 **Label must state:** drug name + salt, **mg/mL**, **mg per spray**, total volume, vehicle/excipients, date made, **BUD**, storage, "NOT FOR INJECTION", preparer initials, batch #.
 
@@ -244,7 +244,7 @@ V_stock = (C_target × V_f) / C_stock       (F19)
 
 ---
 
-## 12. Worked example
+## <blue>012. Worked example
 
 | Input | Value |
 |---|---|
@@ -276,7 +276,7 @@ Osm check: 9 g/L NaCl-eq / 58.44 × 2 × 0.93 × 1000 ≈ 287 mOsm/L  ✔
 
 ---
 
-## 13. Batch worksheet template
+## <blue>013. Batch worksheet template
 
 > Copy this section per batch. Fill **everything** before weighing.
 
@@ -373,7 +373,7 @@ Notes / deviations: _________________________________________
 
 ---
 
-## 14. Formula reference
+## <blue>014. Formula reference
 
 ### Dose & concentration
 
