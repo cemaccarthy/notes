@@ -32,7 +32,7 @@
 
 ---
 
-## <blue>02. Feasibility checklist (do before weighing anything)
+## ==<blue>02. Feasibility checklist (do before weighing anything)
 
 1. Water solubility `S` (mg/mL) at 20 °C **and** at 5 °C (you will refrigerate it).
 2. Required concentration `C` ≤ 0.8 × `S` (F24) — headroom prevents crystallizing in the nozzle.
@@ -44,7 +44,7 @@
 
 ---
 
-## <blue>03. Calibrate the pump (do this first — everything depends on it)
+## ==<blue>03. Calibrate the pump (do this first — everything depends on it)
 
 1. Fill bottle with distilled water to the intended fill volume. Assemble, prime until a full mist appears.
 2. Fire **n = 10** sprays into a tared vessel; weigh.
@@ -55,7 +55,7 @@
 
 ---
 
-## <blue>04. Core dose math
+## ==<blue>04. Core dose math
 
 ```
 C     = D / V_s                  (F1)  mg/mL
@@ -74,9 +74,9 @@ Correct the weighed mass for purity, water content, and salt form (F3, F4).
 
 ---
 
-## <blue>05. How much water to add to the powder
+## ==<blue>05. How much water to add to the powder
 
-### 5a. The easy way — QS (use this)
+### ==<red>05a. The easy way — QS (use this)
 
 **You do not need to know the powder's volume.** Dissolve the powder in roughly **70–80% of the final volume**, then add vehicle *up to the final volume mark* ("quantity sufficient to", **q.s. ad**). The dissolved drug's own volume is absorbed automatically.
 
