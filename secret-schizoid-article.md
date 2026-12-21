@@ -31,7 +31,6 @@ Emotional coldness, detachment, or flat affect]
 [B] -> [<abstract id=C>Four or More?]
 [B] -> [<abstract id=D>Begins By Early Adulthood?]
 [B] -> [<abstract id= E>Causes Distress or Impairment?]
-
 ```
 
 
