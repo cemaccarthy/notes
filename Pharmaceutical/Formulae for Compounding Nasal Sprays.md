@@ -128,5 +128,7 @@ $ "Doses" = (V_"fill" − V_"residual") / v \
 
 $ W_"actual" = W_"theoretical" / (1 − L) $
 
-
+- $"W_theoretical"$: mass from equation 2 _(input)_
+- $"L"$: fractional loss from filtration, container retention, adsorption _(input, estimated or measured; e.g. 0.05 for 5%)_
+- $"W_actual"$: mass to actually weigh _(solve for)_
 ```
