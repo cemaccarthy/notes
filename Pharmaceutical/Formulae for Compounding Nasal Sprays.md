@@ -36,5 +36,9 @@ $ W = ("%w/v" times V) / 100 $
 ```typst
 #set text(size: 14pt)
 
-$ 
+$ C_1V_1 = C_2V_2 $
+
+- $C_1$
+- $V_1$
+- $C
 ```
