@@ -82,4 +82,6 @@ $ D = C times v $
 
 ---
 
-### VI. 
+### VI. Required Concentration for a Multi-Spray Dose
+
+> 
