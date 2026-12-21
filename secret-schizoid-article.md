@@ -178,14 +178,16 @@ Better questions than "who has more friends?":
 [<frame id=A>Many Friends|
 [<abstract id=B>Feels Close to Several]
 [<abstract id=C>Confides in None]
+[C] -> [<class id=G>Possible Detachment]
 ]
 
 [<frame id=D>No Friends|
 [<abstract id=E>Wants Them]
 [<abstract id=F>Doesn't Want Them]
+[F] -> [<class id=G>Possible Detachment]
 ]
 
-[C] -> [<class id=G>]
+[F] -> [G]
 ```
 
 It helps to ask these out of curiosity rather than to settle who is "really" schizoid.
