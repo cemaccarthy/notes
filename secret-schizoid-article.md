@@ -39,11 +39,11 @@ Early Adulthood?]
 [B] - [<abstract id=E>Causes Distress
 or Impairment?]
 
-[C] -> [<class id=F>Yes]
+[C] -> [<state id=F>Present?]
 [D] -> [F]
 [E] -> [F]
 
-[C] -> [<class id=G>]
+[<class>Traits or Another Explanation]
 ```
 
 
