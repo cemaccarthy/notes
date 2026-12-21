@@ -144,8 +144,10 @@ miserliness]
 [A] -> [<sync id=D>]
 [B] -> [D]
 [C] -> [D]
-[D] -> [<class id=E>4 or more of 8?]
-
+[D] - [<class id=E>4 or more of 8?]
+[E] - [<class id=F>Better explained by something else?]
+[F] - [<class id=G>Lasting, pervasive, impairing?]
+[G] -> []
 ]
 ```
 
