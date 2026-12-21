@@ -217,8 +217,9 @@ There is no blood test, scan, or online quiz that diagnoses ScPD. A psychiatrist
 
 ```nomnoml
 [Life History
-] - [Inner Experience
-] - 
+] - [Inner Experience|
+Easy to Miss in 
+the Secret Form
 ] - [Other Explainations
 ] -> [Clinician's Conclusion]
 ```
