@@ -19,8 +19,7 @@ ScPD is a long-standing pattern of detachment from relationships and limited emo
 7. Emotional coldness, detachment, or flat affect
 
 ```nomnoml
-[<class>What Clinicians Look For:
-] ->
+[<class>What Clinicians Look For:]
 ```
 
 
