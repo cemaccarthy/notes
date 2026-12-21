@@ -78,8 +78,13 @@ Two people can meet the criteria and look very different. The diagnosis describe
 enduring|
 pervasive|
 onset by early adulthood]
-[A] -> [<abstract id=B>Cluster C|
+[A] -:> [<abstract id=B>Cluster C|
 anxious or fearful]
+
+[B] -> [<abstract id=C>Avoidant]
+[B] -> [<abstract id=D>Dependent]
+[B] -> [<abstract id=E>OCPD|
+]
 ```
 
 ---
