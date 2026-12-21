@@ -135,7 +135,7 @@ Disorder]
 Among Other
 Causes]
 
-[E] -- [<abstract>]
+[E] -- [<abstract>Depression]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
