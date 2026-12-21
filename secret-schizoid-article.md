@@ -118,7 +118,8 @@ People arrive there by very different routes:
 [A] -> [<state id=B>Disinterested]
 [A] -> [<state id=C>Fear]
 [A] -> [<state id=D>Disinterested]
-[A] -> [<state id=E>Disinterested]
+[A] -> [<state id=E>Difficulty]
+[A] -> [<state id=F>Disinterested]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
