@@ -43,8 +43,8 @@ or Impairment?]
 [D] -> [F]
 [E] -> [F]
 
-[F] -> [<state id=G>Yes]
-[F] -> [<state id=H>No]
+[F] - [<state id=G>Yes]
+[F] - [<state id=H>No]
 
 [G] -> [<class>Assessment May 
 Support SzPD]
