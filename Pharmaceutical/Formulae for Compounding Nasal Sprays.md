@@ -154,3 +154,11 @@ $ W_"NaCl" = (0.009 times V) − (E × W_"drug") $
 ---
 
 ### X. E-Value from Liso
+
+> Generates an E-value when the drug isn't in published tables, so equation 9 can still be used.
+
+```typst
+#set text(size: 14pt)
+
+
+```
