@@ -153,4 +153,4 @@ $ W_"NaCl" = (0.009 times V) − (E × W_"drug") $
 
 ---
 
-### X. 
+### X. E-Value from Liso
