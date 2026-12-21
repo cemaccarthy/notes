@@ -18,6 +18,11 @@ ScPD is a long-standing pattern of detachment from relationships and limited emo
 6. Apparent indifference to praise or criticism
 7. Emotional coldness, detachment, or flat affect
 
+```nomnoml
+
+```
+
+
 "No close friends" is one item of seven. It is neither required nor sufficient. As with any personality disorder, the pattern also has to cause real distress or impairment. Estimates put the median prevalence at about 0.9%, and possibly as high as 3.1% [2].
 
 ## What "secret schizoid" means
