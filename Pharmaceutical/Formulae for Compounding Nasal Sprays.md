@@ -9,9 +9,9 @@
 
 $ "%w/v" = (W / V) times 100 $
 
-- $W$: grams of drug (input or solve)
-- $V$: final volume in mL (input)
-- $"%w/v"$: strength (usually the input, since the prescription specifies it)
+- $W$: grams of drug _(input or solve)_
+- $V$: final volume in mL _(input)_
+- $"%w/v"$: strength _(usually the input, since the prescription specifies it)_
 ```
 
 ---
@@ -25,8 +25,8 @@ $ "%w/v" = (W / V) times 100 $
 
 $ W = ("%w/v" times V) / 100 $
 
-- $W$: grams to weigh (solve for)
-- $"%w/v"$, $V$: from the prescription (input)
+- $W$: grams to weigh _(solve for)_
+- $"%w/v"$, $V$: from the prescription _(input)_
 ```
 
 ---
@@ -63,3 +63,7 @@ $ "Parts"_"high" &= abs(C_"low" - C_"desired") \
 - $V_"final"$: batch size _(input)_
 - $V_"component"$ volume of each stock _(solve for)_
 ```
+
+---
+
+### V. 
