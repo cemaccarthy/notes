@@ -88,6 +88,10 @@ anxious or fearful]
 standards very high||
 flexibity low||
 control essential]
+[<table>Operations|
+perfect||
+organize||
+withhold trust]
 ]
 ```
 
