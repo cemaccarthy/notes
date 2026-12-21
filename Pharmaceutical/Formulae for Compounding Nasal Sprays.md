@@ -104,5 +104,5 @@ $ C = D_"total" / (v times n) $
 > Determines fill volume and labelled number of sprays, and verifies the bottle actually covers the prescribed course.
 
 ```typst
-
+#set text
 ```
