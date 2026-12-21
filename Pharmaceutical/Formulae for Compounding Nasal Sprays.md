@@ -68,4 +68,10 @@ $ "Parts"_"high" &= abs(C_"low" - C_"desired") \
 
 ### V. Dose per Actuation
 
-> 
+> The central nasal-spray equation. Rearranged as C = D / v, it tells you what concentration to compound so each actuation delivers the intended dose.
+
+```typst
+#set text(size: 14pt)
+
+
+```
