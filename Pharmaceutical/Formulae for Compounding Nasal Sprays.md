@@ -23,5 +23,7 @@ $ "%w/v" = (W / V) times 100 $
 ```typst
 #set text(size: 14pt)
 
-$ W = (%w/v × V) / 100
+$ W = ("%w/v" times V) / 100 $
+
+- $
 ```
