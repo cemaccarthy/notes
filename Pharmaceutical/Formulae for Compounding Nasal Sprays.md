@@ -137,4 +137,10 @@ $ W_"actual" = W_"theoretical" / (1 − L) $
 
 ### IX. Sodium Chloride Equivalent Method (Tonicity)
 
-> 
+> Makes the spray isotonic. Hypotonic or hypertonic solutions irritate nasal mucosa and impair ciliary clearance. A negative result means the formula is already hypertonic — reduce excipients rather than adding salt.
+
+```typst
+#set text(size: 14pt)
+
+
+```
