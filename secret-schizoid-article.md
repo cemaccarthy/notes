@@ -113,6 +113,10 @@ People arrive there by very different routes:
 | **Self-protection** | "People aren't safe" | Trauma or deep mistrust |
 | **Circumstance** | "I moved, work took over, we drifted" | Ordinary life |
 
+```nomnoml
+
+```
+
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
 
 - If a good friendship appeared with no effort, would you want it?
