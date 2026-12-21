@@ -46,7 +46,8 @@ or Impairment?]
 [F] -> [<state id=G>Yes]
 [F] -> [<state id=H>No]
 
-[H  ]<class>Traits or Another Explanation]
+[H] -> [<class>Traits or 
+Another Explanation]
 ```
 
 
