@@ -144,7 +144,8 @@ miserliness]
 [A] -> [<sync id=D>]
 [B] -> [D]
 [C] -> [D]
-[D]
+[D] -> [<class id=E>4 or more of 8?]
+
 ]
 ```
 
