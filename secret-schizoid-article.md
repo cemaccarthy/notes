@@ -28,7 +28,7 @@ Pleasure in few, if any, activities|
 No close friends or confidants, except possibly first-degree relatives|
 Apparent indifference to praise or criticism|
 Emotional coldness, detachment, or flat affect]
-[]
+[B]
 ```
 
 
