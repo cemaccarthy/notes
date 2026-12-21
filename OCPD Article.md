@@ -137,7 +137,11 @@ work over living]
 [<class id=B>Rules|
 moral infelxibility|
 rigidity and stubborness]
-[<class id=C>Holding On|]
+[<class id=C>Holding On|
+difficulty discarding|
+reluctance to delegate|
+miserliness]
+[A] ->
 ]
 ```
 
