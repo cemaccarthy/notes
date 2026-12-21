@@ -146,7 +146,11 @@ $ W_"NaCl" = (0.009 times V) − (E × W_"drug") $
 
 - $0.009$: grams NaCl per mL for a 0.9% isotonic solution _(constant)_
 - $V$: final volume in mL (input)
-• $E$ — sodium chloride equivalent of the drug (input, from tables)
-• $W_drug$ — grams of drug and any other solute (input)
-• $W_"NaCl$ — grams of NaCl to add (solve for)
+- $E$ — sodium chloride equivalent of the drug _(input, from tables)_
+- $W_"drug"$ — grams of drug and any other solute _(input)_
+- $W_"NaCl"$ — grams of NaCl to add _(solve for)_
 ```
+
+---
+
+### X. 
