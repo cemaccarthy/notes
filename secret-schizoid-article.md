@@ -122,7 +122,7 @@ People arrive there by very different routes:
 [A] -> [<state id=F>Self-Protection]
 [A] -> [<state id=G>Circumstance]
 
-[B] -- [<abstract>]
+[B] -- [<abstract>Schizoid Traits or ]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
