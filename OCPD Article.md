@@ -83,7 +83,11 @@ anxious or fearful]
 
 [B] -> [<abstract id=C>Avoidant]
 [B] -> [<abstract id=D>Dependent]
-[B] -> [<abstract id=E>OCPD|
+[B] -> [<abstract id=E>OCPD
+[<table>Atributes|
+standards very high|
+flexibity low|
+control essential]
 ]
 ```
 
