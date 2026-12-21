@@ -89,5 +89,7 @@ $ D = C times v $
 ```typst
 #set text(size: 14pt)
 
-$ 
+$ C = D_"total" / (v times n) $
+
+- 
 ```
