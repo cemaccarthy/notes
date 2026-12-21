@@ -1,4 +1,4 @@
-# The Secret Schizoid: Recognizing Schizoid Personality Disorder in Someone With a Partner but No Friends
+# [!user] The Secret Schizoid: Recognizing Schizoid Personality Disorder in Someone With a Partner but No Friends
 
 Picture someone who holds a job, makes decent small talk, and has a long-term partner. Nobody would call them a hermit. But they have no friends, they rarely contact their family, and even their partner sometimes feels there is a room in them that stays locked.
 
