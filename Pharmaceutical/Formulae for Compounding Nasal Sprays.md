@@ -2,4 +2,9 @@
 
 ## I. Percent Strength
 
-> 
+>  Converts between a prescribed strength and the actual mass you weigh out. The backbone of almost every other step.
+
+```typst
+#set text(size: 14pt)
+$
+```
