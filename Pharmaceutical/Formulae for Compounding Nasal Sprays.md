@@ -1,6 +1,6 @@
 # Formulae for Compouding Nasal Sprays
 
-## I. Percent Strength
+### I. Percent Strength
 
 >  Converts between a prescribed strength and the actual mass you weigh out. The backbone of almost every other step.
 
@@ -16,7 +16,7 @@ $ "%w/v" = (W / V) times 100 $
 
 ---
 
-## II. Mass from Strength
+### II. Mass from Strength
 
 > Direct rearrangement of the formula for percent strength; tells you how much active ingredient (API) goes into the batch.
 
@@ -31,9 +31,9 @@ $ W = ("%w/v" times V) / 100 $
 
 ---
 
-## III. Dilution Equation
+### III. Dilution Equation
 
-> 
+> Lets you compound from a commercial stock solution or concentrate instead of raw powder. Units of C<sub>1</sub> and C<sub>2</sub> must match; so must V<sub>1</sub> and V<sub>2</sub>.
 
 ```typst
 #set text(size: 14pt)
