@@ -20,6 +20,7 @@ ScPD is a long-standing pattern of detachment from relationships and limited emo
 
 ```nomnoml
 [<class id=A>What Clinicians Look For:]
+
 [A] -> [<frame id=B>Seven Features | 
 Little desire for, or enjoyment of, close relationships, including family | 
 A strong preference for solitary activities |
@@ -28,9 +29,17 @@ Pleasure in few, if any, activities|
 No close friends or confidants, except possibly first-degree relatives|
 Apparent indifference to praise or criticism|
 Emotional coldness, detachment, or flat affect]
-[B] -> [<abstract id=C>Four or More?]
-[B] -> [<abstract id=D>Begins By Early Adulthood?]
-[B] -> [<abstract id= E>Causes Distress or Impairment?]
+
+[B] -> [<abstract id=C>Four or
+More?]
+
+[B] -> [<abstract id=D>Begins By
+Early Adulthood?]
+
+[B] -> [<abstract id=E>Causes Distress
+or Impairment?]
+
+[B] -> [<abstract id=F>]
 ```
 
 
