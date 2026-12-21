@@ -9,8 +9,8 @@
 
 $ "%w/v" = (W / V) times 100 $
 
-- $W$ = grams of drug (input or solve)
-- $V$ = final volume in mL (input)
+- $W$: grams of drug (input or solve)
+- $V$: final volume in mL (input)
 - $"%w/v"$: strength (usually the input, since the prescription specifies it)
 ```
 
@@ -28,3 +28,7 @@ $ W = ("%w/v" times V) / 100 $
 - $W$: grams to weigh (solve for)
 - $"%w/v"$, $V$: from the prescription (input)
 ```
+
+---
+
+## III. 
