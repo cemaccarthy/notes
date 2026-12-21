@@ -1,1 +1,3 @@
-# [Coffee Gear Purchasing Guide
+# [!espresso] Coffee Gear Purchasing Guide
+
+**bold**
