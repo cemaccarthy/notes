@@ -39,7 +39,6 @@ Early Adulthood?]
 [B] -> [<abstract id=E>Causes Distress
 or Impairment?]
 
-[B] -> [<abstract id=F>]
 ```
 
 
