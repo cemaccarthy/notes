@@ -91,8 +91,12 @@ $ D = C times v $
 
 $ C = D_"total" / (v times n) $
 
-- $D_"total"$: total dose per administration _(input)
-• $v$: volume per actuation (input)
-• n — number of sprays per dose, e.g. 1 per nostril = 2 (input)
-• C — concentration to compound (solve for)
+- $D_"total"$: total dose per administration _(input)_
+- $v$: volume per actuation _(input)_
+- $n$: number of sprays per dose, e.g. 1 per nostril = 2 _(input)_
+- $C$: concentration to compound _(solve for)_
 ```
+
+---
+
+### VII. 
