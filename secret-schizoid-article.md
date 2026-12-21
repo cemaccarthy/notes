@@ -70,7 +70,7 @@ Klein believed this hidden form was as common as the classic one. That was a cli
 | **Inner experience** | Detached | Detached |
 
 ```nomnoml
-
+[<class id=A>]
 ```
 
 One example in this literature is a man who enjoys public speaking but dreads the break, when audience members try to connect with him personally [3]. The role is comfortable; the closeness is not.
