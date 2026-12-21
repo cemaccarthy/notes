@@ -73,6 +73,10 @@ Two people can meet the criteria and look very different. The diagnosis describe
 >
 > **Check:** OCD should sit near OCPD with no visible line between them. That gap is the point.
 
+```nomnoml
+[<abstract id=A>Personality Disorders]
+```
+
 ---
 
 ## The diagnostic criteria
