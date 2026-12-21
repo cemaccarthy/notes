@@ -128,6 +128,14 @@ The DSM-5 also contains an alternative model, intended for further study. It mak
 >
 > **Trap:** Link the packages, not the criteria inside them. If you name a nested node from outside its package, nomnoml draws a new duplicate instead of reaching in.
 
+```nomnoml
+[<frame>Enduring Patter|
+[<class id=A>Task|]
+[<class id=B>Rules]
+[<class id=C>Holding On]
+]
+```
+
 ---
 
 ## OCPD, OCD, and high standards
