@@ -106,12 +106,17 @@ $ C = D_"total" / (v times n) $
 ```typst
 #set text(size: 14pt)
 
-$ Doses = (V_"fill" − V_"residual") / v \
-Days = Doses / (n × f) $
+$ "Doses" = (V_"fill" − V_"residual") / v \
+"Days" = "Doses" / (n × f) $
 
 - $V_"fill"$: volume actually filled into the bottle _(input)_
 - $V_"residual"$: unusable dead volume plus priming sprays _(input, from pump data; often 0.5–1 mL)_
-• v: volume per actuation _(input)_
-• n: sprays per dose, f — doses per day _(input)_
+- $v$: volume per actuation _(input)_
+- $n$: sprays per dose _(input)_
+- $f$: doses per day _(input)_
 - $"Doses"$, $"Days"$: _solve for_
 ```
+
+---
+
+### VIII. 
