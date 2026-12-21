@@ -49,3 +49,9 @@ $ C_1V_1 = C_2V_2 $
 ---
 
 ### IV. Alligation Alternate
+
+> Mixing two different strengths to hit a target in between — e.g. combining a concentrate with a diluent vehicle.
+
+```typst
+#set text(size: 14pt)
+```
