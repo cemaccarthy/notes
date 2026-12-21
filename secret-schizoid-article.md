@@ -43,6 +43,7 @@ or Impairment?]
 [D] -> [F]
 [E] -> [F]
 
+
 [<class>Traits or Another Explanation]
 ```
 
