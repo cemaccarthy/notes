@@ -215,6 +215,8 @@ There is no blood test, scan, or online quiz that diagnoses ScPD. A psychiatrist
 4. **Consider other explanations,** including mood disorders, autism, trauma, substance use, and medical causes.
 5. **Possibly use structured interviews or questionnaires,** and speak with someone who knows the person well, if they consent.
 
+``
+
 Because a hidden pattern is easy to miss, it helps to say it directly: *"I come across as sociable, but I feel detached from almost everyone."* Concrete examples are more useful than labels.
 
 ## The limits of the label
