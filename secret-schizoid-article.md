@@ -30,16 +30,20 @@ No close friends or confidants, except possibly first-degree relatives|
 Apparent indifference to praise or criticism|
 Emotional coldness, detachment, or flat affect]
 
-[B] -> [<abstract id=C>Four or
+[B] - [<abstract id=C>Four or
 More?]
 
-[B] -> [<abstract id=D>Begins By
+[B] - [<abstract id=D>Begins By
 Early Adulthood?]
 
-[B] -> [<abstract id=E>Causes Distress
+[B] - [<abstract id=E>Causes Distress
 or Impairment?]
 
-[C] -> [<class id=F>]
+[C] -> [<class id=F>Yes]
+[D] -> [F]
+[E] -> [F]
+
+[C] -> [<class id=G>]
 ```
 
 
