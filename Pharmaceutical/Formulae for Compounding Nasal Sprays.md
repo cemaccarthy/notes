@@ -77,6 +77,9 @@ $ D = C times v $
 
 - $D$: drug delivered per spray, in mcg or mg _(solve for, or input if the prescription specifies "X mcg per spray")_
 - $C$: concentration in mg/mL _(input or solve)_
-- $v$: 
+- $v$: metered spray volume in mL, typically 0.05–0.14 mL depending on the pump _(input, from the pump spec)_
 ```
 
+---
+
+### VI. 
