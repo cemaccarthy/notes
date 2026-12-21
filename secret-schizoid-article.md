@@ -176,7 +176,8 @@ Better questions than "who has more friends?":
 
 ```nomnoml
 [<frame id=A>Many Friends|
-[Feels close to several]
+[<abstract>Feels Close to Several]
+[<abstract>]
 ]
 
 [<frame id=B>No Friends]
