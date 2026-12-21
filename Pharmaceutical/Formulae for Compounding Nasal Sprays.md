@@ -101,4 +101,8 @@ $ C = D_"total" / (v times n) $
 
 ### VII. Doses per Container / Days Supply
 
-> 
+> Determines fill volume and labelled number of sprays, and verifies the bottle actually covers the prescribed course.
+
+```typst
+
+```
