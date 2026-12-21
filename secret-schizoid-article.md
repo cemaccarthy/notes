@@ -176,14 +176,16 @@ Better questions than "who has more friends?":
 
 ```nomnoml
 [<frame id=A>Many Friends|
-[<abstract>Feels Close to Several]
-[<abstract>Confides in None]
+[<abstract id=B>Feels Close to Several]
+[<abstract id=C>Confides in None]
 ]
 
-[<frame id=B>No Friends|
-[<abstract>Wants Them]
-[<abstract>Doesn't Want Them]
+[<frame id=D>No Friends|
+[<abstract id=E>Wants Them]
+[<abstract id=F>Doesn't Want Them]
 ]
+
+[C] -> [<class id=G>]
 ```
 
 It helps to ask these out of curiosity rather than to settle who is "really" schizoid.
