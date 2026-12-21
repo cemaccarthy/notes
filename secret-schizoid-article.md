@@ -116,7 +116,9 @@ People arrive there by very different routes:
 ```nomnoml
 [<class id=A>No Friends]
 [A] -> [<state id=B>Disinterested]
-[A] -> [<state id=C>Disinterested]
+[A] -> [<state id=C>Fear]
+[A] -> [<state id=D>Disinterested]
+[A] -> [<state id=E>Disinterested]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
