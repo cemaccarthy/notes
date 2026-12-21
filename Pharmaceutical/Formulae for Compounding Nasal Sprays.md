@@ -121,4 +121,8 @@ $ "Doses" = (V_"fill" − V_"residual") / v \
 
 ### VIII. Overage / Loss Factor
 
-> 
+> Compensates for drug lost during filtration or left in equipment, so the final product still assays at label strength.
+
+```typst
+
+```
