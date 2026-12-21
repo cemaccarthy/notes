@@ -188,7 +188,6 @@ Better questions than "who has more friends?":
 [E] -> [<class id=G>Less Typical of SzPD]
 [F] -> [<class id=H>Possible Detachment]
 ]
-
 ```
 
 It helps to ask these out of curiosity rather than to settle who is "really" schizoid.
