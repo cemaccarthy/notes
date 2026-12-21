@@ -142,5 +142,11 @@ $ W_"actual" = W_"theoretical" / (1 − L) $
 ```typst
 #set text(size: 14pt)
 
+$ W_"NaCl" = (0.009 times V) − (E × W_"drug") $
 
+- $0.009$: grams NaCl per mL for a 0.9% isotonic solution _(constant)_
+- $V$: final volume in mL (input)
+• $E$ — sodium chloride equivalent of the drug (input, from tables)
+• $W_drug$ — grams of drug and any other solute (input)
+• $W_:"NaCl$ — grams of NaCl to add (solve for)
 ```
