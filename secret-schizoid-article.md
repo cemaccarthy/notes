@@ -126,7 +126,12 @@ People arrive there by very different routes:
 or Solitary
 Temperment]
 
-[C] -- [<abstract>]
+[C] -- [<abstract>Social Anxiety
+or Avoidant
+Personality
+Disorder]
+
+[D] -- [<abstract>]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
