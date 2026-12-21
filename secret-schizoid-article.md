@@ -69,6 +69,10 @@ Klein believed this hidden form was as common as the classic one. That was a cli
 | **What others notice** | "They keep to themselves" | "I've known them for years and don't really know them" |
 | **Inner experience** | Detached | Detached |
 
+```nomnoml
+
+```
+
 One example in this literature is a man who enjoys public speaking but dreads the break, when audience members try to connect with him personally [3]. The role is comfortable; the closeness is not.
 
 ## Can someone with ScPD have a partner?
