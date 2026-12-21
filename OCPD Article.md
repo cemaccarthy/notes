@@ -85,8 +85,8 @@ anxious or fearful]
 [B] -> [<abstract id=D>Dependent]
 [B] -> [<abstract id=E>OCPD
 [<table>Atributes|
-standards very high|
-flexibity low|
+standards very high||
+flexibity low||
 control essential]
 ]
 ```
