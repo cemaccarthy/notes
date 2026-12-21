@@ -148,5 +148,5 @@ $ W_"NaCl" = (0.009 times V) − (E × W_"drug") $
 - $V$: final volume in mL (input)
 • $E$ — sodium chloride equivalent of the drug (input, from tables)
 • $W_drug$ — grams of drug and any other solute (input)
-• $W_:"NaCl$ — grams of NaCl to add (solve for)
+• $W_"NaCl$ — grams of NaCl to add (solve for)
 ```
