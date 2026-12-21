@@ -120,7 +120,8 @@ People arrive there by very different routes:
 [A] -> [<state id=D>Disinterested]
 [A] -> [<state id=E>Difficulty]
 [A] -> [<state id=F>Low Mood]
-[A] -> [<state id=G>Seld]
+[A] -> [<state id=G>Self-Protection]
+[A] -> [<state id=H>Disinterested]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
