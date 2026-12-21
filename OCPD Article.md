@@ -93,6 +93,9 @@ perfect||
 organize||
 withhold trust]
 ]
+
+[E] <:-- [<actor id=F>]
+[E] <:-- [<actor id=G>]
 ```
 
 ---
