@@ -46,10 +46,11 @@ or Impairment?]
 [F] -> [<state id=G>Yes]
 [F] -> [<state id=H>No]
 
+[G] -> [<class>Assessment May 
+Support SzPD]
+
 [H] -> [<class>Traits or 
 Another Explanation]
-
-[G] -> [<class>]
 ```
 
 
