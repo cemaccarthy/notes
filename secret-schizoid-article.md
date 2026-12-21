@@ -20,7 +20,7 @@ ScPD is a long-standing pattern of detachment from relationships and limited emo
 
 ```nomnoml
 [<class id=A>What Clinicians Look For:]
-[A] -> 
+[A] -> [<frame>7 or More Features]
 ```
 
 
