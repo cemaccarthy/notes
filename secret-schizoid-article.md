@@ -117,11 +117,12 @@ People arrive there by very different routes:
 [<class id=A>No Friends]
 [A] -> [<state id=B>Disinterested]
 [A] -> [<state id=C>Fear]
-[A] -> [<state id=D>Disinterested]
-[A] -> [<state id=E>Difficulty]
-[A] -> [<state id=F>Low Mood]
-[A] -> [<state id=G>Self-Protection]
-[A] -> [<state id=H>Circumstance]
+[A] -> [<state id=D>Difficulty]
+[A] -> [<state id=E>Low Mood]
+[A] -> [<state id=F>Self-Protection]
+[A] -> [<state id=G>Circumstance]
+
+[B]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
