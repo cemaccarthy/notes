@@ -40,10 +40,10 @@ $ W = ("%w/v" times V) / 100 $
 
 $ C_1V_1 = C_2V_2 $
 
-- $C_1$: concentration of stock solution (input)
-- $V_1$: volume of stock needed (solve for)
-- $C_2$: desired final concentration (input)
-- $V_2$: desired final volume (input)
+- $C_1$: concentration of stock solution _(input)_
+- $V_1$: volume of stock needed _(solve for)_
+- $C_2$: desired final concentration _(input)_
+- $V_2$: desired final volume _(input)_
 ```
 
 ---
@@ -58,5 +58,8 @@ $ C_1V_1 = C_2V_2 $
 $ "Parts"_"high" &= abs(C_"low" - C_"desired") \
   "Parts"_"low"  &= abs(C_"high" - C_"desired") $
 
-- 
+- $C_"high"$, $C_"low"$: strengths of the two stocks _(input)_
+- $C_"desired"$: target strength, must lie between them _(input)_
+- $V_"final"$: batch size _(input)_
+- $V_"component"$ volume of each stock _(solve for)_
 ```
