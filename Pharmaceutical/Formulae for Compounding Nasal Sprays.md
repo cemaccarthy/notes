@@ -6,8 +6,8 @@
 
 ```typst
 #set text(size: 14pt)
-$%pw/v = (W / V) × 100$
 
+$%pw/v = (W / V) × 100$
 
 - $W$ = grams of drug (input or solve)
 - $V$ = final volume in mL (input)
