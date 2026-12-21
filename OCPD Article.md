@@ -141,7 +141,7 @@ rigidity and stubborness]
 difficulty discarding|
 reluctance to delegate|
 miserliness]
-[A] ->
+[A][<sync id=D>]
 ]
 ```
 
