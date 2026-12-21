@@ -6,5 +6,6 @@
 
 ```typst
 #set text(size: 14pt)
-$
+$%pw/v = (W / V) × 100$
 ```
+
