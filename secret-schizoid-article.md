@@ -131,7 +131,8 @@ or Avoidant
 Personality
 Disorder]
 
-[D] -- [<abstract>]
+[D] -- [<abstract>Austism,
+among]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
