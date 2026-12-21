@@ -132,3 +132,7 @@ $ W_"actual" = W_"theoretical" / (1 − L) $
 - $"L"$: fractional loss from filtration, container retention, adsorption _(input, estimated or measured; e.g. 0.05 for 5%)_
 - $"W_actual"$: mass to actually weigh _(solve for)_
 ```
+
+---
+
+### IX. 
