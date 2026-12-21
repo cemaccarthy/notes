@@ -140,7 +140,8 @@ Causes]
 [F] -- [<abstract>Trauma or
 Deep Mistrust]
 
-[G] -- [<abstract>Ordinary]
+[G] -- [<abstract>Ordinary Life
+Changes]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
