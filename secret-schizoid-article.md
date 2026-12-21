@@ -181,7 +181,8 @@ Better questions than "who has more friends?":
 ]
 
 [<frame id=B>No Friends|
-[<abstract>]
+[<abstract>Wants Them]
+[<abstract>Doesn't Want Them]
 ]
 ```
 
