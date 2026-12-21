@@ -218,7 +218,7 @@ There is no blood test, scan, or online quiz that diagnoses ScPD. A psychiatrist
 ```nomnoml
 [Life History
 ] - [Inner Experience
-] - [<>]
+] - [<reference>]
 ```
 
 Because a hidden pattern is easy to miss, it helps to say it directly: *"I come across as sociable, but I feel detached from almost everyone."* Concrete examples are more useful than labels.
