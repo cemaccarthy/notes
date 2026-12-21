@@ -84,4 +84,10 @@ $ D = C times v $
 
 ### VI. Required Concentration for a Multi-Spray Dose
 
-> 
+> Adjusts concentration when the regimen calls for more than one spray per dose, so you don't accidentally double-dose.
+
+```typst
+#set text(size: 14pt)
+
+$ 
+```
