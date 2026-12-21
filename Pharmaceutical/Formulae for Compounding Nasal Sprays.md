@@ -73,5 +73,7 @@ $ "Parts"_"high" &= abs(C_"low" - C_"desired") \
 ```typst
 #set text(size: 14pt)
 
+$ D = C times v $
 
+- $D$: 
 ```
