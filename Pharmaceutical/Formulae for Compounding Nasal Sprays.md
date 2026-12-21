@@ -7,5 +7,9 @@
 ```typst
 #set text(size: 14pt)
 $%pw/v = (W / V) × 100$
+
+- W — grams of drug (input or solve)
+- V — final volume in mL (input)
+- %w/v — strength (usually the input, since the prescription specifies it)
 ```
 
