@@ -31,4 +31,10 @@ $ W = ("%w/v" times V) / 100 $
 
 ---
 
-## III. 
+## III. Dilution Equation
+
+```typst
+#set text(size: 14pt)
+
+$ 
+```
