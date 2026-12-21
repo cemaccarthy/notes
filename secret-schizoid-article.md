@@ -178,13 +178,14 @@ Better questions than "who has more friends?":
 [<frame id=A>Many Friends|
 [<abstract id=B>Feels Close to Several]
 [<abstract id=C>Confides in None]
-[B] -> [<class id=G>]
+[B] -> [<class id=G>Less Typical of SzPD]
 [C] -> [<class id=H>Possible Detachment]
 ]
 
 [<frame id=D>No Friends|
 [<abstract id=E>Wants Them]
 [<abstract id=F>Doesn't Want Them]
+[E] -> [<class id=G>Less Typical of SzPD]
 [F] -> [<class id=H>Possible Detachment]
 ]
 
