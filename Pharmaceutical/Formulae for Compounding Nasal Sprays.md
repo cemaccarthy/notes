@@ -124,5 +124,9 @@ $ "Doses" = (V_"fill" − V_"residual") / v \
 > Compensates for drug lost during filtration or left in equipment, so the final product still assays at label strength.
 
 ```typst
+#set text(size: 14pt)
+
+$ W_"actual" = W_"theoretical" / (1 − L) $
+
 
 ```
