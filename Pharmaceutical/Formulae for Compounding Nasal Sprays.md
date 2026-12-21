@@ -75,5 +75,6 @@ $ "Parts"_"high" &= abs(C_"low" - C_"desired") \
 
 $ D = C times v $
 
-- $D$: 
+- $D$: drug delivered per spray, in mcg or mg (solve for, or input if the prescription specifies "X mcg per spray")
+- $C$: 
 ```
