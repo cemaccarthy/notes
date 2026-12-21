@@ -54,4 +54,9 @@ $ C_1V_1 = C_2V_2 $
 
 ```typst
 #set text(size: 14pt)
+
+$ "Parts"_"high" &= abs(C_"low" - C_"desired") \
+  "Parts"_"low"  &= abs(C_"high" - C_"desired") $
+
+- 
 ```

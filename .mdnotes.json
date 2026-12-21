@@ -318,7 +318,7 @@
   ],
   "Pharmaceutical/Formulae for Compounding Nasal Sprays.md": [
    1797849609,
-   1797850894
+   1797850940
   ],
   "Pharmaceutical/Formulae for Nasal Spray Compound.md": [
    1797749195,
@@ -441,7 +441,8 @@
   "Pharmaceutical/Formulae for Compounding Nasal Sprays.md": {
    "0": 70,
    "1": 70,
-   "2": 70
+   "2": 70,
+   "3": 70
   },
   "Testing Note.md": {
    "0": 30
