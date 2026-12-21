@@ -56,23 +56,6 @@ The causes aren't well understood. Twin studies suggest a genetic contribution, 
 
 Two people can meet the criteria and look very different. The diagnosis describes a shared pattern, not a single type of person.
 
-> ### 🛠 Diagram 1: OCPD as a class
->
-> **Why nomnoml:** The language was made for UML class diagrams, and classification *is* a class hierarchy. Inheritance arrows say "is a kind of," while instances show that a person is not their diagnosis.
->
-> **Build it**
->
-> 1. Create "Personality Disorder" with the `abstract` type, because nobody is diagnosed with the general category alone. In a second compartment, list three properties: enduring, pervasive, onset by early adulthood.
-> 2. Create "Cluster C," also `abstract`, with "anxious or fearful" in its second compartment.
-> 3. Connect them with the **generalization** arrow `<:-`, parent on the left and child on the right. The arrowhead points at the parent.
-> 4. Attach three children to Cluster C the same way: Avoidant, Dependent, and OCPD. Give OCPD your `core` style.
-> 5. Give OCPD **three compartments**. The first is its name. The second holds *attributes*, or what it is like: standards very high, flexibility low, control essential. The third holds *operations*, or what it does: perfect, organize, withhold trust. Put empty parentheses after each operation so it reads as a UML method.
-> 6. Add two people using the `instance` type, which underlines their names. Connect them to OCPD with the dashed **implementation** arrow `<:--`.
-> 7. Add OCD with the `reference` type. Link it to OCPD with the **hidden** link `-/-`, which affects the layout but draws nothing.
-> 8. Attach a `note` to OCD using the `--` link: "Similar name, different disorder."
->
-> **Check:** OCD should sit near OCPD with no visible line between them. That gap is the point.
-
 ```nomnoml
 [<abstract id=A>Personality Disorders|
 enduring|
@@ -93,9 +76,6 @@ perfect||
 organize||
 withhold trust]
 ]
-
-[E] <:-- [<actor id=F>]
-[E] <:-- [<actor id=G>]
 ```
 
 ---
