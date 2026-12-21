@@ -175,9 +175,11 @@ Better questions than "who has more friends?":
 - After being social, are you pleasantly tired or relieved to stop pretending?
 
 ```nomnoml
-[<frame id=A>Many Friends]
-
+[<frame id=A>Many Friends|
 []
+]
+
+[<frame id=B>No Friends]
 ```
 
 It helps to ask these out of curiosity rather than to settle who is "really" schizoid.
