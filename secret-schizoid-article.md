@@ -155,7 +155,7 @@ These can overlap. Someone may also say "I don't want friends" because wanting t
 
 Distance from family counts toward the picture only when it reflects a general lack of desire for closeness. Avoiding relatives who were cruel, controlling, or neglectful is a reasonable response to them. The question is whether the person is detached from *these* people or from people in general.
 
-## "But my partner has schizoid traits and has far more friends than me"
+## "But someone else I know has schizoid traits and has far more friends than me"
 
 This can be perfectly consistent. Four points help explain it.
 
