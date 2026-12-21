@@ -76,7 +76,7 @@ Visibily Withdrawn]
 [<frame id=B>Secret |
 Sociable On the Surface]
 
-[A] -> []
+[A] -> [<state id=C>Detached ]
 ```
 
 One example in this literature is a man who enjoys public speaking but dreads the break, when audience members try to connect with him personally [3]. The role is comfortable; the closeness is not.
