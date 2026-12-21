@@ -48,6 +48,8 @@ or Impairment?]
 
 [H] -> [<class>Traits or 
 Another Explanation]
+
+[G] -> [<class>]
 ```
 
 
