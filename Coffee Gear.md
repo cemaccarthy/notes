@@ -3,4 +3,5 @@
 ## Equipment
 1. **Espresso Machine:**
   -<circle> ==<blue>ECM Classika III PID==
-  -<circle> ~Price~: 
+  -<circle> ~Price~: $2,499.00 CAD
+  -<circle> 
