@@ -5,6 +5,14 @@
 >  Converts between a prescribed strength and the actual mass you weigh out. The backbone of almost every other step.
 
 ```typst
-#
+#set text(size: 14pt)
+
+$ "%w/v" = (W / V) times 100 $
+
+- $W$ = grams of drug (input or solve)
+- $V$ = final volume in mL (input)
+- #[%w/v] = strength (usually the input, since the prescription specifies it)
 ```
+
+---
 
