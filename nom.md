@@ -1,3 +1,3 @@
 ```nomnoml
-[<start>] -> [<end>]
+[<start>] -> [book] -> [<end>]
 ```
