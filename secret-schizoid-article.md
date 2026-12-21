@@ -115,6 +115,7 @@ People arrive there by very different routes:
 
 ```nomnoml
 [<class id=A>No Friends]
+[A] -
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
