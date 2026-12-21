@@ -18,4 +18,10 @@ $ "%w/v" = (W / V) times 100 $
 
 ## II. Mass from Strength
 
-> 
+> Direct rearrangement of the formula for percent strength; tells you how much active ingredient (API) goes into the batch.
+
+```typst
+#set text(size: 14pt)
+
+$ 
+```
