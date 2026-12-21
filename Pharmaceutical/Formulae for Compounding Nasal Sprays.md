@@ -25,5 +25,6 @@ $ "%w/v" = (W / V) times 100 $
 
 $ W = ("%w/v" times V) / 100 $
 
+- $W$ = grams to weigh (solve for)
 - $
 ```
