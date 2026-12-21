@@ -174,6 +174,10 @@ Better questions than "who has more friends?":
 - Would you miss them, or miss having something to do?
 - After being social, are you pleasantly tired or relieved to stop pretending?
 
+```nomnoml
+[<frame id=A>]
+```
+
 It helps to ask these out of curiosity rather than to settle who is "really" schizoid.
 
 ## Conditions that can look similar
