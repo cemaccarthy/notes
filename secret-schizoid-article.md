@@ -114,7 +114,7 @@ People arrive there by very different routes:
 | **Circumstance** | "I moved, work took over, we drifted" | Ordinary life |
 
 ```nomnoml
-
+[<class id=A>No Friends]
 ```
 
 These can overlap. Someone may also say "I don't want friends" because wanting them has hurt. Helpful questions include:
