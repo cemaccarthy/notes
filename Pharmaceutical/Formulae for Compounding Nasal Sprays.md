@@ -160,5 +160,5 @@ $ W_"NaCl" = (0.009 times V) − (E × W_"drug") $
 ```typst
 #set text(size: 14pt)
 
-
+E = 17 × (L_iso / M)
 ```
