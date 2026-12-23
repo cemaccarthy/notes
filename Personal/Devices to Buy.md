@@ -4,7 +4,8 @@
 2. iPad Mini
 3. iPhone Air 2
 4. Apple Watch
-5. Monitor
-6. Keyboard
-7. Mouse
-8. Magic Trackpad
+5. Mac Mini
+6. Monitor
+7. Keyboard
+8. Mouse
+9. Magic Trackpad
