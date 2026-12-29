@@ -14,3 +14,4 @@ The app should feature a light and dark mode. The app should be set up with it a
 
 ### The Core Loop
 
+The app will use the structure of the
