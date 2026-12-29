@@ -155,3 +155,6 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 -<dash> Efficiency/time, if relevant
 -<dash> A mood-disorder training tool, for example, uses structured assessment forms, DSM-5-TR criteria application, automated rubric grading, and detailed supervisor-style feedback. Give learners a dashboard by disorder, criterion, and error pattern; give instructors a dashboard for curriculum gaps.
 
+---
+
+## How to build the Engine Precicely 
