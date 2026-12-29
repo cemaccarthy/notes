@@ -33,4 +33,11 @@ The app will use the structure of the following loop to present each patient:
 5. **Confidence Rating**
   -<dash> Have learners rate confidence before the answer is revealed, then show calibration: “correct but overconfident” or “uncertain and appropriately cautious.”
 
-### 
+### 2. Make the DSM-5-TR content genuinely criteria-level
+
+Many diagnosis games stop at the label. Do not let learners stop there. Criterion-level checklist. Include criterion A, criterion B, duration, onset, impairment/distress, and exclusion criteria. Score the learner on criteria accuracy, not just final diagnosis.
+Specifiers and severity. Require the learner to select relevant specifiers and severity. DSM-5-TR explicitly uses specifiers to define more homogeneous subgroups and convey clinically relevant information, such as “major depressive disorder, with mixed features”. For depression, severity depends on degree of pain/disability and duration, and psychosis/catatonia indicate severe depression.
+Course and status. Include first episode vs recurrent, current episode, in partial remission/full remission, and current severity where applicable.
+Comorbidity and multiple diagnoses. Do not design every case as “one patient, one diagnosis.” Include cases where two disorders are present, or where one is primary and another is substance-induced/secondary.
+Culture and context. Include cultural identity, cultural concepts of distress, family/community context, and the clinician–patient relationship. DSM-5-TR differential diagnosis explicitly includes ruling out malingering/factitious disorder, substance etiology, and medical conditions, and it expects cultural formulation—not just symptom counting.
+DSM-5-TR version control. Track criteria/specifier updates. DSM-5-TR has had text and criteria updates, so build a content-review date and change log rather than treating the criteria as timeless.
