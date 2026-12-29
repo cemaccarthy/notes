@@ -15,3 +15,7 @@ The app should feature a light and dark mode. The app should be set up with it a
 ### The Core Loop
 
 The app will use the structure of the following loop to present each patient: 
+
+> case reveal → learner questions → evidence log → broad differential → criteria mapping → diagnosis + justification → debrief
+
+1. 
