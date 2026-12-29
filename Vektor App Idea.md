@@ -24,4 +24,7 @@ The app will use the structure of the following loop to present each patient:
 2. **Evidence-to-Criteria Linking**
   -<dash> When a learner marks a DSM-5-TR criterion as met, require them to attach the specific vignette evidence that supports it. This prevents pure pattern recognition and makes the reasoning inspectable.
 
-3. 
+3. **“Met / Not Met / Insufficient Information”**
+  -<dash> Do not force a binary checklist. Some cases should require the learner to say “I need more information” or “I cannot yet rule this out.”
+
+4. 
