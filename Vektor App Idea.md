@@ -12,5 +12,5 @@ The app should be designed in a Bauhaus style aesthetic all throughout the app. 
 
 The app should feature a light and dark mode. The app should be set up with it automatically changing the theme based on the device settings, but this should be able to be changed within the settings. 
 
-###
+### The Core Loop
 
