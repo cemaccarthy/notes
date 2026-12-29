@@ -85,12 +85,20 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 **A simple “correct/incorrect” is not enough.**
 
-Immediate case debrief. Show which criteria were missed, which questions were not asked, which differentials were never considered, and which red flags were ignored. DxR-style feedback compares the learner’s workup with expert reasoning, including missed findings, inappropriate tests, and premature closure.
-Process feedback over label feedback. Feedback that only gives the correct diagnosis tends to help with similar cases but not necessarily far transfer; elaborated feedback about the reasoning process is more likely to support transfer.
-Expert-reasoning comparison. Show a model differential, model criteria mapping, and “how an expert would distinguish X from Y.”
-Error-pattern debrief. Name the reasoning pattern without turning the game into a bias lecture: anchoring, premature closure, confirmation bias, diagnostic momentum. Then show the exact point in the case where the learner locked in too early.
-Self-explanation prompts. Before revealing the answer, ask: “Why is your leading diagnosis more likely than the main alternative?” and “What evidence would you need to rule out the alternative?”
+-<circle> **Immediate Case Debrief**
+  -<circle> Show which criteria were missed, which questions were not asked, which differentials were never considered, and which red flags were ignored. DxR-style feedback compares the learner’s workup with expert reasoning, including missed findings, inappropriate tests, and premature closure.
+
+-<circle> **Process Deedback Over Label Feedback** 
+  -<circle> Feedback that only gives the correct diagnosis tends to help with similar cases but not necessarily far transfer; elaborated feedback about the reasoning process is more likely to support transfer.
+
+-<circle> **Expert-Reasoning Comparison** 
+  -<circle> Show a model differential, model criteria mapping, and “how an expert would distinguish X from Y.”
+-<circle> Error-Pattern Debrief
+  -<circle> Name the reasoning pattern without turning the game into a bias lecture: anchoring, premature closure, confirmation bias, diagnostic momentum. Then show the exact point in the case where the learner locked in too early.
+
+-Self-explanation prompts. Before revealing the answer, ask: “Why is your leading diagnosis more likely than the main alternative?” and “What evidence would you need to rule out the alternative?”
 Confidence calibration. Track whether learners are right-and-certain, right-and-uncertain, wrong-and-certain, or wrong-and-uncertain.
+
 5. Use learning-science mechanics deliberately
 
 Interleave diagnoses. Do not let learners complete all mood-disorder cases and then all anxiety-disorder cases. Mixing examples from different diagnostic categories helps learners compare and contrast distinguishing features.
