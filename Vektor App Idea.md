@@ -103,14 +103,24 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 -<circle> **Confidence Calibration**
   -<disc> Track whether learners are right-and-certain, right-and-uncertain, wrong-and-certain, or wrong-and-uncertain.
 
-5. Use learning-science mechanics deliberately
+### 5. Use learning-science mechanics deliberately
 
-Interleave diagnoses. Do not let learners complete all mood-disorder cases and then all anxiety-disorder cases. Mixing examples from different diagnostic categories helps learners compare and contrast distinguishing features.
-Spaced retrieval. Bring back missed criteria, missed differentials, and near-miss comparisons days or weeks later. Distributed practice improves long-term retention.
-Mastery-based progression. Unlock harder cases or fewer cues only after the learner demonstrates criterion-level accuracy. Adaptive tutoring mapped to competency is already used in simulation platforms.
-Caution with leaderboards. A dermatology gamification trial found that leaderboards substantially increased training volume but did not improve diagnostic skill, possibly because learners focused on leaderboard placement rather than internalizing content. If you use leaderboards, rank mastery/accuracy/calibration rather than speed alone, or make them optional.
-Gamification overall is promising but uneven. A meta-analysis found improved clinical reasoning with gamified learning but substantial heterogeneity and low certainty of evidence, so the game should be designed around feedback and retrieval practice, not points alone.
-6. Make cases realistic, varied, and resistant to memorization
+-<circle> **Interleave Diagnoses**
+  -<circle> Do not let learners complete all mood-disorder cases and then all anxiety-disorder cases. Mixing examples from different diagnostic categories helps learners compare and contrast distinguishing features.
+
+-<circle> **Spaced Retrieval**
+  -<circle> Bring back missed criteria, missed differentials, and near-miss comparisons days or weeks later. 
+
+-<circle> **Distributed Practice Improves Long-Term Retention**
+  -<circle> Mastery-based progression. Unlock harder cases or fewer cues only after the learner demonstrates criterion-level accuracy. Adaptive tutoring mapped to competency is already used in simulation platforms.
+
+-<circle> Caution with Leaderboards
+  -<circle> A dermatology gamification trial found that leaderboards substantially increased training volume but did not improve diagnostic skill, possibly because learners focused on leaderboard placement rather than internalizing content. If you use leaderboards, rank mastery/accuracy/calibration rather than speed alone, or make them optional.
+
+-<circle> **Gamification Overall Is Promising but Uneven**
+  -<circle> A meta-analysis found improved clinical reasoning with gamified learning but substantial heterogeneity and low certainty of evidence, so the game should be designed around feedback and retrieval practice, not points alone.
+
+### 6. Make cases realistic, varied, and resistant to memorization
 
 Use lay language and avoid diagnostic cue words. Real patients rarely say “I have anhedonia”; they say “I don’t enjoy anything anymore.” Vignettes that use lay language can help learners translate salient features rather than cue-match.
 Include non-discriminating details. Age, occupation, family structure, and setting should vary without always being diagnostically relevant. This prevents learners from learning “young woman + mood = borderline” type shortcuts.
