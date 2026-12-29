@@ -57,7 +57,7 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 ### 3. Build an Explicit Differential-Diagnosis Engine
 
-This is probably the highest-yield feature for a DSM-5-TR game.
+**This is probably the highest-yield feature for a DSM-5-TR game.**
 
 -<cirle> **Six-Step Rule-Out Structure**
   -<disc> Teach and score the DSM-5-TR differential process: rule out malingering/factitious disorder, rule out a substance etiology, rule out an etiological medical condition, then determine the specific primary disorder(s) and differentiate cultural significance/concepts of distress.
@@ -77,10 +77,13 @@ This is probably the highest-yield feature for a DSM-5-TR game.
 
 -<circle> **“What Would Change Your Mind?”**
   -<disc> After the answer, show the discriminating feature that would have moved the learner toward the correct diagnosis or away from the chosen one.
-Medical and substance mimics. Include cases where a medical condition, medication, or substance is the better explanation. This is central to DSM-5-TR differential diagnosis and prevents “psychiatric overshadowing.”
-4. Make feedback process-focused, not just corrective
 
-A simple “correct/incorrect” is not enough.
+-<circle> **Medical and Substance Mimics**
+  -<disc> Include cases where a medical condition, medication, or substance is the better explanation. This is central to DSM-5-TR differential diagnosis and prevents “psychiatric overshadowing.”
+
+### 4. Make feedback process-focused, not just corrective
+
+**A simple “correct/incorrect” is not enough.**
 
 Immediate case debrief. Show which criteria were missed, which questions were not asked, which differentials were never considered, and which red flags were ignored. DxR-style feedback compares the learner’s workup with expert reasoning, including missed findings, inappropriate tests, and premature closure.
 Process feedback over label feedback. Feedback that only gives the correct diagnosis tends to help with similar cases but not necessarily far transfer; elaborated feedback about the reasoning process is more likely to support transfer.
