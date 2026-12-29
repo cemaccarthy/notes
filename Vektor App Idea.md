@@ -122,23 +122,25 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 ### 6. Make cases realistic, varied, and resistant to memorization
 
--<circle> Use Lay Language and Avoid Diagnostic Cue Words
-  -<circle> Real patients rarely say “I have anhedonia”; they say “I don’t enjoy anything anymore.” Vignettes that use lay language can help learners translate salient features rather than cue-match.
+-<circle> **Use Lay Language and Avoid Diagnostic Cue Words**
+  -<disc> Real patients rarely say “I have anhedonia”; they say “I don’t enjoy anything anymore.” Vignettes that use lay language can help learners translate salient features rather than cue-match.
 
 -<circle> **Include Non-Discriminating Details**
-  -<circle> Age, occupation, family structure, and setting should vary without always being diagnostically relevant. This prevents learners from learning “young woman + mood = borderline” type shortcuts.
+  -<disc> Age, occupation, family structure, and setting should vary without always being diagnostically relevant. This prevents learners from learning “young woman + mood = borderline” type shortcuts.
 
--<circle> Generate Many Cases from Templates Vary demographics, severity, context, comorbidity, and presenting complaint. A card-based resource generated thousands of unique vignettes by varying discriminating and non-discriminating variables.
-Include rare but must-know presentations. Common disorders should not crowd out must-not-miss diagnoses, such as delirium, catatonia, substance intoxication/withdrawal, suicidality, and psychosis.
-Risk and safety. Include suicide risk, self-harm, violence risk, withdrawal, and medical red flags. A DSM-5-TR game should train learners to ask about harm to self or others and about previous attempts.
-Diagnostic uncertainty. Some cases should remain “provisional” or “needs more information.” That is more realistic than forcing a definitive label.
-7. If you use AI patients, separate “acting” from “truth”
+-<circle> **Generate Many Cases from Templates**
+  -<disc> Vary demographics, severity, context, comorbidity, and presenting complaint. A card-based resource generated thousands of unique vignettes by varying discriminating and non-discriminating variables.
 
-Keep the hidden diagnosis, criteria, and case truth in a structured backend, not in the AI patient’s prompt. The AI should role-play the patient; a separate evaluator should score the learner against structured criteria.
-PSICOCO is a useful model: the clinical truth lives in JSON, the AI patient receives only the criteria for that case, and the evaluator uses structured output with traceability to the interview turn that evidenced each criterion.
-Add a guardrail that the AI patient never reveals the diagnosis and that the evaluator cannot hallucinate criteria.
-Real-time scoring can cover assessment, rapport, and symptom recognition, not just completion.
-8. Score and analyze the right things
+-<circle> **Include Rare But Must-Know Presentations**
+  -<disc> Common disorders should not crowd out must-not-miss diagnoses, such as delirium, catatonia, substance intoxication/withdrawal, suicidality, and psychosis.
+
+-<circle> **Risk and Safety**
+  -<disc> Include suicide risk, self-harm, violence risk, withdrawal, and medical red flags. A DSM-5-TR game should train learners to ask about harm to self or others and about previous attempts.
+
+-<circle> **Diagnostic Uncertainty**
+  -<disc> Some cases should remain “provisional” or “needs more information.” That is more realistic than forcing a definitive label.
+
+### 7. Score and analyze the right things
 
 Build a multi-dimensional rubric rather than a single accuracy score:
 
