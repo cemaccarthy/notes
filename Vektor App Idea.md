@@ -61,16 +61,19 @@ This is probably the highest-yield feature for a DSM-5-TR game.
 
 -<cirle> **Six-Step Rule-Out Structure**
   -<disc> Teach and score the DSM-5-TR differential process: rule out malingering/factitious disorder, rule out a substance etiology, rule out an etiological medical condition, then determine the specific primary disorder(s) and differentiate cultural significance/concepts of distress.
-Require a broad differential before narrowing. Learners should generate 3–5 candidates early, then refine them as data arrive. Clinical Clu-Dr, for example, gives learners a patient, potential diagnoses, and mixed-format clues so they must construct and confirm a differential rather than guess from a short list.
-Near-miss cases. Deliberately include pairs that look similar on the surface:
 
-MDD vs bipolar disorder
-PTSD vs acute stress disorder vs adjustment disorder
-OCD vs generalized anxiety disorder
-autism vs social anxiety disorder
-schizophrenia vs bipolar disorder with psychotic features
-delirium vs dementia
-substance/medication-induced symptoms vs primary psychiatric disorder
+-<circle> **Require a Broad Differential Before Narrowing**
+  -<disc> Learners should generate 3–5 candidates early, then refine them as data arrive. Clinical Clu-Dr, for example, gives learners a patient, potential diagnoses, and mixed-format clues so they must construct and confirm a differential rather than guess from a short list.
+
+-<circle> **Near-Miss Cases**
+  -<disc> Deliberately include pairs that look similar on the surface:
+    -<dash> MDD vs bipolar disorder
+    -<dash> PTSD vs acute stress disorder vs adjustment disorder
+    -<dash> OCD vs generalized anxiety disorder
+    -<dash> autism vs social anxiety disorder
+    -<dash> schizophrenia vs bipolar disorder with psychotic features
+    -<dash> delirium vs dementia
+    -<dash> substance/medication-induced symptoms vs primary psychiatric disorder
 “What would change your mind?” After the answer, show the discriminating feature that would have moved the learner toward the correct diagnosis or away from the chosen one.
 Medical and substance mimics. Include cases where a medical condition, medication, or substance is the better explanation. This is central to DSM-5-TR differential diagnosis and prevents “psychiatric overshadowing.”
 4. Make feedback process-focused, not just corrective
