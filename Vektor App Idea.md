@@ -18,4 +18,7 @@ The app will use the structure of the following loop to present each patient:
 
 > case reveal → learner questions → evidence log → broad differential → criteria mapping → diagnosis + justification → debrief
 
-1. 
+1. **Progressive Case Reveal** 
+  -<dash> Start with a brief presentation and let learners request history, mental status exam, risk assessment, substance use, medical history, family/social history, and functional impairment. A “clue-at-a-time” structure works well: Diagnosis Dash, for example, reveals one cue at a time and allows guesses before showing criteria guides and differential breakdowns.
+
+2. **bold**
