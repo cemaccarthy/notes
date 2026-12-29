@@ -142,32 +142,16 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 ### 7. Score and analyze the right things
 
-Build a multi-dimensional rubric rather than a single accuracy score:
+**Build a multi-dimensional rubric rather than a single accuracy score:**
 
-Final diagnosis accuracy
-Criterion-level accuracy
-Evidence quality and linkage
-Breadth and ranking of the initial differential
-Discriminating features considered
-Questions asked / information gathered
-Red flags identified
-Confidence calibration
-Efficiency/time, if relevant
-A mood-disorder training tool, for example, uses structured assessment forms, DSM-5-TR criteria application, automated rubric grading, and detailed supervisor-style feedback. Give learners a dashboard by disorder, criterion, and error pattern; give instructors a dashboard for curriculum gaps.
+-<dash> Final diagnosis accuracy
+-<dash> Criterion-level accuracy
+-<dash> Evidence quality and linkage
+-<dash> Breadth and ranking of the initial differential
+-<dash> Discriminating features considered
+-<dash> Questions asked / information gathered
+-<dash> Red flags identified
+-<dash> Confidence calibration
+-<dash> Efficiency/time, if relevant
+-<dash> A mood-disorder training tool, for example, uses structured assessment forms, DSM-5-TR criteria application, automated rubric grading, and detailed supervisor-style feedback. Give learners a dashboard by disorder, criterion, and error pattern; give instructors a dashboard for curriculum gaps.
 
-9. Handle legal, ethical, and content-quality issues explicitly
-
-Disclaimer: “Learning tool only; not a clinical diagnostic instrument; not medical advice.”
-Fictional cases: No real patient data.
-Copyright: Do not copy DSM-5-TR criteria text verbatim unless you have permission. Use diagnostic labels, broad categories, and original non-verbatim educational summaries, as some existing tools explicitly do.
-Clinical review: Have a psychiatrist/psychologist review every case and rubric for diagnostic accuracy.
-Non-stigmatizing language: Use person-first language and avoid stereotypes.
-Cultural review: Ensure cultural concepts and contexts are not treated as pathology.
-10. High-value “nice to haves”
-
-Team/classroom mode: small groups share clues, debate differentials, and commit to a diagnosis.
-Case-authoring tool: instructors create templates with variables and criteria mapping.
-Near-transfer and far-transfer test sets: measure whether learning generalizes beyond the exact cases played.
-Voice/avatar/video: for symptom recognition and interview practice, but do not let production value substitute for diagnostic rigor.
-Optional management stage: after diagnosis, ask “what is the next best step?” and “what would you document?” This broadens the game beyond labeling.
-The single most important feature is a debrief that shows the learner exactly which evidence, criteria, and differential comparisons they missed—and the second most important is requiring them to justify the diagnosis with criteria and alternatives before the answer is revealed.
