@@ -122,9 +122,13 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 ### 6. Make cases realistic, varied, and resistant to memorization
 
-Use lay language and avoid diagnostic cue words. Real patients rarely say “I have anhedonia”; they say “I don’t enjoy anything anymore.” Vignettes that use lay language can help learners translate salient features rather than cue-match.
-Include non-discriminating details. Age, occupation, family structure, and setting should vary without always being diagnostically relevant. This prevents learners from learning “young woman + mood = borderline” type shortcuts.
-Generate many cases from templates. Vary demographics, severity, context, comorbidity, and presenting complaint. A card-based resource generated thousands of unique vignettes by varying discriminating and non-discriminating variables.
+-<circle> Use Lay Language and Avoid Diagnostic Cue Words
+  -<circle> Real patients rarely say “I have anhedonia”; they say “I don’t enjoy anything anymore.” Vignettes that use lay language can help learners translate salient features rather than cue-match.
+
+-<circle> **Include Non-Discriminating Details**
+  -<circle> Age, occupation, family structure, and setting should vary without always being diagnostically relevant. This prevents learners from learning “young woman + mood = borderline” type shortcuts.
+
+-<circle> Generate Many Cases from Templates Vary demographics, severity, context, comorbidity, and presenting complaint. A card-based resource generated thousands of unique vignettes by varying discriminating and non-discriminating variables.
 Include rare but must-know presentations. Common disorders should not crowd out must-not-miss diagnoses, such as delirium, catatonia, substance intoxication/withdrawal, suicidality, and psychosis.
 Risk and safety. Include suicide risk, self-harm, violence risk, withdrawal, and medical red flags. A DSM-5-TR game should train learners to ask about harm to self or others and about previous attempts.
 Diagnostic uncertainty. Some cases should remain “provisional” or “needs more information.” That is more realistic than forcing a definitive label.
