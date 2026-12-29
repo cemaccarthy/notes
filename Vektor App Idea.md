@@ -75,8 +75,8 @@ This is probably the highest-yield feature for a DSM-5-TR game.
     -<dash> delirium vs dementia
     -<dash> substance/medication-induced symptoms vs primary psychiatric disorder
 
--<circle> **“What Would Change your mind?”**
--<circle> After the answer, show the discriminating feature that would have moved the learner toward the correct diagnosis or away from the chosen one.
+-<circle> **“What Would Change Your Mind?”**
+  -<disc> After the answer, show the discriminating feature that would have moved the learner toward the correct diagnosis or away from the chosen one.
 Medical and substance mimics. Include cases where a medical condition, medication, or substance is the better explanation. This is central to DSM-5-TR differential diagnosis and prevents “psychiatric overshadowing.”
 4. Make feedback process-focused, not just corrective
 
