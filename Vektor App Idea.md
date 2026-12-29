@@ -59,7 +59,8 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 This is probably the highest-yield feature for a DSM-5-TR game.
 
-Six-step rule-out structure. Teach and score the DSM-5-TR differential process: rule out malingering/factitious disorder, rule out a substance etiology, rule out an etiological medical condition, then determine the specific primary disorder(s) and differentiate cultural significance/concepts of distress.
+Six-Step Rule-Out Structure
+  -<disc> Teach and score the DSM-5-TR differential process: rule out malingering/factitious disorder, rule out a substance etiology, rule out an etiological medical condition, then determine the specific primary disorder(s) and differentiate cultural significance/concepts of distress.
 Require a broad differential before narrowing. Learners should generate 3–5 candidates early, then refine them as data arrive. Clinical Clu-Dr, for example, gives learners a patient, potential diagnoses, and mixed-format clues so they must construct and confirm a differential rather than guess from a short list.
 Near-miss cases. Deliberately include pairs that look similar on the surface:
 
