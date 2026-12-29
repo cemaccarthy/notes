@@ -157,4 +157,6 @@ Many diagnosis games stop at the label. Do not let learners stop there.
 
 ---
 
-## How to build the Engine Precicely 
+## How to build the Engine Precisely
+
+Use a data-driven case-template engine: store each diagnosis as a structured template with required DSM-5-TR criteria, evidence snippets, exclusion checks, specifiers/severity, comorbidities, red herrings, and distractor differentials; define variable pools for demographics, onset, duration, setting, lay-language symptom phrasing, functional impact, substance/medical history, and cultural context; generate cases by sampling variables under constraints (criterion coverage, contradictions, duration/onset rules, exclusion rules, difficulty, no diagnostic cue words, no impossible combinations), using a seeded RNG for reproducibility; run every generated case through automated validators (criteria satisfiable, differential plausible, no cue leakage, no stereotype shortcuts, risk/safety present where required), score/dedup by structural signature, and route a sample plus all new templates to clinician review; keep hidden truth/criteria/evaluator separate from the patient-facing text, version the DSM criteria, and log template/seed so any case can be regenerated and audited.
