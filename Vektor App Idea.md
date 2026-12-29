@@ -30,3 +30,4 @@ The app will use the structure of the following loop to present each patient:
 4. **Commit Before Reveal**
   -<dash> Ask the learner to enter: the most likely diagnosis, two supporting arguments, and two plausible alternatives. This mirrors self-explanation, which has been used in case-based diagnostic training and improves diagnostic accuracy on near-transfer cases when combined with feedback.
 
+5. 
