@@ -6,4 +6,11 @@
 
 ## Fundamentals of Design
 
-The app should be designed in a Bauhaus style aesthetic all throughout the app. The app should also rely upon using sound effects from real-life objects, and from nature. The design should take form over function. The app should utilize the bauhaus primary colours, and white and blck
+### The Aesthetic
+
+The app should be designed in a Bauhaus style aesthetic all throughout the app. The app should also rely upon using sound effects from real-life objects, and from nature. The design should take form over function. The app should utilize the bauhaus primary colours, and white and black as shades. 
+
+The app should feature a light and dark mode. The app should be set up with it automatically changing the theme based on the device settings, but this should be able to be changed within the settings. 
+
+###
+
