@@ -6,8 +6,8 @@ Rockbox is free, open-source software that replaces the operating system on many
 
 Podbox is one person's modified version of Rockbox for iPods, with targeted fixes and extra features. For your purpose, it offers two kinds of digital output:
 
-• USB DAC output: Normally an iPod only acts as an accessory, like a flash drive plugged into a computer. Podbox lets it act as the computer instead, so it can send audio to a headphone amp or DAC, which does the conversion instead of the iPod.
-• Dock output: This is for devices that take it over the USB pins of the dock connector, such as iPod-compatible docks.
+-<dash> **==<blue>USB DAC output:==** Normally an iPod only acts as an accessory, like a flash drive plugged into a computer. Podbox lets it act as the computer instead, so it can send audio to a headphone amp or DAC, which does the conversion instead of the iPod.
+-<dash> **==<blue>Dock output:==** This is for devices that take it over the USB pins of the dock connector, such as iPod-compatible docks.
 
 For an ordinary USB DAC, keep in mind:
 
