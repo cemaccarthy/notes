@@ -32,3 +32,4 @@ For an ordinary USB DAC, keep in mind:
 -<dash> It must support 44.1 or 48 kHz audio.
 -<dash> There's a setting under Settings > System > USB > USB DAC Output to start it automatically or turn it on manually.
 
+## 3. Taptic Engine Mod
