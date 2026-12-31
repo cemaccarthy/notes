@@ -2,4 +2,4 @@
 
 ## Elucidating Local Large-Language Models
 
-Be
+Before laying out the scopes and parameters of locally-run large-lan
