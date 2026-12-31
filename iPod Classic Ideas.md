@@ -33,3 +33,6 @@ For an ordinary USB DAC, keep in mind:
 -<dash> There's a setting under Settings > System > USB > USB DAC Output to start it automatically or turn it on manually.
 
 ## 3. Taptic Engine Mod
+
+
+https://www.reddit.com/r/Modded_iPods/s/cV8HaNqRgL
