@@ -13,9 +13,9 @@ A USB-C connector modification on an iPod Classic removes the 30-pin socket and 
 5. Widen or fill the case opening so the port sits securely.
 6. Check for shorts with a multimeter, then test charging, syncing and your DAC before closing it.
 
- b.   30-pin docks and accessories, and analogue line out unless you wire it separately. The headphone jack still works.
+**==What you give up:==** 30-pin docks and accessories, and analogue line out unless you wire it separately. The headphone jack still works.
 
-Risks: torn ribbon cables, a dented case, or a damaged battery if you pry carelessly. Don't puncture or bend the battery.
+**==Risks:==** torn ribbon cables, a dented case, or a damaged battery if you pry carelessly. Don't puncture or bend the battery.
 
 ## 2. Podbox (A Rockbox Fork)
 
