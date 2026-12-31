@@ -36,3 +36,5 @@ For an ordinary USB DAC, keep in mind:
 
 
 https://www.reddit.com/r/Modded_iPods/s/cV8HaNqRgL
+
+https://github.com/danfragoso/n7airpods
