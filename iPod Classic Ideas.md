@@ -1,5 +1,9 @@
 # iPod Classic 7th Generation Upgrades
 
+## 1. USB-C Connector Mod
+
+
+
 ## 2. Podbox (A Rockbox Fork)
 
 Rockbox is free, open-source software that replaces the operating system on many old music players, including the iPod. It plays more formats (such as FLAC), lets you drag and drop files without iTunes and has a proper equalizer.
