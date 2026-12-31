@@ -4,7 +4,7 @@
 
 A USB-C connector modification on an iPod Classic removes the 30-pin socket and wires a small USB-C port in its place, so you can charge and sync with a normal USB-C cable. Ready-made kits exist, which are much easier than hand-wiring. Check that the one you buy supports your Classic and passes data, not just charging.
 
-**The general process:**
+**==<blue>The general process:==**
 
 1. Open the case with thin metal or plastic pry tools. This is often the hardest part.
 2. Disconnect the battery and carefully free the ribbon cables.
@@ -13,7 +13,7 @@ A USB-C connector modification on an iPod Classic removes the 30-pin socket and 
 5. Widen or fill the case opening so the port sits securely.
 6. Check for shorts with a multimeter, then test charging, syncing and your DAC before closing it.
 
-What you give up: 30-pin docks and accessories, and analogue line out unless you wire it separately. The headphone jack still works.
+ b.   30-pin docks and accessories, and analogue line out unless you wire it separately. The headphone jack still works.
 
 Risks: torn ribbon cables, a dented case, or a damaged battery if you pry carelessly. Don't puncture or bend the battery.
 
