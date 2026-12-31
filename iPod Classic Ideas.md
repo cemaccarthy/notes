@@ -40,3 +40,5 @@ https://www.reddit.com/r/Modded_iPods/s/cV8HaNqRgL
 https://github.com/danfragoso/n7airpods
 
 https://www.reddit.com/r/IpodClassic/s/7BhHFvGkX7
+
+https://github.com/H0NG-MUSH1/GlossySlate
