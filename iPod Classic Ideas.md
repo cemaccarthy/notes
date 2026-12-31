@@ -2,7 +2,20 @@
 
 ## 1. USB-C Connector Mod
 
+A USB-C connector modification on an iPod Classic removes the 30-pin socket and wires a small USB-C port in its place, so you can charge and sync with a normal USB-C cable. Ready-made kits exist, which are much easier than hand-wiring. Check that the one you buy supports your Classic and passes data, not just charging.
 
+**The general process:**
+
+1. Open the case with thin metal or plastic pry tools. This is often the hardest part.
+2. Disconnect the battery and carefully free the ribbon cables.
+3. Remove the 30-pin assembly.
+4. Fit the USB-C board and connect power, ground, D+ and D−, with a 5.1k resistor on each CC line (kits usually include these).
+5. Widen or fill the case opening so the port sits securely.
+6. Check for shorts with a multimeter, then test charging, syncing and your DAC before closing it.
+
+What you give up: 30-pin docks and accessories, and analogue line out unless you wire it separately. The headphone jack still works.
+
+Risks: torn ribbon cables, a dented case, or a damaged battery if you pry carelessly. Don't puncture or bend the battery.
 
 ## 2. Podbox (A Rockbox Fork)
 
