@@ -11,7 +11,7 @@ Podbox is one person's modified version of Rockbox for iPods, with targeted fixe
 
 For an ordinary USB DAC, keep in mind:
 
-• The DAC needs its own power, or you need a cable setup that injects it.
-• It must support 44.1 or 48 kHz audio.
-• There's a setting under Settings > System > USB > USB DAC Output to start it automatically or turn it on manually.
+-<dash> The DAC needs its own power, or you need a cable setup that injects it.
+-<dash> It must support 44.1 or 48 kHz audio.
+-<dash> There's a setting under Settings > System > USB > USB DAC Output to start it automatically or turn it on manually.
 
